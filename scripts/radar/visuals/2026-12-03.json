@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "date": "2026-12-03",
+  "visuals": [
+    {
+      "id": "molmoweb2-refusal-stages",
+      "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+      "originalImageUrl": "https://www.datocms-assets.com/64837/1796195576-image5.png",
+      "credit": "Ai2 / MolmoWeb 2",
+      "review": "accepted",
+      "zh": {
+        "heading": "MolmoWeb 2 在哪一步学会操作网页，又在哪一步学会拒绝？",
+        "alt": "MolmoWeb 2 27B在三个训练阶段的有害请求拒绝率：61.9%、95.5%、95.5%",
+        "caption": "看横轴的三个训练阶段：拒绝率的跃升出现在加入拒绝样例的第二阶段监督微调，强化学习后保持不变；这张图测的是 WebTailBench-Refusals 上的有害请求拒绝率，不是网页任务成功率或真实部署安全保证。"
+      },
+      "ja": {
+        "heading": "ウェブの操作と有害な依頼への拒否、MolmoWeb 2はいつ身につけたのか",
+        "alt": "MolmoWeb 2 27Bの学習3段階での有害依頼の拒否率は61.9%、95.5%、95.5%",
+        "caption": "横軸の3段階を見ると、拒否率が上がったのは拒否例を追加した第2段階の教師あり微調整で、強化学習後は同じ値を保っています。WebTailBench-Refusalsで有害な依頼を断れた割合であり、ウェブのタスク成功率や実運用の安全保証ではありません。"
+      },
+      "asset": "https://www.datocms-assets.com/64837/1796195576-image5.png"
+    },
+    {
+      "id": "eva-japanese-q-nine",
+      "sourceUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "originalImageUrl": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/NgNwFI9wZm0I5mlQqoVsb.png",
+      "credit": "ServiceNow AI Research / EVA-Multilingual",
+      "review": "accepted",
+      "zh": {
+        "heading": "来电者说清了是字母 Q，日语客服仍把 9 写进工单",
+        "alt": "EVA日语模拟通话中，来电者指定字母Q，代理却将数字9填进诊断代码字段",
+        "caption": "对照两排诊断代码，唯一标红的差异是 Q 被换成 9；日语同音虽能解释混淆，但来电者已明确说是字母，工具仍提交了错误值。下方三项检查分别关注转写、事实忠实性和纠正是否推进，而非只问语音是否流利。"
+      },
+      "ja": {
+        "heading": "英字のQだと伝えても、音声AIは診断コードに数字の9を入力した",
+        "alt": "EVAの日本語模擬通話で文字Qと指定されたのに数字9を診断コードへ送った例",
+        "caption": "2段の診断コードを比べると、赤い箇所だけがQから9に置き換わっています。同音で混同し得ても、発信者は文字と明示しており、ツールには誤った値が送られました。下の3項目は文字起こし、忠実性、訂正による会話の進展を別々に確認し、流暢さだけでは評価しません。"
+      },
+      "asset": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/NgNwFI9wZm0I5mlQqoVsb.png"
+    },
+    {
+      "id": "grpo-local-remote-loop",
+      "sourceUrl": "https://blog.dailydoseofds.com/p/training-an-llm-to-generate-reliable-897",
+      "originalImageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/30ecb68b-fa0c-4782-9e22-08547af1db5e_680x390.png",
+      "credit": "Daily Dose of Data Science / Avi Chawla",
+      "review": "accepted",
+      "zh": {
+        "heading": "发票抽取从 62% 升到 82%，到底答对了什么？",
+        "alt": "GRPO教程中本地Python循环连接策略训练器、可选参考训练器和推理部署的四步关系图",
+        "caption": "顺着编号看，本地 Python 先采样候选，再把训练所需计算交给策略训练器，保存并同步新权重后继续采样；参考训练器在图中标为可选。本地负责控制循环，重计算在远程 H200 上，不表示笔记本电脑能独立完成这次训练。"
+      },
+      "ja": {
+        "heading": "請求書読み取りで62%から82%へ。採点したのはどの部分か",
+        "alt": "GRPOの手元のPythonループが方策学習、任意の参照モデル、推論環境をつなぐ4手順の図",
+        "caption": "番号を追うと、手元のPythonが候補を生成させ、方策の学習計算を依頼し、新しい重みを保存・同期してから再び候補を生成します。参照モデルの学習器は任意と明記されています。手元で制御していても重い計算はリモートH200で行い、ノートPCだけでこの学習を実行する図ではありません。"
+      },
+      "asset": "https://substack-post-media.s3.amazonaws.com/public/images/30ecb68b-fa0c-4782-9e22-08547af1db5e_680x390.png"
+    }
+  ]
+}
