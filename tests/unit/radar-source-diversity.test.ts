@@ -155,11 +155,14 @@ describe('radar source diversity gate', () => {
       item('GitHub / Microsoft', 'https://github.com/microsoft/one', 6),
       item('GitHub / Ai2', 'https://github.com/allenai/two', 7),
       item('X / First author', 'https://x.com/first/status/1', 8),
+      item('Company A', 'https://www.sec.gov/Archives/edgar/data/0001577526/filing/a.htm', 9),
+      item('Company B', 'https://www.sec.gov/Archives/edgar/data/789019/filing/b.htm', 10),
     ].join('\n');
     expect(extractSourceGroups(body, pool).map(g => g.name)).toEqual([
       'ByteByteGo', 'Daily Dose of Data Science', 'HF project team: ibm-research',
       'HF project team: allenai', 'Hugging Face (publisher unresolved)',
       'GitHub owner: microsoft', 'GitHub owner: allenai', 'X author: first',
+      'EDGAR CIK: 1577526', 'EDGAR CIK: 789019',
     ]);
   });
   it('does not infer prohibited proactive discovery from a cited vendor label', () => {

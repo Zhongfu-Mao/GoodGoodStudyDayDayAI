@@ -126,11 +126,13 @@ describe('source feeds and cross-format story identity', () => {
     expect(
       discoveryTargets(pool, { includeLowFrequency: true }).some((t) => t.source === 'Chip Huyen'),
     ).toBe(true);
-    expect(pool.excludedActiveSources.map((s: { name: string }) => s.name)).toEqual([
-      'AWS',
-      'Meta',
-      'Microsoft',
-      'NVIDIA',
-    ]);
+    const supplemental = targets.filter((target) => target.role === 'supplementalDiscoverySources');
+    for (const name of ['AWS Press Center', 'Meta Newsroom', 'Microsoft Source', 'NVIDIA Newsroom',
+      'European Commission Digital Strategy', 'Federal Register', 'CISA', '経済産業省']) {
+      expect(supplemental.filter((target) => target.source === name)).toHaveLength(1);
+    }
+    expect(supplemental.filter((target) => target.source === 'TechCrunch')).toHaveLength(2);
+    expect(supplemental.filter((target) => target.source === 'PR Newswire')).toHaveLength(2);
+    expect(targets.filter((target) => target.role === 'officialConfirmationSources')).toHaveLength(3);
   });
 });
