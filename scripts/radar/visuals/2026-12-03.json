@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "date": "2026-12-03",
+  "exception": "正文采用两张研究原图，分别展示日语客服把 Q 写成 9 的工单和 MolmoWeb 2 在各训练阶段的拒绝率。政策、财报与产品新闻直接链接原始公告。",
+  "visuals": [
+    {
+      "id": "molmoweb2-refusal-stages",
+      "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+      "originalImageUrl": "https://www.datocms-assets.com/64837/1796195576-image5.png",
+      "credit": "Ai2 / MolmoWeb 2",
+      "review": "accepted",
+      "zh": {
+        "heading": "MolmoWeb 2 的网页操作和拒绝有害请求，在不同训练阶段进步",
+        "alt": "MolmoWeb 2 27B在三个训练阶段的有害请求拒绝率：61.9%、95.5%、95.5%",
+        "caption": "看横轴的三个训练阶段：拒绝率的跃升出现在加入拒绝样例的第二阶段监督微调，强化学习后保持不变；这张图测的是 WebTailBench-Refusals 上的有害请求拒绝率，不是网页任务成功率或真实部署安全保证。"
+      },
+      "ja": {
+        "heading": "MolmoWeb 2、ウェブ操作の成功率と有害な依頼の拒否率は異なる学習段階で向上",
+        "alt": "MolmoWeb 2 27Bの学習3段階での有害依頼の拒否率は61.9%、95.5%、95.5%",
+        "caption": "横軸の3段階を見ると、拒否率が上がったのは拒否例を追加した第2段階の教師あり微調整で、強化学習後は同じ値を保っています。WebTailBench-Refusalsで有害な依頼を断れた割合であり、ウェブのタスク成功率や実運用の安全保証ではありません。"
+      },
+      "asset": "https://www.datocms-assets.com/64837/1796195576-image5.png"
+    },
+    {
+      "id": "eva-japanese-q-nine",
+      "sourceUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "originalImageUrl": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/NgNwFI9wZm0I5mlQqoVsb.png",
+      "credit": "ServiceNow AI Research / EVA-Multilingual",
+      "review": "accepted",
+      "zh": {
+        "heading": "来电者说清了是字母 Q，日语客服仍把 9 写进工单",
+        "alt": "EVA日语模拟通话中，来电者指定字母Q，代理却将数字9填进诊断代码字段",
+        "caption": "对照两排诊断代码，唯一标红的差异是 Q 被换成 9；日语同音虽能解释混淆，但来电者已明确说是字母，工具仍提交了错误值。下方三项检查分别关注转写、事实忠实性和纠正是否推进，而非只问语音是否流利。"
+      },
+      "ja": {
+        "heading": "英字のQだと伝えても、音声AIは診断コードに数字の9を入力した",
+        "alt": "EVAの日本語模擬通話で文字Qと指定されたのに数字9を診断コードへ送った例",
+        "caption": "2段の診断コードを比べると、赤い箇所だけがQから9に置き換わっています。同音で混同し得ても、発信者は文字と明示しており、ツールには誤った値が送られました。下の3項目は文字起こし、忠実性、訂正による会話の進展を別々に確認し、流暢さだけでは評価しません。"
+      },
+      "asset": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/NgNwFI9wZm0I5mlQqoVsb.png"
+    }
+  ]
+}
