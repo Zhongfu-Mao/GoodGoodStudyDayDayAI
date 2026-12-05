@@ -65,6 +65,7 @@ describe('daily V2 content contract', () => {
   });
   it.each([
     ['作者说明', '著者の説明'],
+    ['公开披露', '公表資料'],
     ['项目说明', 'プロジェクト説明'],
   ])('keeps first-party labels in the existing claim class (%s)', (zhLabel, jaLabel) => {
     const zh = report().replace('作者实测', zhLabel);
@@ -74,6 +75,17 @@ describe('daily V2 content contract', () => {
     expect(inspectRadarV2(ja)).toEqual([]);
     expect(compareRadarV2(zh, ja)).toBe(true);
     expect(compareRadarV2(zh, report('ja'))).toBe(false);
+  });
+  it('reads original reporting in both languages', () => {
+    const zh = report().replace('播客、Newsletter', '新闻报道').replace('作者实测', '记者调查');
+    const ja = report('ja').replace('ポッドキャスト、Newsletter', '報道').replace('著者の実測', '取材調査');
+    const meta = parseFrontmatter(zh);
+    expect(buildInfographicBrief(meta, meta.body).sections[0].items[0]).toMatchObject({
+      context: expect.stringContaining('记者调查 · 新闻报道'),
+    });
+    expect(inspectRadarV2(zh)).toEqual([]);
+    expect(inspectRadarV2(ja)).toEqual([]);
+    expect(compareRadarV2(zh, ja)).toBe(true);
   });
   it('keeps one topic and channels/evidence identical across languages, including deep reading', () => {
     expect(inspectRadarV2(report('ja', true))).toEqual([]);

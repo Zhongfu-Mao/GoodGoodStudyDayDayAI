@@ -234,6 +234,128 @@
   ],
   "supplementalDiscoverySources": [
     {
+      "name": "TechCrunch",
+      "access": {
+        "primary": {
+          "kind": "rss",
+          "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+        },
+        "additionalFeeds": [
+          {
+            "kind": "rss",
+            "url": "https://techcrunch.com/category/venture/feed/"
+          }
+        ]
+      },
+      "strategy": "Discover product launches, changes in access, market shifts and financing. Follow the reporter to the original announcement, filing or attributed interviews. AI and Venture are desks of one publisher.",
+      "channel": "news"
+    },
+    {
+      "name": "PR Newswire",
+      "access": {
+        "primary": {
+          "kind": "rss",
+          "url": "https://www.prnewswire.com/rss/business-technology-latest-news/artificial-intelligence-list.rss"
+        },
+        "additionalFeeds": [
+          {
+            "kind": "rss",
+            "url": "https://www.prnewswire.com/rss/financial-services-latest-news/earnings-list.rss"
+          }
+        ]
+      },
+      "strategy": "Find material financing, earnings and transactions involving AI businesses. Identify the issuing company and use its IR release or filing. The wire distributes the issuer’s statement. Verify whether a deal was announced, signed or closed.",
+      "channel": "official"
+    },
+    {
+      "name": "European Commission Digital Strategy",
+      "access": {
+        "primary": {
+          "kind": "rss",
+          "url": "https://digital-strategy.ec.europa.eu/en/rss.xml"
+        }
+      },
+      "strategy": "Read material AI rules, platform enforcement and industrial policy. Verify jurisdiction, legal status, effective dates and named parties in the original instrument or release.",
+      "channel": "official"
+    },
+    {
+      "name": "Federal Register",
+      "access": {
+        "primary": {
+          "kind": "rss",
+          "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bterm%5D=artificial%20intelligence"
+        }
+      },
+      "strategy": "Find US documents concerning artificial intelligence. Confirm the issuing agency, whether a rule is proposed or final, and its effective date.",
+      "channel": "official"
+    },
+    {
+      "name": "CISA",
+      "access": {
+        "primary": {
+          "kind": "homepage",
+          "url": "https://www.cisa.gov/news-events/news"
+        }
+      },
+      "strategy": "Review dated policy announcements involving AI and national infrastructure, including joint agency statements. Read the original and identify its audience.",
+      "channel": "official"
+    },
+    {
+      "name": "経済産業省",
+      "access": {
+        "primary": {
+          "kind": "homepage",
+          "url": "https://www.meti.go.jp/press/index.html"
+        }
+      },
+      "strategy": "Review dated Japanese ministry notices on AI adoption, semiconductor supply, commercial policy and public investment. Distinguish decisions from proposals.",
+      "channel": "official"
+    },
+    {
+      "name": "AWS Press Center",
+      "access": {
+        "primary": {
+          "kind": "homepage",
+          "url": "https://press.aboutamazon.com/aws"
+        }
+      },
+      "strategy": "Major changes to product availability, pricing, compute supply, investment or enterprise adoption. Follow the dated release and identify affected customers or regions.",
+      "channel": "official"
+    },
+    {
+      "name": "Meta Newsroom",
+      "access": {
+        "primary": {
+          "kind": "rss",
+          "url": "https://about.fb.com/feed/"
+        }
+      },
+      "strategy": "Major AI product access, platform rules, investment or infrastructure changes. Skip routine features and promotions.",
+      "channel": "official"
+    },
+    {
+      "name": "Microsoft Source",
+      "access": {
+        "primary": {
+          "kind": "rss",
+          "url": "https://news.microsoft.com/source/feed/"
+        }
+      },
+      "strategy": "Major AI product access, cloud supply, pricing, acquisitions or enterprise deployment. Skip routine corporate announcements without an AI effect.",
+      "channel": "official"
+    },
+    {
+      "name": "NVIDIA Newsroom",
+      "access": {
+        "primary": {
+          "kind": "rss",
+          "url": "https://nvidianews.nvidia.com/releases.xml"
+        }
+      },
+      "strategy": "Major AI supply, shipping, material business disclosures, investment and market access. Distinguish planned capacity and signed deals from delivered hardware.",
+      "channel": "official"
+    },
+    {
       "name": "Hugging Face project-team releases",
       "aliases": ["HF project-team"],
       "access": {
@@ -392,7 +514,7 @@
           }
         ]
       },
-      "role": "Fifth quadrant source for high-velocity AI/agent/data-science repositories.",
+      "role": "Discovery of high-velocity AI, agent and data-science projects with verifiable changes.",
       "strategy": "Track daily but include only repos with concrete AI/agent/data relevance, credible maintainers, clear docs/demo, and non-trivial velocity. Do not classify GitHub Blog or GitHub Changelog as this trend source unless the item is specifically a repository surfaced from Trending.",
       "channel": "github"
     }
@@ -421,24 +543,7 @@
       "strategy": "Not an active daily source. Use only as the canonical target after discovery elsewhere."
     }
   ],
-  "excludedActiveSources": [
-    {
-      "name": "AWS",
-      "reason": "Do not actively crawl. If there is a major AI story, it should surface through core sources or user direction."
-    },
-    {
-      "name": "Meta",
-      "reason": "Do not actively crawl. Confirm only when surfaced by core sources."
-    },
-    {
-      "name": "Microsoft",
-      "reason": "Do not actively crawl. Confirm only when surfaced by core sources."
-    },
-    {
-      "name": "NVIDIA",
-      "reason": "Do not actively crawl. Confirm only when surfaced by core sources."
-    }
-  ],
+  "excludedActiveSources": [],
   "publicMarkdownPolicy": {
     "allowReaderFacingSourceOverview": false,
     "forbidBackstageCollectionLog": true,
@@ -454,7 +559,7 @@
     "maxSingleFamilyShare": 0.35,
     "maxOfficialTriadShare": 0.35,
     "maxTrendShare": 0.35,
-    "coverage": "All active core and configured supplemental feeds must be inspected and recorded privately; acceptance is independent of source-entry quotas. Low-volume days keep original evidence and record scarcity rather than add filler."
+    "coverage": "Inspect active core, all supplemental feeds and dated newsroom or agency notices. Record source gaps, eligible events, the most important alternatives and their evidence privately. Lead with material industry, product and policy events when available. Low-volume days keep original evidence and record scarcity rather than add filler."
   },
   "lowFrequencySources": [
     {

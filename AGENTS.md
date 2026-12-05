@@ -4,7 +4,7 @@
 
 | 任务 | 必读入口 |
 | --- | --- |
-| AI 雷达采编、续跑、审阅、发布 | [雷达工作流](docs/agents/radar.md)，或从 [雷达 skill](skills/ai-radar-low-token/SKILL.md) 进入 |
+| AI 雷达采编、续跑、审阅、发布 | [雷达采编技能](skills/ai-radar-editorial/SKILL.md)；分阶段操作见[雷达工作流](docs/agents/radar.md) |
 | 信息图生成、返工、验收 | [共用事实清单与图片验收](docs/agents/radar-infographics.md) |
 | 日报正文配图、图注与历史回补 | [条目配图与讲解流程](docs/agents/radar-inline-visuals.md) |
 | R2 媒体生成、搬迁、故障处理 | [现有媒体交付与 R2 约束](docs/r2-cost-guardrails.md) |
@@ -15,7 +15,7 @@
 - **不得** 在未获得当前会话明确授权的情况下推送到远端。本地 commit 不等于授权 push；`git push` 与 PR 发布需单独确认。
 - 工作树脏时，只 stage 与当前请求明确相关的文件，commit 前先看 `git diff --cached`。
 - 未经用户明确要求，不改写 Git 历史、不 force push、不删除远端资产。
-- **唯一 push 例外**：AI 雷达日报/周报/月报的发布任务，在所有自检通过后可直接 commit 并 push，无需再次确认。例外范围严格限定为：
+- **雷达发布例外**：已获发布授权的日报/周报/月报，在所有自检通过后可按下列文件范围 commit 并 push。日报采用当期分支和 Draft PR，发布版经 PR 合并进 `main`。已获授权公开审阅该期时，可在同一 PR 推送本期修订；若授权止于审阅，交付状态为 Draft。周报、月报沿用原发布方式。例外范围严格限定为：
   - `src/content/radar/` 下的本期雷达 Markdown
   - `public/images/radar/` 下的本期图片
   - `scripts/radar/visuals/YYYY-MM-DD.json` 中对应本期日报的公开配图清单；仅含公开图片出处、原图 URL、公开资源路径、校验和、署名、已验收状态及中日条目定位 / alt / 图注。随本期内容提交，无需逐期另行确认
@@ -57,7 +57,7 @@
 - 雷达执行细节、模型路由与发布门槛见 [雷达工作流](docs/agents/radar.md)。手册保留原 §3.1–3.11 编号，便于旧任务继续定位。
 - 来源池与发布数字以 [source-pool.json](scripts/radar/source-pool.json) 为准；栏目名与顺序以 [taxonomy.json](scripts/radar/taxonomy.json) 为准。
 - 测试按变更范围运行，最终全套 UI 由现有 pre-push hook 执行；无需在无新变化时先手动全跑再让 hook 重跑。不得跳过 hook，失败修正后重跑相关检查；保留暂存范围检查和线上页面/feed 验证。
-- pre-commit 检查暂存快照的媒体边界；pre-push 检查待推送提交的媒体边界、Astro 与全套 UI。CI 另跑单元测试与 `check:radar` 六项发布检查。静态媒体检查不证明远端文件可用，发布仍须完成手册 §3.9 的远端核验。
+- pre-commit 检查暂存快照的媒体边界；pre-push 检查待推送提交的媒体边界、Astro 与全套 UI。CI 另跑单元测试与 `check:radar` 发布检查。静态媒体检查不证明远端文件可用，发布仍须完成手册 §3.9 的远端核验。
 
 ---
 
