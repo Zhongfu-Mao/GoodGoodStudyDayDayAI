@@ -13,9 +13,81 @@ tags: []
 
 ## 本期重点
 
-- [在模拟客服通话里，日语语音代理把字母 Q 记成了数字 9。EVA 把通话和后台工单并排，找出了英语排行榜看不见的错误。](#radar-eva-multilingual-voice-agents)
-- [LangChain 给自家文档助手换了主模型。新模型每千问 12 美元，旧主模型为 20 美元。用户等回答的时间约为原来的两倍。](#radar-langchain-docs-traces-answer-dpo)
-- [MolmoWeb 2 的网页任务成功率在强化学习后从 64.8% 升到 75.3%。拒绝率的跃升，发生在更早的监督微调阶段。](#radar-molmoweb-2-live-rl)
+- [欧盟开始适用针对 AI「脱衣」应用的禁令，并向苹果、Google 和 Meta 的四项服务索取资料。](#radar-eu-regulatory-app-distribution)
+- [Dots 开始向受支持地区的成年 ChatGPT Plus 用户开放。欧洲经济区、英国和瑞士的多个套餐也扩大了使用范围。](#radar-dots-plus-regions)
+- [C3 AI 把企业软件业务转向按使用量计费；公司称近期业绩更难预测，撤回全年指引。](#radar-c3-code-guidance)
+
+## 产业与治理
+
+### 欧盟针对 AI「脱衣」应用的禁令开始适用，欧委会向四项平台服务索取资料
+
+<a id="radar-eu-regulatory-app-distribution"></a>
+
+- 来源：European Commission
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-12-02
+- 链接：https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply
+- 摘要：欧盟 12 月 2 日开始适用针对 AI「脱衣」应用等系统的禁令。这包括未经本人明确同意，生成或篡改可识别个人私密部位或性行为的逼真图像、视频和音频，以及生成儿童性虐待材料。欧委会解释，供应商须有充分的技术防护以防止生成这些材料，才能在欧盟市场提供相关系统。欧委会同日另依据《数字服务法》向 Google Play、苹果 App Store、Google 搜索和 Meta 索取资料，询问相关应用能否在其服务上找到，以及平台如何阻止传播。 [欧盟法规 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng) · [欧委会对适用范围的说明](https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en)
+
+### C3 AI 改用按使用量计费，撤回全年业绩指引
+
+<a id="radar-c3-code-guidance"></a>
+
+- 来源：C3 AI / SEC EDGAR
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-12-02
+- 链接：https://www.sec.gov/Archives/edgar/data/1577526/000157752626000186/ex991-fy27xq2earnings.htm
+- 摘要：企业 AI 软件商 C3 AI 将原来单独销售的平台和应用并入 C3 Code，采用按使用量计费的模式。公司在截至 10 月 31 日的财季录得 5,320 万美元营收。它在财报中解释，转型让近期财务业绩更难预测，因此撤回此前给出的 2027 财年全年指引。公司仍给出下一季营收 4,700 万至 5,700 万美元的预期。
+
+### 美国三家机构公布 AI 与密码安全评估，NSA 敦促国家安全系统加快迁移
+
+<a id="radar-us-agencies-cryptography"></a>
+
+- 来源：ONCD / NSA / CISA
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-12-02
+- 链接：https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/
+- 摘要：美国国家网络主任办公室、国家安全局（NSA）等三家机构发表联合声明。美国技术企业向政府披露，近期前沿 AI 模型的研究进展影响部分现用密码技术的安全。三家机构与企业磋商后判断，这些进展目前对所涉密码技术不构成迫近且广泛的威胁。同日，NSA 敦促美国国家安全系统的所有者、运营方和供应商立即加快向后量子密码过渡。 [NSA 对国家安全系统的指引](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+
+## 产品与真实采用
+
+### Dots 开始向成年 ChatGPT Plus 用户开放，欧洲多个套餐也扩大了使用范围
+
+<a id="radar-dots-plus-regions"></a>
+
+- 来源：OpenAI
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-12-02
+- 链接：https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/
+- 摘要：OpenAI 开始向受支持地区年满 18 岁的 ChatGPT Plus 用户逐步开放个人助手 Dots。公司也扩大了欧洲经济区、英国和瑞士多个套餐的可用范围，其中包括当地的成年 Pro 用户。符合条件的 Plus 用户可能要等一段时间才会看到账户入口。
+
+日本企业 Leave a Nest 的 CIO 曾收到 dot 主动发来的提醒。据 OpenAI 发布的客户案例，Slack 移动端能打开小于 1 MB 的 HTML 文件，工作坊幻灯片却写成了“至少 1 MB”。dot 对照先前讨论，找出了这处会误导听众的差异。 [套餐和年龄条件](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) · [分批开放说明](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) · [Leave a Nest 案例](https://openai.com/business/customer-stories/leave-a-nest/)
+
+### AWS 让企业在自己的机房运行 Claude 和 OpenAI 模型推理
+
+<a id="radar-aws-ai-factories-on-premises"></a>
+
+- 来源：Amazon Web Services
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-12-02
+- 链接：https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/
+- 摘要：AWS 公布，企业可以通过 Amazon Bedrock 在部署于自有数据中心的 AWS AI Factories 上使用 Claude 和 OpenAI 模型。推理在客户机房内进行，客户提供空间和电力，基础设施仍由 AWS 部署和运营。对需要把提示词和模型输出留在自身安全边界内的机构，多了一种采购和部署选择，可用型号依地区而异。 [AWS 对客户与供应方分工的说明](https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents)
+
+### OpenAI 与 SpaceX 达成新协议，Grok Build 用户可继续使用 OpenAI 模型
+
+<a id="radar-grok-build-openai-agreement"></a>
+
+- 来源：OpenAI
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-12-02
+- 链接：https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/
+- 摘要：8 月 28 日，OpenAI 表示，在 SpaceX 收购 Cursor 后将终止向 Cursor 供应模型的合同。11 月 12 日，它临时延长供应。12 月 2 日，OpenAI 在同一公告上公布新协议，开发者可以在已更名为 Grok Build 的工具里继续使用 OpenAI 模型。OpenAI 同时表示将向更多开发者和企业开放 Astra，具体套餐和开通日期仍待公布。
 
 ## 能力与证据
 
@@ -85,70 +157,7 @@ tags: []
 
 据 Ramp 的两位受访者介绍，部分 PR 会进入第三个 Inspect 会话，由 Stamp Buddy 判断是否需要第二个人签字。有些代码区域始终要求人工审核。即便省了第二次签字，最后点击合并的仍是工程师。访谈从 49:32 起讲审查，52:17 起专门解释最终合并责任。
 
-### 发票 JSON 格式合规率从 62% 升到 82%，金额还要另查
-
-<a id="radar-dailydose-grpo-json-schema"></a>
-
-- 来源：Daily Dose of Data Science / Avi Chawla
-- 来源渠道：Newsletter、博客
-- 证据性质：作者实测
-- 原始日期：2026-12-03
-- 链接：https://blog.dailydoseofds.com/p/training-an-llm-to-generate-reliable-897
-- 摘要：Avi Chawla 用 200 条发票提取指令微调 Qwen3-8B，每题生成四个候选，用 GRPO 让模型多学奖励较高的回答。判分只看两件事。输出解析不成 JSON 得 0 分，能解析但字段不符合规定得半分，结构和类型都过关得满分。
-
-在留下测试的 50 条指令上，符合 JSON Schema 的输出从 62% 增至 82%。假设一张发票的金额是 120，模型填成 210，只要其余字段和结构合规，这个评分器照样给满分。要知道能否把结果入账，还得逐项核对原票上的金额、币种、日期和供应商。
-
-<!-- radar-visual:grpo-local-remote-loop -->
-[![GRPO教程中本地Python循环连接策略训练器、可选参考训练器和推理部署的四步关系图](<https://substack-post-media.s3.amazonaws.com/public/images/30ecb68b-fa0c-4782-9e22-08547af1db5e_680x390.png>)](<https://substack-post-media.s3.amazonaws.com/public/images/30ecb68b-fa0c-4782-9e22-08547af1db5e_680x390.png>)
-
-*顺着编号看，本地 Python 先采样候选，再把训练所需计算交给策略训练器，保存并同步新权重后继续采样；参考训练器在图中标为可选。本地负责控制循环，重计算在远程 H200 上，不表示笔记本电脑能独立完成这次训练。 图片来源：[Daily Dose of Data Science / Avi Chawla](https://blog.dailydoseofds.com/p/training-an-llm-to-generate-reliable-897)。点击图片查看原尺寸。*
-<!-- /radar-visual:grpo-local-remote-loop -->
-
-## 产品与真实采用
-
-### 演讲前一天，dot 发现第 37 页把文件大小的条件写反了
-
-<a id="radar-leave-a-nest-dot-human-approval"></a>
-
-- 来源：OpenAI / Leave a Nest
-- 来源渠道：官方
-- 证据性质：官方宣称
-- 原始日期：2026-12-02
-- 链接：https://openai.com/business/customer-stories/leave-a-nest/
-- 摘要：日本公司 Leave a Nest 的 CIO George Yoshida 已和同事确认，Slack 手机应用可以打开小于 1 MB 的 HTML 文件。可他的演讲稿第 37 页还写着「至少 1 MB」。据 OpenAI 发布的客户案例，他使用的 OpenAI 助手 dot 主动对照两处信息，给出了替换文案，还建议万一来不及改稿，上台时该怎样口头更正。dot 在提醒中写明，幻灯片仍是原稿。
-
-同一家公司也让 dot 执行变更。员工在 Slack 申请提高 ChatGPT 使用额度，Yoshida 逐条审核，随后指示 dot 修改额度。
-
-## 产业与治理
-
-### OpenAI 企业用户把更多请求交给了前沿推理模型
-
-<a id="radar-openai-frontier-reasoning-demand"></a>
-
-- 来源：OpenAI Economic Research
-- 来源渠道：官方
-- 证据性质：作者研究
-- 原始日期：2026-12-02
-- 链接：https://openai.com/index/the-demand-for-frontier-intelligence/
-- 摘要：OpenAI 统计了 4 月 20 日至 11 月 22 日自家平台的用量。样本里，每位活跃企业用户每周发给前沿推理模型的请求，期末达到期初的 3.5 倍。用同样的口径看所有模型，则为 1.4 倍。这说明在这些用户的工作里，推理模型拿到的请求份额在上升。
-
-这种变化能否用模型进步来解释？团队比较了 19 个部门。GPT-5.6 相对 GPT-5.5 在 GDPval 上的得分提升，与对应部门推理请求份额增长的相关系数为 0.34。这 19 个部门的相关性有限，文章正文没有给出显著性检验结果，观察期内还有新模型上线。仅凭这些用量数据，无法判定性能提升促成了多少新增请求。
-
 ## 延伸阅读
-
-### 图表里的小字，模型接收到时还剩多少？
-
-<a id="radar-bytebytego-visual-embeddings"></a>
-
-- 主题：能力与证据
-- 来源：ByteByteGo
-- 来源渠道：Newsletter、博客
-- 证据性质：作者说明
-- 原始日期：2026-12-02
-- 链接：https://blog.bytebytego.com/p/how-llms-see-a-picture
-- 摘要：ByteByteGo 这篇入门讲解适合拿一张难读的图表对照着看。在常见架构里，图像被切成小块，视觉编码器提取特征，连接层再把它们转换成语言模型能接收的向量。整个过程可以直接保留位置和形状信息，无须先为图片写一段说明。
-
-如果分块尺寸固定，图片宽、高各翻一倍，原始块数会变成四倍。实际模型还可能先缩图或再压缩特征。排查小字识别失败时，可以把同一张图的全图和局部裁剪分别送入模型，比较哪一种输入能让它读对。
 
 ### 如果能完美预测一个细胞，研究者会改做哪项实验？
 

@@ -13,9 +13,81 @@ tags: []
 
 ## 今日の重要な変化
 
-- [日本語の音声AIが「Q」を「9」と記録した。EVAの模擬通話では、会話と実際の入力値を突き合わせると誤りが見える。](#radar-eva-multilingual-voice-agents)
-- [LangChainが文書アシスタントの主力モデルを切り替えた。質問1,000件当たりで新モデルは12ドル、従来のモデルは20ドル。回答には約2倍の時間がかかった。](#radar-langchain-docs-traces-answer-dpo)
-- [MolmoWeb 2のウェブ操作の成功率は強化学習後に64.8%から75.3%へ。有害な依頼の拒否率が伸びたのは、その前の教師あり微調整の段階だった。](#radar-molmoweb-2-live-rl)
+- [AIで人物を裸に見せるアプリなどへのEUの禁止措置が適用開始。欧州委はApple、Google、Metaの四つのサービスに情報提供を求めた。](#radar-eu-regulatory-app-distribution)
+- [Dotsの提供が、対応地域の18歳以上のChatGPT Plus利用者にも広がる。欧州経済領域、英国、スイスでも複数プランで利用対象を広げた。](#radar-dots-plus-regions)
+- [C3 AIは企業向けソフトを従量課金に移行。当面の業績を予測しにくくなったとして、通期見通しを取り下げた。](#radar-c3-code-guidance)
+
+## 産業とガバナンス
+
+### AIで人物を裸に見せるアプリへのEUの禁止措置が適用開始、欧州委が四つのサービスに照会
+
+<a id="radar-eu-regulatory-app-distribution"></a>
+
+- 出典：European Commission
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-12-02
+- リンク：https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply
+- 要約：EUでは12月2日、AIで人物を裸に見せるアプリなどを対象とする禁止措置が適用され始めた。本人の明示的な同意を得ず、特定可能な人物の身体の私的な部位や性行為をリアルに描写した画像・動画・音声を生成・加工する行為、児童性的虐待記録物を生成する行為が対象に含まれる。欧州委員会によれば、こうしたコンテンツの生成を防ぐ十分な技術的対策が、関連システムをEU市場に出す条件となる。同日、欧州委はデジタルサービス法に基づき、Google Play、AppleのApp Store、Google検索、Metaに情報提供を求めた。各サービスでの入手の可否や、拡散を防ぐ措置を尋ねている。 [EU規則2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng) · [欧州委員会による適用範囲の説明](https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en)
+
+### C3 AI、従量課金への移行で通期見通しを取り下げ
+
+<a id="radar-c3-code-guidance"></a>
+
+- 出典：C3 AI / SEC EDGAR
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-12-02
+- リンク：https://www.sec.gov/Archives/edgar/data/1577526/000157752626000186/ex991-fy27xq2earnings.htm
+- 要約：企業向けAIソフトを手がけるC3 AIは、従来個別に販売していたプラットフォームとアプリをC3 Codeに組み込み、従量課金に移行した。10月31日までの四半期売上高は5,320万ドル。同社は移行で当面の業績を予測しにくくなったとして、2027年4月期の通期見通しを取り下げた。一方、次の四半期の売上高は4,700万～5,700万ドルと見込む。
+
+### 米3機関がAIと暗号のリスク評価を公表、NSAは国家安全保障システムに移行加速を要請
+
+<a id="radar-us-agencies-cryptography"></a>
+
+- 出典：ONCD / NSA / CISA
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-12-02
+- リンク：https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/
+- 要約：米国家サイバー長官室、国家安全保障局（NSA）など3機関が共同声明を公表した。米国の技術企業は、先端AIモデルに関する最近の研究成果が、現在使われている暗号技術の一部の安全性に影響すると政府に報告した。3機関は企業と協議し、現時点でその成果が当該技術に差し迫った広範な脅威を及ぼすものではないと評価した。同日、NSAは米国の国家安全保障システムの所有者、運用者、供給事業者に、耐量子計算機暗号への移行を直ちに加速するよう求めた。 [NSAの国家安全保障システム向け勧告](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+
+## プロダクトと実際の導入
+
+### ChatGPT Plusの成人利用者にDotsを順次提供、欧州でも複数プランに拡大
+
+<a id="radar-dots-plus-regions"></a>
+
+- 出典：OpenAI
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-12-02
+- リンク：https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/
+- 要約：OpenAIは、対応地域の18歳以上のChatGPT Plus利用者に個人用アシスタントのDotsを順次提供する。欧州経済領域、英国、スイスでも複数プランで対象を広げ、同地域の18歳以上のPro利用者も使えるようにした。対象のPlusアカウントでも利用できるまでに時間がかかる場合がある。
+
+日本企業リバネスのCIOには、dotの側から注意を促すメッセージが届いた。OpenAIが紹介した事例によれば、Slackのモバイルアプリで開けるHTMLファイルは1 MB未満なのに、ワークショップ用のスライドには「1 MB以上」と書かれていた。dotが以前のやり取りと照合して、説明が逆になっていることに気付いた。 [プラン・年齢の条件](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) · [順次提供の案内](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) · [リバネスの事例](https://openai.com/business/customer-stories/leave-a-nest/)
+
+### AWS、企業の自社データセンターでClaudeとOpenAIモデルの推論を提供
+
+<a id="radar-aws-ai-factories-on-premises"></a>
+
+- 出典：Amazon Web Services
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-12-02
+- リンク：https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/
+- 要約：AWSは、企業のデータセンター内に設置するAWS AI Factoriesで、Amazon Bedrockを通じてClaudeとOpenAIのモデルを利用できると公表した。推論を実行する場所は顧客の施設内で、顧客は設置場所と電力を提供し、AWSがインフラを構築・運用する。入力と出力を自社のセキュリティ境界内に置く必要がある組織にとって、導入の選択肢が増える。利用できるモデルは地域によって異なる。 [設備と運用の分担に関するAWSの説明](https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents)
+
+### OpenAIとSpaceXが新たに合意、Grok BuildでOpenAIモデルを継続提供
+
+<a id="radar-grok-build-openai-agreement"></a>
+
+- 出典：OpenAI
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-12-02
+- リンク：https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/
+- 要約：8月28日、OpenAIは、SpaceXによるCursor買収を受けてCursorへのモデル供給契約を終了する方針を公表し、11月12日には供給期間を暫定的に延ばした。12月2日付で同じ告知に新たな合意を追記した。これにより、Grok Buildに名称を変えた開発ツールでOpenAIのモデルを引き続き利用できる。Astraを利用できる開発者や企業も増やす方針で、対象プランや開始日は今回の更新では公表していない。
 
 ## 能力とエビデンス
 
@@ -85,70 +157,7 @@ tags: []
 
 Rampの担当者2人によると、一部のPRは3つ目のInspectセッションに送られ、もう1人の承認が必要かどうかをStamp Buddyが判断する。人によるレビューが常に必要なコード領域もある。追加承認を省ける場合も、マージボタンを押すのはエンジニアだ。インタビューの49分32秒からがレビューの手順、52分17秒からが最終的なマージの責任についての説明だ。
 
-### 請求書JSONの形式適合率は62%から82%へ。金額の正しさは別に検証する
-
-<a id="radar-dailydose-grpo-json-schema"></a>
-
-- 出典：Daily Dose of Data Science / Avi Chawla
-- 情報経路：Newsletter、ブログ
-- エビデンス区分：著者の実測
-- 初出日：2026-12-03
-- リンク：https://blog.dailydoseofds.com/p/training-an-llm-to-generate-reliable-897
-- 要約：Avi Chawla氏は請求書から項目を抽出する200件の指示でQwen3-8Bを微調整した。1問につき4つの回答を生成し、得点の高い回答を優先して学ぶGRPOを使う。JSONとして読み込めなければ0点、読み込めても項目の定義に合わなければ0.5点、構造と型がそろえば満点だ。
-
-学習に使わなかった50問では、JSON Schemaに適合した回答が62%から82%に増えた。たとえば請求額120を210と転記しても、ほかの項目と構造が条件を満たせば満点になる。経理に渡せる精度を知るには、金額、通貨、日付、取引先を元の請求書と照合する評価が別に要る。
-
-<!-- radar-visual:grpo-local-remote-loop -->
-[![GRPOの手元のPythonループが方策学習、任意の参照モデル、推論環境をつなぐ4手順の図](<https://substack-post-media.s3.amazonaws.com/public/images/30ecb68b-fa0c-4782-9e22-08547af1db5e_680x390.png>)](<https://substack-post-media.s3.amazonaws.com/public/images/30ecb68b-fa0c-4782-9e22-08547af1db5e_680x390.png>)
-
-*番号を追うと、手元のPythonが候補を生成させ、方策の学習計算を依頼し、新しい重みを保存・同期してから再び候補を生成します。参照モデルの学習器は任意と明記されています。手元で制御していても重い計算はリモートH200で行い、ノートPCだけでこの学習を実行する図ではありません。 画像出典：[Daily Dose of Data Science / Avi Chawla](https://blog.dailydoseofds.com/p/training-an-llm-to-generate-reliable-897)。画像をクリックすると原寸で表示します。*
-<!-- /radar-visual:grpo-local-remote-loop -->
-
-## プロダクトと実際の導入
-
-### 登壇前日、dotが気づいた37枚目のスライド。ファイルサイズの条件が逆だった
-
-<a id="radar-leave-a-nest-dot-human-approval"></a>
-
-- 出典：OpenAI / Leave a Nest
-- 情報経路：公式
-- エビデンス区分：公式発表
-- 初出日：2026-12-02
-- リンク：https://openai.com/business/customer-stories/leave-a-nest/
-- 要約：リバネスのCIO、George Yoshida氏は、1 MB未満のHTMLファイルをSlackのモバイルアプリで開けると社内で確認していた。ところが登壇資料の37枚目には「1 MB以上」と残っていた。OpenAIが公表した導入事例によると、同氏が使うOpenAIのAIアシスタント「dot」は自ら食い違いに気づき、差し替え案と、間に合わなかった場合に壇上で訂正する言い方を知らせた。dotの通知には、スライドには手を加えていないとも記されていた。
-
-同社ではdotが設定を書き換える場面もある。社員がSlackでChatGPTの利用上限引き上げを申請すると、Yoshida氏が1件ずつ確認し、承認したものをdotに変更させる。
-
-## 産業とガバナンス
-
-### OpenAIの企業ユーザー、先端推論モデルに送るリクエストの割合が上昇
-
-<a id="radar-openai-frontier-reasoning-demand"></a>
-
-- 出典：OpenAI Economic Research
-- 情報経路：公式
-- エビデンス区分：著者の研究
-- 初出日：2026-12-02
-- リンク：https://openai.com/index/the-demand-for-frontier-intelligence/
-- 要約：OpenAIは4月20日から11月22日までの自社サービスの利用を集計した。調査対象のアクティブな企業ユーザー1人当たりで、先端推論モデルへの週次リクエストは期初の3.5倍になった。全モデルを同じ条件で数えると1.4倍。仕事で送るリクエストのうち、先端推論モデルに向かう割合が増えたことになる。
-
-モデルの性能向上と利用の伸びは、どこまで連動したのか。19部門について、GPT-5.5からGPT-5.6へのGDPvalのスコア改善幅と、各部門で推論モデルに送ったリクエストの割合の伸びを比べると、相関係数は0.34だった。19部門の間で見られた相関は限定的で、記事本文に統計的有意性の記載はない。期間中には新モデルも登場しており、性能向上がどれだけ利用を押し上げたかは、この数字だけでは判断できない。
-
 ## 深掘り
-
-### 図表の小さな文字は、モデルに届くまでにどれだけ残るのか
-
-<a id="radar-bytebytego-visual-embeddings"></a>
-
-- テーマ：能力とエビデンス
-- 出典：ByteByteGo
-- 情報経路：Newsletter、ブログ
-- エビデンス区分：著者の説明
-- 初出日：2026-12-02
-- リンク：https://blog.bytebytego.com/p/how-llms-see-a-picture
-- 要約：ByteByteGoの入門記事は、細かな文字を読み損ねた図表と一緒に読むと分かりやすい。よく使われる構成では、画像を小さな領域に分け、視覚エンコーダーが特徴を取り出し、接続層が言語モデルに渡せるベクトルへ変換する。先に説明文を作らなくても、位置や形の情報を伝えられる。
-
-領域の大きさが固定なら、画像の幅と高さをそれぞれ2倍にすると、元の領域数は4倍になる。実際には画像の縮小や特徴の圧縮が加わることもある。小さな文字が読めないときは、同じ図表の全体と一部を切り出した画像をそれぞれ入力し、どちらなら読み取れるかを試せる。
 
 ### 細胞を完全に予測できたら、次に選ぶ実験は変わるか
 

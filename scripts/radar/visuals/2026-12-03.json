@@ -37,24 +37,6 @@
         "caption": "2段の診断コードを比べると、赤い箇所だけがQから9に置き換わっています。同音で混同し得ても、発信者は文字と明示しており、ツールには誤った値が送られました。下の3項目は文字起こし、忠実性、訂正による会話の進展を別々に確認し、流暢さだけでは評価しません。"
       },
       "asset": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/NgNwFI9wZm0I5mlQqoVsb.png"
-    },
-    {
-      "id": "grpo-local-remote-loop",
-      "sourceUrl": "https://blog.dailydoseofds.com/p/training-an-llm-to-generate-reliable-897",
-      "originalImageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/30ecb68b-fa0c-4782-9e22-08547af1db5e_680x390.png",
-      "credit": "Daily Dose of Data Science / Avi Chawla",
-      "review": "accepted",
-      "zh": {
-        "heading": "发票 JSON 格式合规率从 62% 升到 82%，金额还要另查",
-        "alt": "GRPO教程中本地Python循环连接策略训练器、可选参考训练器和推理部署的四步关系图",
-        "caption": "顺着编号看，本地 Python 先采样候选，再把训练所需计算交给策略训练器，保存并同步新权重后继续采样；参考训练器在图中标为可选。本地负责控制循环，重计算在远程 H200 上，不表示笔记本电脑能独立完成这次训练。"
-      },
-      "ja": {
-        "heading": "請求書JSONの形式適合率は62%から82%へ。金額の正しさは別に検証する",
-        "alt": "GRPOの手元のPythonループが方策学習、任意の参照モデル、推論環境をつなぐ4手順の図",
-        "caption": "番号を追うと、手元のPythonが候補を生成させ、方策の学習計算を依頼し、新しい重みを保存・同期してから再び候補を生成します。参照モデルの学習器は任意と明記されています。手元で制御していても重い計算はリモートH200で行い、ノートPCだけでこの学習を実行する図ではありません。"
-      },
-      "asset": "https://substack-post-media.s3.amazonaws.com/public/images/30ecb68b-fa0c-4782-9e22-08547af1db5e_680x390.png"
     }
   ]
 }
