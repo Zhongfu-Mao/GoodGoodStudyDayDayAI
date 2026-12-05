@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "date": "2026-12-05",
+  "visuals": [
+    {
+      "id": "tsmc-arizona-fab-five-groundbreaking",
+      "sourceUrl": "https://www.whitehouse.gov/videos/president-trump-participates-in-a-groundbreaking-ceremony-at-tsmc-in-phoenix-az/",
+      "originalImageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/maxresdefault_0016d4.jpg?w=1200",
+      "credit": "The White House / 2026-12-04 video still",
+      "review": "accepted",
+      "zh": {
+        "heading": "台积电为亚利桑那第五座先进晶圆厂奠基，公布凤凰城南园区规划",
+        "alt": "凤凰城奠基现场，特朗普和台积电董事长魏哲家站在土堆后，身后是穿反光背心的工人",
+        "caption": "白宫当天视频的预览画面显示，特朗普与魏哲家手持铁铲参加凤凰城的奠基仪式。这场仪式对应台积电在亚利桑那的第五座先进晶圆厂，后方可见工人与工程设备。"
+      },
+      "ja": {
+        "heading": "TSMC、アリゾナ州で先端半導体の第5工場を起工、フェニックス南キャンパスの計画を公表",
+        "alt": "フェニックスの起工式で土盛りの後ろに立つトランプ大統領とTSMCの魏哲家会長。後方には反射ベストを着た作業員が並ぶ",
+        "caption": "ホワイトハウスが当日に公開した動画のプレビューでは、トランプ大統領と魏哲家会長がシャベルを手にしています。TSMCがアリゾナ州で建設する5棟目の先端半導体工場の起工式で、奥には作業員と建設機械が写っています。"
+      },
+      "asset": "https://www.whitehouse.gov/wp-content/uploads/2026/12/maxresdefault_0016d4.jpg?w=1200"
+    },
+    {
+      "id": "ash-libero-pro-scene-changes",
+      "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "originalImageUrl": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/_U5xwsja75NaK7znreP3F.png",
+      "credit": "Multiverse Computing / Ash, Figure 3",
+      "review": "accepted",
+      "zh": {
+        "heading": "Ash 把机器人模型压到约 15 亿参数，在 8 GB 边缘设备上跑通",
+        "alt": "LIBERO-PRO 仿真对比原版 π0.5 的灰柱和 Ash-Libero 的红柱，最大的差距出现在物体位置和环境变化",
+        "caption": "看最左两组，物体位置变化时，成功率从原版的 27% 升至 Ash-Libero 的 39%，环境变化时由 56% 到 67%。这张图采用 LIBERO-PRO 仿真数据，团队也用该基准选择最终检查点。"
+      },
+      "ja": {
+        "heading": "Ash、ロボットモデルを約15億パラメーターに圧縮し、8 GBのエッジ機で動作",
+        "alt": "LIBERO-PROのシミュレーションで元のπ0.5を灰色、Ash-Liberoを赤で比較。物体の位置と環境を変えた条件で差が大きい",
+        "caption": "左の2組を見ると、物体の位置を変えた条件では成功率が元のモデルの27%から39%に、環境を変えた条件では56%から67%になりました。LIBERO-PROでのシミュレーション結果で、チームは最終チェックポイントの選定にもこのベンチマークを使っています。"
+      },
+      "asset": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/_U5xwsja75NaK7znreP3F.png"
+    },
+    {
+      "id": "anthropic-openai-pretraining-loss",
+      "sourceUrl": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "originalImageUrl": "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png",
+      "credit": "Anthropic / Jared Kaplan, Figure 1",
+      "review": "accepted",
+      "zh": {
+        "heading": "Anthropic 公布 Claude 的预训练损失曲线，相近的损失对应不同的能力表现",
+        "alt": "Anthropic 与 OpenAI 各自的预训练损失曲线并列显示，两边的损失都随时间总体走低",
+        "caption": "左图是 Anthropic，右图是 OpenAI，两边都可以沿时间轴看到预训练损失总体下降。两家各自使用不同的数据集和计量单位，读图时只比较每张图内的走势。"
+      },
+      "ja": {
+        "heading": "AnthropicがClaudeの事前学習損失を公表、近い損失でも総合能力のスコアには差",
+        "alt": "AnthropicとOpenAIの事前学習損失を時系列で示した2枚のグラフ。どちらも長期的に低下している",
+        "caption": "左がAnthropic、右がOpenAIです。各社の事前学習損失は長期的に低下しており、縦軸のデータセットと単位が異なるため、グラフごとに時間に沿った変化を読み取ります。"
+      },
+      "asset": "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png"
+    },
+    {
+      "id": "aa-v5-cost-per-task-by-effort",
+      "sourceUrl": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5",
+      "originalImageUrl": "https://cdn.sanity.io/images/6vfeftx9/articles/7f7856d5471b905e5226622fe85ca3b9f12d389e-1930x1280.png",
+      "credit": "Artificial Analysis / Intelligence Index v5",
+      "review": "accepted",
+      "zh": {
+        "heading": "Artificial Analysis：比模型价格，要看做完同一道任务用了多少钱",
+        "alt": "Artificial Analysis v5 散点图，横轴为单题成本、纵轴为综合分，同一模型的不同推理设置以实线相连",
+        "caption": "顺着同一模型的连线看，改变推理强度会同时改变综合分和每道测试任务的成本。横轴用对数尺度表示 v5 评测任务的加权平均美元成本，数字随评测任务和推理设置而变。"
+      },
+      "ja": {
+        "heading": "Artificial Analysis：モデルの料金は、同じ仕事を終えるまでのコストで比べる",
+        "alt": "Artificial Analysis v5の散布図。横軸が1タスクあたりの費用、縦軸が総合スコアで、同じモデルの推論設定を実線で結んでいる",
+        "caption": "同じモデルの点を結ぶ線をたどると、推論の強度を変えたときの総合スコアと費用の変化が一緒にわかります。横軸はv5の評価タスク1件あたりの加重平均費用（米ドル）を対数目盛で示しており、費用はタスクや推論設定で変わります。"
+      },
+      "asset": "https://cdn.sanity.io/images/6vfeftx9/articles/7f7856d5471b905e5226622fe85ca3b9f12d389e-1930x1280.png"
+    }
+  ]
+}
