@@ -5,8 +5,13 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
+coverImage: /images/radar/daily-ai-radar-2026-12-05-infographic.webp
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-05.mp3
+audioDuration: 1286
+audioSize: 10290826
 plainSummary: "NVIDIA 延迟提交季报并披露财报内控缺陷，SpaceX 公布 GPU 租赁合同的购置上限和付款条件。台积电为亚利桑那第五座先进晶圆厂奠基，确认美国总投资计划维持在 2,650 亿美元。"
-draft: true
+audioNotice: 本期音频由 NotebookLM 根据本期中文定稿生成。
+draft: false
 tags: []
 ---
 

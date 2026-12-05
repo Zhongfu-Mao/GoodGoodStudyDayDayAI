@@ -5,8 +5,13 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
+coverImage: /images/radar/daily-ai-radar-2026-12-05.ja-infographic.webp
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-05.ja.mp3
+audioDuration: 1334
+audioSize: 10675139
 plainSummary: "NVIDIAが四半期報告書の提出延期と財務報告の内部統制の重大な不備を公表し、SpaceXはGPU機器の購入上限とリースの支払い条件を開示した。TSMCはアリゾナ州で第5工場を起工し、米国への総投資計画は2,650億ドルを維持した。"
-draft: true
+audioNotice: 音声は本号の日本語本文をもとにNotebookLMが生成しました。
+draft: false
 tags: []
 ---
 
