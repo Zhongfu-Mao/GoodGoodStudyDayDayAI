@@ -80,8 +80,9 @@ describe('daily V2 content contract', () => {
     const zh = report().replace('播客、Newsletter', '新闻报道').replace('作者实测', '记者调查');
     const ja = report('ja').replace('ポッドキャスト、Newsletter', '報道').replace('著者の実測', '取材調査');
     const meta = parseFrontmatter(zh);
-    expect(buildInfographicBrief(meta, meta.body).sections[0].items[0].context)
-      .toContain('记者调查 · 新闻报道');
+    expect(buildInfographicBrief(meta, meta.body).sections[0].items[0]).toMatchObject({
+      context: expect.stringContaining('记者调查 · 新闻报道'),
+    });
     expect(inspectRadarV2(zh)).toEqual([]);
     expect(inspectRadarV2(ja)).toEqual([]);
     expect(compareRadarV2(zh, ja)).toBe(true);
