@@ -5,10 +5,12 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
+plainSummary: 欧盟针对 AI「脱衣」应用的禁令开始适用，Dots 开始面向受支持地区的成年 ChatGPT Plus 用户分批开放，C3 AI 转向按使用量计费并撤回全年业绩指引。本期还追踪 AWS 如何把推理带进客户机房，以及日语语音客服为何把字母 Q 填成数字 9。
 coverImage: /images/radar/daily-ai-radar-2026-12-03-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-03.mp3
 audioDuration: 1393
 audioSize: 11148269
+audioNotice: 本期音频由 NotebookLM 根据本期中文定稿生成。
 draft: false
 tags: []
 ---

@@ -5,10 +5,12 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
+plainSummary: EUでAIを使って人物を裸に見せるアプリへの禁止措置が適用され、Dotsは対応地域のChatGPT Plusの成人利用者にも順次提供される。C3 AIの従量課金への移行と通期見通しの取り下げ、AWSが顧客の施設内で提供する推論、日本語の音声AIが文字のQを数字の9と入力した事例も取り上げる。
 coverImage: /images/radar/daily-ai-radar-2026-12-03.ja-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-03.ja.mp3
 audioDuration: 1111
 audioSize: 8889826
+audioNotice: 音声は本号の日本語本文をもとにNotebookLMが生成しました。
 draft: false
 tags: []
 ---
