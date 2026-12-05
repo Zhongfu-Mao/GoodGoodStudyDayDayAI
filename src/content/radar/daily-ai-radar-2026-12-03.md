@@ -5,7 +5,11 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
-draft: true
+coverImage: /images/radar/daily-ai-radar-2026-12-03-infographic.webp
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-03.mp3
+audioDuration: 1393
+audioSize: 11148269
+draft: false
 tags: []
 ---
 
