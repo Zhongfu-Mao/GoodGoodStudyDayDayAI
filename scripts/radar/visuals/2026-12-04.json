@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "date": "2026-12-04",
+  "visuals": [
+    {
+      "id": "muse-charm-carried-with-keys",
+      "sourceUrl": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+      "originalImageUrl": "https://about.fb.com/wp-content/uploads/2026/12/01_Muse-Charm-goes-everywhere-you-go_Carousel-02.jpg?w=1200",
+      "credit": "Meta Newsroom",
+      "review": "accepted",
+      "zh": {
+        "heading": "Meta Muse Charm 开始在美国门店限量销售",
+        "alt": "黑色 Muse Charm 与钥匙挂在一起，设备屏幕上显示 Muse 角色",
+        "caption": "把钥匙和设备放在一起，就能看出 Muse Charm 的随身挂件形态。设备自己的屏幕显示 Muse 角色，这是 Meta 给同一个助手增加的独立硬件入口。"
+      },
+      "ja": {
+        "heading": "MetaのMuse Charm、米国の実店舗でも数量限定で販売開始",
+        "alt": "鍵と一緒に下げた黒いMuse Charm。本体の画面にはMuseのキャラクターが表示されている",
+        "caption": "鍵と並んでいるので、アクセサリーのように持ち歩ける大きさがわかります。本体の画面にはMuseのキャラクターが表示されており、同じアシスタントに専用端末から話しかけられます。"
+      },
+      "asset": "https://about.fb.com/wp-content/uploads/2026/12/01_Muse-Charm-goes-everywhere-you-go_Carousel-02.jpg?w=1200"
+    },
+    {
+      "id": "gemini-mid-turn-system-input",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "originalImageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/inline_option_2_infra_2352x1458.width-1200.format-webp.webp",
+      "credit": "Google / The Keyword",
+      "review": "accepted",
+      "zh": {
+        "heading": "Gemini API：长会话可以中途改规则，不必改写已缓存的开头",
+        "alt": "Google 示例中，初始指令和前 12 轮保留在缓存前缀，第 13 轮通过 system_input 撤下发布工具并加入日志工具",
+        "caption": "上半部的原指令和前 12 轮保持原样。演示在第 13 轮用 system_input 撤下 create_release、加入 get_logs，随后助手回复可以查日志，展示了工具变更怎样与早先的缓存前缀共存。"
+      },
+      "ja": {
+        "heading": "Gemini API：長い会話の途中でルールを変えても、キャッシュ済みの冒頭は書き換えない",
+        "alt": "Googleの例では初期指示と最初の12ターンをキャッシュ済みのまま保ち、13ターン目のsystem_inputでリリース用ツールを外し、ログ用ツールを加える",
+        "caption": "上段の初期指示と最初の12ターンはそのままです。13ターン目のsystem_inputでcreate_releaseを外してget_logsを追加すると、アシスタントはログを確認できると答えます。会話の冒頭を保ったままツールを入れ替えられる例です。"
+      },
+      "asset": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/inline_option_2_infra_2352x1458.width-1200.format-webp.webp"
+    },
+    {
+      "id": "langsmith-content-studio-revision",
+      "sourceUrl": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+      "originalImageUrl": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b11ac94b89702bf3acd2ecf_Content%20Studio%20Goals%202.png",
+      "credit": "LangChain / LangSmith Engine",
+      "review": "accepted",
+      "zh": {
+        "heading": "LangSmith Engine Goals：生成没出错，为什么用户还是不用成品？",
+        "alt": "LangSmith Engine 的案例界面，显示修改片尾时重新生成了原已批准的镜头，底部列出此次运行记录",
+        "caption": "看底部的运行记录：用户要求改片尾，生成过程却连已经通过的镜头、节奏和画面也改了。界面把这次运行与内容是否发布联系起来，团队据此把修改范围缩到相关镜头。"
+      },
+      "ja": {
+        "heading": "LangSmith Engine Goals：生成は成功したのに、なぜ成果物が使われないのか",
+        "alt": "LangSmith Engineの事例画面。エンディングの修正で承認済みのシーンも再生成され、下部にその実行履歴が示されている",
+        "caption": "下部の実行履歴では、エンディングだけの修正依頼で承認済みのシーンや映像、タイミングまで変わっています。画面はこの実行をコンテンツが公開されたかどうかと結び付けており、チームは修正範囲を該当シーンに絞りました。"
+      },
+      "asset": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b11ac94b89702bf3acd2ecf_Content%20Studio%20Goals%202.png"
+    }
+  ]
+}
