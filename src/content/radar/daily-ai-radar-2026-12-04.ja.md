@@ -5,8 +5,13 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
+coverImage: /images/radar/daily-ai-radar-2026-12-04.ja-infographic.webp
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-04.ja.mp3
+audioDuration: 1245
+audioSize: 9961056
 plainSummary: "米国で、新たに系統接続するAIデータセンターなどの追加費用を定める法律が成立した。Qwen4は重みを公開し、MiniMaxはM4のAPIを提供開始。3Mは営業部門で使ってきたAWS Quickを従業員3万人に広げる計画を発表した。"
-draft: true
+audioNotice: 音声は本号の日本語本文をもとにNotebookLMが生成しました。
+draft: false
 tags: []
 ---
 

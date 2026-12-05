@@ -5,8 +5,13 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
+coverImage: /images/radar/daily-ai-radar-2026-12-04-infographic.webp
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-04.mp3
+audioDuration: 1184
+audioSize: 9472044
 plainSummary: "美国新法明确，新并网的 AI 数据中心等计算设施须承担相应的新增用电成本。通义千问开放 Qwen4 权重，MiniMax 开放 M4 API。3M 计划把已在销售团队使用的 AWS Quick 推向 3 万名员工。"
-draft: true
+audioNotice: 本期音频由 NotebookLM 根据本期中文定稿生成。
+draft: false
 tags: []
 ---
 
