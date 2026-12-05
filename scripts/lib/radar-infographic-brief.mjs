@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
 import { normalizeNewlines, stripMarkdown } from './markdown.mjs';
-import { parseRadarV2, inspectRadarV2, EVIDENCE, CHANNELS } from './radar-format.mjs';
+import { parseRadarV2, inspectRadarV2, CHANNELS } from './radar-format.mjs';
 
 const SECTION_TYPES = [
   ['engineering', /AI\s*Engineering|AIエンジニアリング|架构|アーキテクチャ|Architecture/i],
@@ -61,7 +61,7 @@ export function buildInfographicBrief(meta, body) {
           id: item.id,
           title: item.title,
           facts: item.facts,
-          context: `${item.published} · ${EVIDENCE[item.evidence][doc.lang === 'ja' ? 1 : 0]} · ${item.channels.map((c) => CHANNELS[c][doc.lang === 'ja' ? 1 : 0]).join(' / ')}`,
+          context: `${item.published} · ${item.evidenceLabel} · ${item.channels.map((c) => CHANNELS[c][doc.lang === 'ja' ? 1 : 0]).join(' / ')}`,
         })),
     }));
     return {

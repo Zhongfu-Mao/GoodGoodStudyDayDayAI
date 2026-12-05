@@ -5,6 +5,7 @@ import { normalizeRadarUrl } from './radar-url.mjs';
 export const V2_FROM = '2026-10-20';
 export const TOPICS = taxonomy.dailyV2.topics;
 export const CHANNELS = {
+  news: ['新闻报道', '報道'],
   blog: ['博客', 'ブログ'],
   official: ['官方', '公式'],
   paper: ['论文', '論文'],
@@ -14,11 +15,11 @@ export const CHANNELS = {
   x: ['X', 'X'],
 };
 export const EVIDENCE = {
-  official_claim: ['官方宣称', '公式発表', '作者说明', '著者の説明', '项目说明', 'プロジェクト説明'],
+  official_claim: ['官方宣称', '公式発表', '作者说明', '著者の説明', '项目说明', 'プロジェクト説明', '公开披露', '公表資料'],
   author_test: ['作者实测', '著者の実測'],
   independent: ['独立复现', '独立再現'],
   opinion: ['观点推演', '見解・推論'],
-  research: ['作者研究', '著者の研究'],
+  research: ['作者研究', '著者の研究', '记者调查', '取材調査'],
 };
 export const topicKey = (title) =>
   Object.keys(TOPICS).find((key) => Object.values(TOPICS[key]).includes(title));
@@ -69,6 +70,7 @@ export function parseRadarV2(source) {
     for (const [i, h] of headings.entries()) {
       const content = block.content.slice(h.index + h[0].length, headings[i + 1]?.index);
       const channelText = field(content, ['来源渠道', '情報経路']);
+      const evidenceLabel = field(content, ['证据性质', 'エビデンス区分']);
       items.push({
         id: content.match(/<a id="radar-([a-z0-9-]+)"><\/a>/)?.[1] ?? '',
         title: h[1].trim(),
@@ -81,7 +83,8 @@ export function parseRadarV2(source) {
           .split(/\s*[、,]\s*/)
           .filter(Boolean)
           .map((v) => enumKey(v, CHANNELS) ?? v),
-        evidence: enumKey(field(content, ['证据性质', 'エビデンス区分']), EVIDENCE),
+        evidence: enumKey(evidenceLabel, EVIDENCE),
+        evidenceLabel,
         published: field(content, ['原始日期', '初出日']),
         observed: field(content, ['观察日期', '確認日']),
         link: field(content, ['链接', 'リンク']),

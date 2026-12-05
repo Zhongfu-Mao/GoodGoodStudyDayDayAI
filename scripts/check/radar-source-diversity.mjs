@@ -122,6 +122,12 @@ function buildSourceAliases(config) {
 function originalPublisher(item, aliases) {
   const url = new URL(item.link);
   const host = url.hostname.replace(/^www\./, '');
+  if (host === 'sec.gov') {
+    // An EDGAR archive path identifies the filing record by CIK. The SEC also
+    // publishes its own notices on this host, outside the filing archive.
+    const cik = url.pathname.match(/^\/Archives\/edgar\/data\/0*(\d+)\//i)?.[1];
+    if (cik) return { name: `EDGAR CIK: ${cik}`, kind: 'canonical', label: item.source };
+  }
   if (host === 'github.com') {
     const owner = url.pathname.split('/').filter(Boolean)[0]?.toLowerCase();
     return {
