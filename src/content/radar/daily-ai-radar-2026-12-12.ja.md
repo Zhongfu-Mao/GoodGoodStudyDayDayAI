@@ -5,6 +5,7 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
+coverImage: /images/radar/daily-ai-radar-2026-12-12.ja-infographic.webp
 plainSummary: "12月12日正午時点の動きを振り返る。GPT-6.3 Astraの段階提供が始まり、Karmanはデータセンター冷却設備の資金を調達。Datasette AgentがGraphQLクエリの作成とテストを支援する。"
 tags: []
 ---

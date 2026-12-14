@@ -5,6 +5,7 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
+coverImage: /images/radar/daily-ai-radar-2026-12-10-infographic.webp
 plainSummary: "博通季度 AI 半导体营收达 223 亿美元。谷歌为部分 Workspace 新客户开放 Gemini 代理。NVIDIA 补交季报，披露云伙伴融资与履约风险。"
 tags: []
 ---

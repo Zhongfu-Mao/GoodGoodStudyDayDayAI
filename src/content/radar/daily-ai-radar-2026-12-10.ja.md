@@ -5,6 +5,7 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
+coverImage: /images/radar/daily-ai-radar-2026-12-10.ja-infographic.webp
 plainSummary: "Broadcomの四半期AI半導体売上高は223億ドル。GoogleはWorkspaceの一部新規顧客にGeminiエージェントを提供。NVIDIAは遅れて四半期報告書を提出し、クラウド事業者の資金調達や契約履行のリスクを開示した。"
 tags: []
 ---

@@ -5,6 +5,7 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
+coverImage: /images/radar/daily-ai-radar-2026-12-11-infographic.webp
 plainSummary: "据报道，NVIDIA 拟保留供云商整机的产权。Meta 向澳洲小企业推出 Muse。谷歌更新 SynthID 检测，图片核验 API 仍需申请。"
 tags: []
 ---

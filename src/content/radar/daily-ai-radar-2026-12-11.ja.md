@@ -5,6 +5,7 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
+coverImage: /images/radar/daily-ai-radar-2026-12-11.ja-infographic.webp
 plainSummary: "米報道によると、NVIDIAはクラウド向け機器の所有権を保持する案を提示。Metaは豪州の小規模事業者向けにMuseを提供。GoogleはSynthIDを更新し、画像検証APIは引き続き申請制。"
 tags: []
 ---

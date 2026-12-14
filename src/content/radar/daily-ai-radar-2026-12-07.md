@@ -5,6 +5,7 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
+coverImage: /images/radar/daily-ai-radar-2026-12-07-infographic.webp
 plainSummary: "美国司法部长称，目前没有证据表明 NVIDIA 违反刑法，下游对华转运调查仍在进行。澳大利亚支付公司 Tyro 选定 Cognizant 合作三年，拟整合商户数据并引入 AI 工具。"
 tags: []
 ---
