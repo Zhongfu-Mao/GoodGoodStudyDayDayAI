@@ -5,6 +5,11 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-14.ja.mp3
+audioDuration: 1137
+audioSize: 9100269
+audioNotice: この音声は、NotebookLMが本号の日本語原稿を基に生成しました。
+coverImage: /images/radar/daily-ai-radar-2026-12-14.ja-infographic.webp
 plainSummary: "LGのロボット用AIソフトがUL 3115認証を取得。機体は対象外。Simon WillisonはAstraで静止画6枚をアニメ化。EveryはAIの失敗から修正ルールを作り、人が承認して保存する手順を紹介。"
 tags: []
 ---

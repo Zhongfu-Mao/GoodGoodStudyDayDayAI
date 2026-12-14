@@ -5,6 +5,11 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-14.mp3
+audioDuration: 1290
+audioSize: 10320083
+audioNotice: 本期音频由 NotebookLM 根据本期中文定稿生成。
+coverImage: /images/radar/daily-ai-radar-2026-12-14-infographic.webp
 plainSummary: "LG 的机器人 AI 软件获得 UL 3115 认证，硬件不在范围内。Simon Willison 用 Astra 把六张静态图做成动画。Every 介绍如何把 AI 的具体失误改成经人工批准的规则。"
 tags: []
 ---
