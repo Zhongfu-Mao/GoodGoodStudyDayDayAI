@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "date": "2026-12-09",
+  "visuals": [
+    {
+      "id": "nano-banana-3-transparent-stickers",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "originalImageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp",
+      "credit": "Google / Nano Banana 3",
+      "review": "accepted",
+      "zh": {
+        "heading": "Nano Banana 3 开始推出，可选中对象改图，也能把平面图拆层",
+        "alt": "六枚贴纸叠在棋盘格上，圆章、邮票和四角星的外轮廓各不相同",
+        "caption": "看左下角邮票的齿边和中间星形的凹角，棋盘格一直延伸到轮廓边缘。这里展示的是透明背景效果，不能据此判断模型能否还原被遮挡的原图。"
+      },
+      "ja": {
+        "heading": "Nano Banana 3の提供開始、画像内の対象を選んで編集、レイヤー分けも可能に",
+        "alt": "市松模様の上に丸い印章や切手、四つ角の星など、輪郭の異なるステッカーが6枚並ぶ",
+        "caption": "左下の切手のギザギザや下段中央の星のくぼみまで、市松模様が見えます。背景の透過を示す例で、隠れていた元の絵を復元できたかどうかは分かりません。"
+      },
+      "asset": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/04_-_Transparent_stickers.width-1200.format-webp.webp"
+    },
+    {
+      "id": "whatsapp-scam-alert-payment",
+      "sourceUrl": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
+      "originalImageUrl": "https://about.fb.com/wp-content/uploads/2026/12/WA-Scam-Alert__Header.jpg",
+      "credit": "Meta / WhatsApp",
+      "review": "accepted",
+      "zh": {
+        "heading": "持续追踪｜WhatsApp 将诈骗提醒从有限测试扩大到更多用户",
+        "alt": "WhatsApp 在索要 200 美元背景调查费的消息下方显示诈骗警告，并提供屏蔽和暂时继续聊天两个选项",
+        "caption": "示例中的招聘方要求先付 200 美元，并承诺退款再返 20 美元。下方提示的是“可能有诈”，用户仍可点开详情，再决定屏蔽还是继续聊。"
+      },
+      "ja": {
+        "heading": "続報｜WhatsAppの詐欺警告、限定テストから提供範囲を拡大",
+        "alt": "身元調査費として200ドルを求めるメッセージの下に、詐欺の警告と、ブロックするか会話を続けるかの選択肢が表示される",
+        "caption": "この例では、採用担当者を名乗る相手が200ドルの前払いを求め、後で返金してさらに20ドルを還元すると約束しています。表示は「詐欺の可能性があります」にとどまり、詳しい理由を見てからブロックするか会話を続けるかを選べます。"
+      },
+      "asset": "https://about.fb.com/wp-content/uploads/2026/12/WA-Scam-Alert__Header.jpg"
+    },
+    {
+      "id": "specter-bench-ranking",
+      "sourceUrl": "https://huggingface.co/blog/allenai/specter3",
+      "originalImageUrl": "https://www.datocms-assets.com/64837/1796702454-specter-bench-ranking-results-dec07.png",
+      "credit": "Ai2 / SPECTER-Bench",
+      "review": "accepted",
+      "zh": {
+        "heading": "Ai2 开放 SPECTER3，让科学检索从标题摘要扩展到更长的全文",
+        "alt": "SPECTER-Bench 排序测试的横向条形图，浅绿色标出 SPECTER3 的 large、base 和 small 三款模型",
+        "caption": "浅绿色三条从上到下分别为 0.845、0.828、0.802。这里比较的是 54 个测试集上前十条结果的平均排序得分（nDCG@10），越高越好，不是检索命中率。"
+      },
+      "ja": {
+        "heading": "Ai2がSPECTER3を公開、論文のタイトルや要旨だけでなく長い本文も検索に活用",
+        "alt": "SPECTER-Benchのランキング評価。横棒のうち明るい緑がSPECTER3のlarge、base、smallを示す",
+        "caption": "明るい緑の棒は上から順に0.845、0.828、0.802です。54のテストセットで上位10件の並びを評価した平均スコア（nDCG@10）で、高いほど良く、検索のヒット率とは異なります。"
+      },
+      "asset": "https://www.datocms-assets.com/64837/1796702454-specter-bench-ranking-results-dec07.png"
+    }
+  ]
+}

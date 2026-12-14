@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "date": "2026-12-13",
+  "exception": "两张原图分别解释架构设计的引用关系和 MCP 服务器的用途。采访和订阅成本案例不配装饰图，登录插件也不拿其他版本的界面代替。",
+  "visuals": [
+    {
+      "id": "raschka-architecture-lineage",
+      "sourceUrl": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "originalImageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/a8592ecc-e30b-4597-b341-5c0dca72be6e_4000x3520.png",
+      "asset": "https://substack-post-media.s3.amazonaws.com/public/images/a8592ecc-e30b-4597-b341-5c0dca72be6e_4000x3520.png",
+      "credit": "Sebastian Raschka, Ahead of AI, Figure 1",
+      "review": "accepted",
+      "zh": {
+        "heading": "Raschka 追溯大模型架构：哪些有论文引用，哪些只是设计相似？",
+        "alt": "中美模型架构时间线，左列是美国团队，右列是中国团队，实线箭头与虚线表示不同依据",
+        "caption": "沿上方红色 RoPE 实线从右侧的 RoFormer 读到左侧的 LLaMA，可以找到明确引用。Primer 与 Kimi Linear 之间的虚线只表示设计相似。"
+      },
+      "ja": {
+        "heading": "大規模言語モデルの設計をたどる：論文で引用された技術と、よく似た設計の違い",
+        "alt": "米中のモデル設計の年表。左が米国、右が中国のチームで、実線の矢印と点線で根拠を区別",
+        "caption": "上部の赤い実線を右のRoFormerから左のLLaMAへたどると、RoPEの引用関係が分かる。PrimerとKimi Linearを結ぶ点線は設計の類似だけを表す。"
+      }
+    },
+    {
+      "id": "bytebytego-mcp-boundaries",
+      "sourceUrl": "https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every",
+      "originalImageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/c16da429-0988-47ba-81ba-b0391d845c4b_1695x2048.png",
+      "asset": "https://substack-post-media.s3.amazonaws.com/public/images/c16da429-0988-47ba-81ba-b0391d845c4b_1695x2048.png",
+      "credit": "ByteByteGo, EP236",
+      "review": "accepted",
+      "zh": {
+        "heading": "代理排查网页故障，先接浏览器还是先接数据库？",
+        "alt": "九种 MCP 服务器按任务分成四组，左上并列展示 Playwright 和 Chrome DevTools",
+        "caption": "左上两张卡片把操作和观察分开：Playwright 可以重现用户动作，Chrome DevTools 则帮助查明浏览器发出了什么请求。"
+      },
+      "ja": {
+        "heading": "エージェントにウェブの不具合を調べさせるなら、ブラウザーとデータベースのどちらを先につなぐか",
+        "alt": "九つのMCPサーバーを用途別に4組に分け、左上にはPlaywrightとChrome DevToolsを並べた図",
+        "caption": "左上の2枚は操作と観察を分けている。Playwrightで利用者の操作を再現し、Chrome DevToolsでブラウザーが送ったリクエストを調べられる。"
+      }
+    }
+  ]
+}

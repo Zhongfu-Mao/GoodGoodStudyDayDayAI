@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "date": "2026-12-10",
+  "visuals": [
+    {
+      "id": "gemini-admin-setup",
+      "sourceUrl": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "originalImageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Admin_console_for_Gemini.max-2200x2200.png",
+      "credit": "Google Workspace / Gemini",
+      "review": "accepted",
+      "zh": {
+        "heading": "Gemini 代理进入 Workspace，团队 minis 用自己的账号工作",
+        "alt": "Gemini 管理控制台将连接数据、分配许可和设置支出上限列为三项独立操作",
+        "caption": "中间三行分别管理数据源、人员许可和支出上限。给员工开通 Gemini 和把某份私有文件分享给团队 mini，是两件要分开处理的事。"
+      },
+      "ja": {
+        "heading": "GeminiエージェントがWorkspaceに、チーム用miniは独自のアカウントで働く",
+        "alt": "Geminiの管理画面でデータ接続、ライセンスの割り当て、支出上限の設定が別々の項目として並ぶ",
+        "caption": "中央の3行はデータソース、利用者のライセンス、支出上限の設定です。社員にGeminiの利用を許可することと、チームのminiに個人のファイルを共有することは別の操作です。"
+      },
+      "asset": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Admin_console_for_Gemini.max-2200x2200.png"
+    },
+    {
+      "id": "claude-explore-klaviyo",
+      "sourceUrl": "https://claude.com/resources/articles/explore-artifacts",
+      "originalImageUrl": "https://assets.claude.com/0dd1572dac37f5e1c2fe60460c25532074485c7a.png",
+      "credit": "Anthropic / Claude Explore · Klaviyo",
+      "review": "accepted",
+      "zh": {
+        "heading": "Claude Explore 让员工发现和复用已有权限的同事作品",
+        "alt": "Claude Explore 页面左侧展示 Klaviyo 的购物季接口调用仪表板，右侧并列增长计算器等作品",
+        "caption": "左边的大卡片跟踪黑色星期五至网络星期一期间的接口调用，右上角则是增长计算器。两种工具可以在同一页找到，但能看到哪些作品仍取决于已有权限。"
+      },
+      "ja": {
+        "heading": "Claude Explore、権限のある同僚の成果物を見つけて再利用",
+        "alt": "Claude Exploreで、Klaviyoのセール期間中のインターフェース利用状況を示すダッシュボードの右に成長率の計算ツールなどが並ぶ",
+        "caption": "左の大きなカードではブラックフライデーからサイバーマンデーまでの呼び出し状況を追えます。右上の計算ツールも同じページで探せますが、表示されるのはもともと閲覧権限のある作品だけです。"
+      },
+      "asset": "https://assets.claude.com/0dd1572dac37f5e1c2fe60460c25532074485c7a.png"
+    },
+    {
+      "id": "cuga-poll-precheck",
+      "sourceUrl": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "originalImageUrl": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/MB2nCExtLoGpRmi5lamIU.png",
+      "credit": "IBM Research / CUGA",
+      "review": "accepted",
+      "zh": {
+        "heading": "IBM CUGA 的仓库监看案例：先判断有没有变化，再调用模型",
+        "alt": "CUGA 架构图中，定时器预检直接通往工具层，主管代理和子代理用绿色高亮",
+        "caption": "从 Timers 沿着 pre-check 的箭头走，程序可以直接查询工具，绕过绿色的模型调用区。这样，即使定时器反复触发，仓库没变化时也不必调用模型。"
+      },
+      "ja": {
+        "heading": "IBM CUGAのリポジトリ監視：変更を確かめてからモデルを呼ぶ",
+        "alt": "CUGAの構成図。タイマーの事前チェックはツールに直結し、統括エージェントとサブエージェントが緑で強調されている",
+        "caption": "Timersからpre-checkの矢印をたどると、緑色のモデル呼び出し部分を通らずにツールへ届きます。タイマーが何度作動しても、リポジトリに変化がなければモデルを呼び出す必要はありません。"
+      },
+      "asset": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/MB2nCExtLoGpRmi5lamIU.png"
+    }
+  ]
+}

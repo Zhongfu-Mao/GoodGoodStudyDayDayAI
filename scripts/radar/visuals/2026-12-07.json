@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "date": "2026-12-07",
+  "visuals": [
+    {
+      "id": "nvidia-senate-hearing-huang",
+      "sourceUrl": "https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080",
+      "originalImageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-760w,f_avif,q_auto:best/rockcms/2026-12/261203-Jensen-Huang-ew-343p-6394ef.jpg",
+      "asset": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-760w,f_avif,q_auto:best/rockcms/2026-12/261203-Jensen-Huang-ew-343p-6394ef.jpg",
+      "credit": "Anna Moneymaker / Getty via NBC News",
+      "review": "accepted",
+      "zh": {
+        "heading": "持续追踪｜美国司法部长称未掌握 NVIDIA 涉刑事违法的证据，下游转运调查仍在继续",
+        "alt": "黄仁勋坐在美国参议院银行委员会的听证席上，面前是话筒。",
+        "caption": "照片拍的是黄仁勋在参议院作证，并非 12 月 6 日司法部长受访的现场。两次公开表态要分开看：后者谈的是司法部目前掌握的证据。"
+      },
+      "ja": {
+        "heading": "続報｜米司法長官、NVIDIAの刑事法違反を示す証拠はないと説明、販売先から中国への転送は捜査中",
+        "alt": "米上院銀行委員会の公聴会で、マイクの前の証言席に座るジェンスン・フアン氏。",
+        "caption": "写真はフアン氏が上院で証言したときのもので、12月6日の司法長官へのインタビューではありません。司法長官が説明したのは、その時点で司法省が把握していた証拠についてです。"
+      }
+    },
+    {
+      "id": "ffr-robot-lineup",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/ff-robotics-ffr-announces-429-robots-sold-in-november-setting-another-monthly-record-and-delivers-first-ff-master-mini-and-fx-aegis-classic-edu-robots-and-educational-materials-to-a-top-california-school-district-302958705.html",
+      "originalImageUrl": "https://mmx.prnewswire.com/media/MS2048434/20261206184317EST_image_1.jpg?id=OA3116711&p=medium",
+      "asset": "https://mmx.prnewswire.com/media/MS2048434/20261206184317EST_image_1.jpg?id=OA3116711&p=medium",
+      "credit": "FF EAI Robotics Ecosystem / PR Newswire",
+      "review": "accepted",
+      "zh": {
+        "heading": "FFR 称首次向加州公立学区交付教育机器人和教材",
+        "alt": "仓库内，左侧是带轮式底座的机器人和四足机器人，右侧是高矮不同的双足机器人。",
+        "caption": "左右两侧展示的是厂商的多款机型，不是学区收货现场。不能按图中台数推断交付量，也不能据此判断哪些设备已进课堂。"
+      },
+      "ja": {
+        "heading": "FFR、カリフォルニア州の公立学区に教育用ロボットと教材を初納入と発表",
+        "alt": "倉庫内で左に車輪付きの機体と四足歩行ロボット、右に大きさの異なる二足歩行ロボットが並ぶ。",
+        "caption": "メーカーが複数の機種を並べた写真で、学区が納入を受けた場面ではありません。写っている台数から納入数や教室での利用状況は判断できません。"
+      }
+    },
+    {
+      "id": "software-factory-review-gates",
+      "sourceUrl": "https://www.dailydoseofds.com/p/anatomy-of-an-ai-software-factory/",
+      "originalImageUrl": "https://storage.ghost.io/c/3f/df/3fdf6ed2-17ac-4b12-a693-8078bd13e748/content/images/2026/12/3_2129601046867795968.png",
+      "asset": "https://storage.ghost.io/c/3f/df/3fdf6ed2-17ac-4b12-a693-8078bd13e748/content/images/2026/12/3_2129601046867795968.png",
+      "credit": "Avi Chawla / Daily Dose of Data Science",
+      "review": "accepted",
+      "zh": {
+        "heading": "一张搜索框工单，怎样让写代码的代理不再给自己打分",
+        "alt": "从实现到合并的流程图：自动检查失败就回到实现者，通过后由只读验收代理和审批代理接手。",
+        "caption": "左侧虚线把检查失败的改动退回实现者，右侧则把合并决定留给审批环节。即使通过只读验收，涉及数据库结构、依赖或流程配置的改动仍须人工审核。"
+      },
+      "ja": {
+        "heading": "検索欄を一つ作る仕事で見る、実装と検証を別のエージェントに任せる方法",
+        "alt": "実装からマージまでの流れ。自動チェックに失敗すると実装担当に戻り、通過すると読み取り専用の検証担当、承認担当へと進む。",
+        "caption": "左の破線はチェックに落ちた変更を実装担当に差し戻す経路で、右側でマージの可否を判断します。読み取り専用の検証を通過しても、データベースのスキーマ、依存関係、工程の設定に関わる変更は人が審査します。"
+      }
+    }
+  ]
+}
