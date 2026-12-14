@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "date": "2026-12-08",
+  "visuals": [
+    {
+      "id": "cohere-transcribe-long-form-throughput",
+      "sourceUrl": "https://cohere.com/blog/transcribe-2",
+      "originalImageUrl": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/11638e830e0c08093addca625307621b5ea93229-3140x1444.png?auto=format&fit=max&q=80&w=800",
+      "asset": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/11638e830e0c08093addca625307621b5ea93229-3140x1444.png?auto=format&fit=max&q=80&w=800",
+      "credit": "Cohere / Transcribe 2, Fig. 12",
+      "review": "accepted",
+      "zh": {
+        "heading": "Cohere 开放两档语音转写权重，加入词级时间戳",
+        "alt": "使用单张 H100 处理长音频的吞吐量对比图，Transcribe 2 Nano 为 8,120 RTFx，Transcribe 2 为 4,310 RTFx。",
+        "caption": "横条越长，表示每秒能处理的音频总时长越长，不代表单句字幕出现得更快。Cohere 在单张 H100 上测试长音频，自家模型用官方 vLLM 镜像，其余模型用上游 vLLM 0.33。"
+      },
+      "ja": {
+        "heading": "Cohereが文字起こしモデルを2サイズで公開、単語ごとの時刻を付与",
+        "alt": "H100を1基使い長時間音声を処理したときのスループット。Transcribe 2 Nanoは8,120 RTFx、Transcribe 2は4,310 RTFx。",
+        "caption": "横棒が長いほど1秒間に処理できる音声の合計時間が長く、個々の字幕が早く出るという意味ではありません。CohereはH100を1基使った長時間音声のテストで、自社モデルには公式のvLLMイメージを、他社モデルには本家のvLLM 0.33を使いました。"
+      }
+    },
+    {
+      "id": "json-decoding-allowed-status",
+      "sourceUrl": "https://blog.dailydoseofds.com/p/how-constrained-decoding-works",
+      "originalImageUrl": "https://substackcdn.com/image/fetch/$s_!7pr7!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe969104c-4cfd-4329-a148-f4af3fbae069_2048x2048.jpeg",
+      "asset": "https://substackcdn.com/image/fetch/$s_!7pr7!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe969104c-4cfd-4329-a148-f4af3fbae069_2048x2048.jpeg",
+      "credit": "Avi Chawla / Daily Dose of Data Science",
+      "review": "accepted",
+      "zh": {
+        "heading": "约束解码怎样让模型写出合法 JSON，却不保证值是对的",
+        "alt": "普通解码有四个状态候选；约束解码划掉 maybe 和 done 后，open 和 closed 的概率变为 0.58 和 0.42。",
+        "caption": "右图先排除不合格式的两个值，再把剩余的概率按原比例放大到合计为 1。即使模型选中了合法的 closed，工单是否真已关闭仍要查业务系统。"
+      },
+      "ja": {
+        "heading": "制約付きデコードでJSONの形を守っても、中身の正しさは保証できない",
+        "alt": "通常のデコードでは候補が四つ。制約付きではmaybeとdoneを除き、openとclosedの確率が0.58と0.42になる。",
+        "caption": "右側では形式に合わない二つの値を除き、残った確率の比を保ったまま合計を1に戻します。許可された値のclosedを選んでも、チケットが実際に閉じたかどうかは業務システムでの確認が必要です。"
+      }
+    },
+    {
+      "id": "every-sharing-ai-skills",
+      "sourceUrl": "https://every.to/p/the-secrets-to-getting-your-company-to-adopt-ai",
+      "originalImageUrl": "https://every.to/_next/image?url=https%3A%2F%2Fd24ovhgu8s7341.cloudfront.net%2Fuploads%2Feditor%2Fpost%2F4645%2Foptimized_42c8c502-7c06-4001-aafb-8131aa24d1f0.png&w=1200&q=75",
+      "asset": "https://every.to/_next/image?url=https%3A%2F%2Fd24ovhgu8s7341.cloudfront.net%2Fuploads%2Feditor%2Fpost%2F4645%2Foptimized_42c8c502-7c06-4001-aafb-8131aa24d1f0.png&w=1200&q=75",
+      "credit": "Every / Natalia Quintero",
+      "review": "accepted",
+      "zh": {
+        "heading": "团队推广 AI：先让大家就什么算一份好记录达成一致",
+        "alt": "三排圆点从一个人掌握技巧，到一人分享给同事，再到所有成员互相分享。",
+        "caption": "中间一排的连线从一个人出发，最下面一排则人人都能贡献做法。拿同一份记录互相试用，能更快看出大家对哪些内容不能漏还有分歧。"
+      },
+      "ja": {
+        "heading": "AIをチームで使うなら、まず「良い記録」の基準をそろえる",
+        "alt": "一人だけがこつを知る状態、一人が周囲に伝える状態、全員が互いに共有する状態を三段の点と線で示した図。",
+        "caption": "中段では一人から線が伸び、下段では誰もが自分のやり方を共有しています。同じ記録を使って互いの方法を試すと、何を省いてはいけないかについての認識のずれが見えてきます。"
+      }
+    }
+  ]
+}

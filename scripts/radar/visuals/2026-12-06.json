@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "date": "2026-12-06",
+  "exception": "本期仅三条。联合声明的封面没有迁移时间表，datasette-llm 的发布页没有该版本的操作截图；保留 ByteByteGo 直接对照三种检索路径的原图，不以其他版本界面或无关封面补数。",
+  "visuals": [
+    {
+      "id": "bytebytego-three-rag-paths",
+      "sourceUrl": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",
+      "originalImageUrl": "https://substackcdn.com/image/fetch/$s_!zwWQ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8790e606-3b83-43d9-85e6-b3fb3d056fcc_1695x2048.png",
+      "asset": "https://substackcdn.com/image/fetch/$s_!zwWQ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8790e606-3b83-43d9-85e6-b3fb3d056fcc_1695x2048.png",
+      "credit": "ByteByteGo / EP235",
+      "review": "accepted",
+      "zh": {
+        "heading": "ByteByteGo：GraphRAG 决定怎样找资料，Agentic RAG 决定要不要继续找",
+        "alt": "三栏流程图：传统 RAG 检索文档片段，GraphRAG 检索图谱，Agentic RAG 检查结果后可返回规划步骤。",
+        "caption": "看右栏从结果检查绕回规划的虚线：证据不足，代理可以换个查法再试。中栏的图谱也出现在右栏的工具箱里，所以两种方法可以一起用。"
+      },
+      "ja": {
+        "heading": "ByteByteGo：GraphRAGは情報の探し方、Agentic RAGは検索を続けるかの判断",
+        "alt": "左から文書の断片を探す従来のRAG、グラフを検索するGraphRAG、結果を点検して計画に戻れるAgentic RAGの流れ。",
+        "caption": "右の列で結果の点検から計画に戻る破線をたどると、根拠が足りなければ探し方を変えて再試行できると分かります。中央の列のグラフも右の列では検索手段の一つで、両者は併用できます。"
+      }
+    }
+  ]
+}

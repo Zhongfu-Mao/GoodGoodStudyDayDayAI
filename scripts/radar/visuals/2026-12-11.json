@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "date": "2026-12-11",
+  "visuals": [
+    {
+      "id": "synthid-credentials-and-watermark",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "originalImageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Crede.width-1200.format-webp.webp",
+      "credit": "Google / SynthID Detector",
+      "review": "accepted",
+      "zh": {
+        "heading": "SynthID Detector 合看水印和来源凭证，Verify AI API 仅核验图片",
+        "alt": "SynthID Detector 检查一张小狗照片，右侧显示检测到水印，中央弹窗列出内容凭证和修改时间",
+        "caption": "右侧回答“有没有检测到 SynthID 水印”，中间的凭证则记录这张图经生成式 AI 修改及修改时间。示例显示的是修改记录，不代表整张照片都由 AI 生成。"
+      },
+      "ja": {
+        "heading": "SynthID Detectorが透かしと来歴を同時に確認、Verify AI APIは画像のみ",
+        "alt": "犬の写真を調べたSynthID Detectorの画面。右に透かしの検出結果、中央にコンテンツ認証情報と編集日時が表示される",
+        "caption": "右側はSynthIDの透かしを検出したかどうかを示し、中央の認証情報には生成AIで編集したこととその日時が記録されています。編集の記録だけで、写真全体をAIが生成したとは言えません。"
+      },
+      "asset": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Crede.width-1200.format-webp.webp"
+    },
+    {
+      "id": "qvac-transcribepsy2-size-error",
+      "sourceUrl": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "originalImageUrl": "https://cdn-uploads.huggingface.co/production/uploads/6756ae32298969739a42d5f9/0Si12n5CVrCV8XBd0AI6p.gif",
+      "credit": "Tether AI Research / QVAC",
+      "review": "accepted",
+      "zh": {
+        "heading": "QVAC 发布两档可本地运行的欧语语音识别模型",
+        "alt": "TranscribePsy2 动图以横轴表示六种欧洲语言的平均错误率，纵轴表示模型参数量，两个青绿色圆点标出大小两款模型",
+        "caption": "动画最后，两个青绿色点中，左上方的大模型平均错误率为 4.39%，右下方的小模型为 4.89%。这是团队对德、法、意、西、葡、荷六种语言的测试，不是对全部支持语言的平均。"
+      },
+      "ja": {
+        "heading": "QVAC、端末で動く欧州言語向け音声認識モデルを2種類公開",
+        "alt": "TranscribePsy2の動画グラフ。横軸は欧州6言語の平均誤り率、縦軸はパラメーター数で、大小2モデルを青緑の点で示す",
+        "caption": "アニメーションの最後に現れる青緑の2点のうち、左上の大きいモデルは平均誤り率が4.39%、右下の小さいモデルは4.89%です。開発チームがドイツ語、フランス語、イタリア語、スペイン語、ポルトガル語、オランダ語で測った値で、対応言語全体の平均ではありません。"
+      },
+      "asset": "https://cdn-uploads.huggingface.co/production/uploads/6756ae32298969739a42d5f9/0Si12n5CVrCV8XBd0AI6p.gif"
+    },
+    {
+      "id": "langsmith-managed-agents-bundle",
+      "sourceUrl": "https://www.langchain.com/blog/langsmith-managed-agents",
+      "originalImageUrl": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b18c6fbcf3ce0d5b1523563_6b18c51fdb0815dd2e5cf448_managed-agents-bundle.png",
+      "credit": "LangChain / LangSmith Managed Agents",
+      "review": "accepted",
+      "zh": {
+        "heading": "LangSmith Managed Agents 将持久运行和人工接管打包",
+        "alt": "LangSmith 架构图中，左侧的渠道与触发器经队列接入 Deep Agents，持久状态在其下方，工具授权与沙箱在右侧",
+        "caption": "从左侧的请求沿箭头看，任务先进入队列，再由中间的 Deep Agents 执行。下方的持久状态与右侧的工具授权分开，能从中断处继续执行，不等于自动获得工具权限。"
+      },
+      "ja": {
+        "heading": "LangSmith Managed Agents、状態を保った実行と人の介入を一体化",
+        "alt": "LangSmithの構成図。左のチャネルやトリガーからキューを経てDeep Agentsにつながり、下に永続状態、右にツールの認可とサンドボックスがある",
+        "caption": "左から矢印をたどると、依頼はキューに入り、中央のDeep Agentsが実行します。下の状態の永続化と右のツール認可は別の仕組みで、中断した処理を再開できてもツールの利用権限が自動で付くわけではありません。"
+      },
+      "asset": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b18c6fbcf3ce0d5b1523563_6b18c51fdb0815dd2e5cf448_managed-agents-bundle.png"
+    }
+  ]
+}

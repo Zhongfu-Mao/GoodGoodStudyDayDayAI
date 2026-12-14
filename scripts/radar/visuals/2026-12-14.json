@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "date": "2026-12-14",
+  "exception": "本期两条主讯加一篇实务深读；保留能直接说明静帧拆分的作者原图，不用颁证宣传照片替代认证范围，也不以通用插画装饰规则案例。",
+  "visuals": [
+    {
+      "id": "willison-astra-three-panel-source-frame",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "originalImageUrl": "https://static.simonwillison.net/static/2026/triptych.jpg",
+      "asset": "https://static.simonwillison.net/static/2026/triptych.jpg",
+      "credit": "Simon Willison / experiment source image",
+      "review": "accepted",
+      "zh": {
+        "heading": "Simon Willison 用 Astra 把六张静态图做成 30 秒动画",
+        "alt": "同一张参考图的三个静态分镜：骑车的鹈鹕、看手机的小猫，以及举起点赞图标的小猫",
+        "caption": "这是一张包含三个分镜的静态参考图，不是视频截图。把它与原文的成片对照，可看到代码如何利用分镜素材制造连续动作。"
+      },
+      "ja": {
+        "heading": "Simon Willison、Astraで静止画6枚を30秒のアニメーションに",
+        "alt": "一枚の参考画像に並ぶ三つの静止コマ。自転車に乗るペリカン、スマートフォンを見る子猫、いいねの印を掲げる子猫",
+        "caption": "動画の切り出しではなく、三つのコマを並べた静止素材です。原文の完成映像と見比べると、各コマからコードで動きを作り出したことが分かります。"
+      }
+    }
+  ]
+}

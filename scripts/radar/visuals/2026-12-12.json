@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "date": "2026-12-12",
+  "exception": "马自达整车仿真和 HiddenBench 实验各有一张直接说明协作方式的原图。模型发布、冷却机组融资和插件版本记录没有同等解释价值的可核实静态原图，故只配这两张。",
+  "visuals": [
+    {
+      "id": "mazda-agent-shared-memory",
+      "sourceUrl": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "originalImageUrl": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=1200&q=90&fm=webp",
+      "asset": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=1200&q=90&fm=webp",
+      "credit": "OpenAI / Mazda",
+      "review": "accepted",
+      "zh": {
+        "heading": "马自达的车头气流改善了，为什么整车阻力反而变大？",
+        "alt": "车头、车底和车顶的三种改法分头做气流仿真，结果汇入下方的共享留言板",
+        "caption": "沿箭头看，橙色区域是各组尝试修改的部位，底部卡片把阻力估计和设计代价放在一起，供下一轮参考。图中用三组方案示意流程，文中整车实验实际有四组。"
+      },
+      "ja": {
+        "heading": "マツダの車体前部で気流が改善したのに、なぜ車全体では空気抵抗が増えたのか",
+        "alt": "車体前部、床下、ルーフを変えた三つの案で気流を計算し、下の共有掲示板に結果を集める図",
+        "caption": "オレンジ色は各チームの変更箇所で、下のカードには抵抗の推定値と設計上の代償が並び、次の試行に生かされます。図は3チームの例で、本文の車両全体の実験には4チームが参加しました。"
+      }
+    },
+    {
+      "id": "hiddenbench-fact-forwarding",
+      "sourceUrl": "https://huggingface.co/blog/training-swarms-part-2",
+      "originalImageUrl": "https://huggingface.co/buckets/huggingface/training-swarms-blog-assets/resolve/part-2/hiddenbench-protocols.png",
+      "asset": "https://huggingface.co/buckets/huggingface/training-swarms-blog-assets/resolve/part-2/hiddenbench-protocols.png",
+      "credit": "He et al. / Figure 5(b) via Hugging Face",
+      "review": "accepted",
+      "zh": {
+        "heading": "多个代理共享线索，能比各自答题再投票多答对几题？",
+        "alt": "HiddenBench 分散线索条件下，普通留言板的点在零线左侧，事实转发的点在右侧",
+        "caption": "横轴衡量各协议相对于等量生成预算下独立尝试至少一次答对的比例差。图是 He 等人的实验，不能把横轴读成正文提到的 60 道题里多答对的题数。"
+      },
+      "ja": {
+        "heading": "エージェントが手掛かりを共有すると、個別に解いて多数決を取るより何問多く解けるか",
+        "alt": "HiddenBenchで手掛かりを分けた条件。通常の掲示板はゼロの左側、事実の転送は右側にある",
+        "caption": "横軸は、同じ生成予算で独立に試して少なくとも1回正解した割合と各方式の正解率との差です。He氏らの実験で、本文の60問で何問多く解けたかを示す図ではありません。"
+      }
+    }
+  ]
+}
