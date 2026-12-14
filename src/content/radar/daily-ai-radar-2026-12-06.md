@@ -5,6 +5,10 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-06.mp3
+audioDuration: 879
+audioSize: 7032625
+audioNotice: 本期音频由 NotebookLM 根据本期中文定稿生成。
 coverImage: /images/radar/daily-ai-radar-2026-12-06-infographic.webp
 plainSummary: "OpenAI 和 Anthropic 将自家系统的后量子密码迁移提前至 2027 年上半年，关键系统更早完成。Datasette 插件的新版可在同一环境调用 LLM 命令行，并统计输入和输出 token。"
 tags: []

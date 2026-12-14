@@ -5,6 +5,10 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-08.mp3
+audioDuration: 1087
+audioSize: 8696938
+audioNotice: 本期音频由 NotebookLM 根据本期中文定稿生成。
 coverImage: /images/radar/daily-ai-radar-2026-12-08-infographic.webp
 plainSummary: "Meta 向欧盟成年人开放 Muse。CBS 调查 NVIDIA 的并购承诺和高速网络在中国的用途。泄露查询服务新录入 DoorDash 旧泄露事件约 2.74 亿个邮箱地址，地址数不等于人数。"
 tags: []
