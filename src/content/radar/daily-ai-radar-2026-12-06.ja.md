@@ -5,6 +5,10 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-06.ja.mp3
+audioDuration: 971
+audioSize: 7770950
+audioNotice: 本号の音声は、確定した日本語原稿をもとにNotebookLMで生成しました。
 coverImage: /images/radar/daily-ai-radar-2026-12-06.ja-infographic.webp
 plainSummary: "OpenAIとAnthropicは自社の耐量子暗号への移行を2027年上半期に前倒しし、重要システムはさらに早く完了させる。Datasetteのプラグイン新版は同じ環境でLLMのCLIを使え、トークン使用量も計測できる。"
 tags: []

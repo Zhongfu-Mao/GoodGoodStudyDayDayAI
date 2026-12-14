@@ -5,6 +5,10 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-08.ja.mp3
+audioDuration: 1177
+audioSize: 9416873
+audioNotice: 本号の音声は、確定した日本語原稿をもとにNotebookLMで生成しました。
 coverImage: /images/radar/daily-ai-radar-2026-12-08.ja-infographic.webp
 plainSummary: "MetaがEUの成人にMuseを提供開始。CBSはNVIDIAのMellanox買収時の約束と中国での高速通信網の利用を取材した。DoorDashの漏えいでは、約2億7400万件のメールアドレスが第三者のデータベースに登録された。"
 tags: []
