@@ -5,6 +5,7 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
+coverImage: /images/radar/daily-ai-radar-2026-12-09-infographic.webp
 plainSummary: "欧盟首次指定云服务守门人，涉及 AWS 和 Azure。美国服务器对华转运案新增一名被告。谷歌推出可局部编辑、可拆图层的 Nano Banana 3。"
 tags: []
 ---

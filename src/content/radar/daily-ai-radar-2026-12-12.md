@@ -5,6 +5,7 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
+coverImage: /images/radar/daily-ai-radar-2026-12-12-infographic.webp
 plainSummary: "回看 12 月 12 日午间：GPT-6.3 Astra 开始分批上线，Karman 获得数据中心散热融资，Datasette Agent 可协助编写和测试 GraphQL 查询。"
 tags: []
 ---

@@ -5,6 +5,7 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
+coverImage: /images/radar/daily-ai-radar-2026-12-07.ja-infographic.webp
 plainSummary: "米司法長官はNVIDIAの刑事法違反を示す証拠はないと述べた。中国への転送をめぐる下流企業の捜査は続く。豪決済会社TyroはCognizantと3年の協業を決め、加盟店データを統合し、AIを業務に取り入れる計画だ。"
 tags: []
 ---

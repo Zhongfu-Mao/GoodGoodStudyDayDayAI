@@ -5,6 +5,7 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
+coverImage: /images/radar/daily-ai-radar-2026-12-09.ja-infographic.webp
 plainSummary: "EUがAWSとAzureを対象に、クラウド初のゲートキーパーを指定した。米国のサーバー対中迂回輸出事件では被告が1人加わった。Googleは部分編集とレイヤー分けができるNano Banana 3を発表した。"
 tags: []
 ---
