@@ -5,6 +5,10 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-11.ja.mp3
+audioDuration: 1406
+audioSize: 11250251
+audioNotice: 本号の音声は、確定した日本語原稿をもとにNotebookLMで生成しました。
 coverImage: /images/radar/daily-ai-radar-2026-12-11.ja-infographic.webp
 plainSummary: "米報道によると、NVIDIAはクラウド向け機器の所有権を保持する案を提示。Metaは豪州の小規模事業者向けにMuseを提供。GoogleはSynthIDを更新し、画像検証APIは引き続き申請制。"
 tags: []
