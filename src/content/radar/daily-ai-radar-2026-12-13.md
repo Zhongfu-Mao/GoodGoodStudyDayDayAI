@@ -5,6 +5,10 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-13.mp3
+audioDuration: 925
+audioSize: 7398130
+audioNotice: 本期音频由 NotebookLM 根据本期中文定稿生成。
 coverImage: /images/radar/daily-ai-radar-2026-12-13-infographic.webp
 plainSummary: "两名前 AI 实验室安全人员转向立法倡议，主张限制模型参与下一轮研发的速度。Raschka 追溯大模型架构的技术来源，Datasette 新插件支持用 Bluesky 登录。"
 tags: []

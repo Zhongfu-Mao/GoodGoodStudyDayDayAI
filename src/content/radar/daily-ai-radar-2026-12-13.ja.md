@@ -5,6 +5,10 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-13.ja.mp3
+audioDuration: 1170
+audioSize: 9357105
+audioNotice: 本号の音声は、確定した日本語原稿をもとにNotebookLMで生成しました。
 coverImage: /images/radar/daily-ai-radar-2026-12-13.ja-infographic.webp
 plainSummary: "AIの安全性に携わった2人が、モデルを次の研究開発に投入する時期を法律で制限するよう訴えた。Raschka氏は大規模言語モデルの設計の系譜を整理。DatasetteにBlueskyでログインできるようになった。"
 tags: []

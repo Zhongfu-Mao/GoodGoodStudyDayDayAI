@@ -5,6 +5,10 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-11.mp3
+audioDuration: 893
+audioSize: 7147146
+audioNotice: 本期音频由 NotebookLM 根据本期中文定稿生成。
 coverImage: /images/radar/daily-ai-radar-2026-12-11-infographic.webp
 plainSummary: "据报道，NVIDIA 拟保留供云商整机的产权。Meta 向澳洲小企业推出 Muse。谷歌更新 SynthID 检测，图片核验 API 仍需申请。"
 tags: []

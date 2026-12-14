@@ -5,6 +5,10 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-12.mp3
+audioDuration: 783
+audioSize: 6268177
+audioNotice: 本期音频由 NotebookLM 根据本期中文定稿生成。
 coverImage: /images/radar/daily-ai-radar-2026-12-12-infographic.webp
 plainSummary: "回看 12 月 12 日午间：GPT-6.3 Astra 开始分批上线，Karman 获得数据中心散热融资，Datasette Agent 可协助编写和测试 GraphQL 查询。"
 tags: []
