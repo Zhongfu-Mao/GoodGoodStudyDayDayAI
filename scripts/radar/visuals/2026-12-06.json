@@ -1,8 +1,43 @@
 {
   "version": 1,
   "date": "2026-12-06",
-  "exception": "本期仅三条。联合声明的封面没有迁移时间表，datasette-llm 的发布页没有该版本的操作截图；保留 ByteByteGo 直接对照三种检索路径的原图，不以其他版本界面或无关封面补数。",
   "visuals": [
+    {
+      "id": "aidan-clark-log-ppl-graph",
+      "sourceUrl": "https://x.com/_aidan_clark_/status/2129076217538367724",
+      "originalImageUrl": "https://pbs.twimg.com/media/HYv-vbLbgAAWH08?format=jpg&name=large",
+      "asset": "https://pbs.twimg.com/media/HYv-vbLbgAAWH08?format=jpg&name=large",
+      "credit": "Aidan Clark / OpenAI",
+      "review": "accepted",
+      "zh": {
+        "heading": "OpenAI 研究员补充 11 个模型的预训练指标",
+        "alt": "预训练对数困惑度随模型发布时间变化的图。蓝线连接先前公布的点，橙色菱形是新补的点。",
+        "caption": "看右侧橙色表格，Sol 系列三代的对数困惑度依次降低。这里量的是同一内部代码评估集上的词元预测，不是写完整程序的成功率。"
+      },
+      "ja": {
+        "heading": "OpenAI の研究者、事前学習の指標「対数パープレキシティ」を11モデル分追加公表",
+        "alt": "モデルのリリース時期と事前学習の対数パープレキシティ。青線は既発表の値、橙色のひし形は追加された値。",
+        "caption": "右側の橙色の一覧で、Sol 系列3世代の値が順に下がっています。同じ社内コード評価用データで次のトークンを予測する指標で、プログラム全体を書ける割合ではありません。"
+      }
+    },
+    {
+      "id": "bair-fantasticml-expert-workflow",
+      "sourceUrl": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+      "originalImageUrl": "https://bair.berkeley.edu/static/blog/fantasticml/workflow_build.png",
+      "asset": "https://bair.berkeley.edu/static/blog/fantasticml/workflow_build.png",
+      "credit": "Berkeley Artificial Intelligence Research / FantasticML",
+      "review": "accepted",
+      "zh": {
+        "heading": "FantasticML：准确率同样提高一个百分点，离上限近了多少？",
+        "alt": "FantasticML 构造任务的四步流程：专家定范围，写实验方案，在 GPU 上复现并比较，专家复审。",
+        "caption": "顺着四栏看，模型和实验工具可以辅助实现与运行，但问题怎么选、比较怎么设，以及结果是否可信，需要专家分别把关。这张图解释的是任务怎么做成，不是最终排行榜。"
+      },
+      "ja": {
+        "heading": "FantasticML：正解率が同じく1ポイント伸びても、上限との差はどれだけ縮まったか",
+        "alt": "FantasticML の課題作成手順。専門家が範囲を定め、実験計画を立て、GPU で再現・比較した後、専門家が再点検する。",
+        "caption": "左から四段階を追うと、実装と実験の実行はツールで支援できますが、問いの選定、比較条件、結果の妥当性は専門家が確認することが分かります。順位表ではなく課題の作成手順です。"
+      }
+    },
     {
       "id": "bytebytego-three-rag-paths",
       "sourceUrl": "https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic",

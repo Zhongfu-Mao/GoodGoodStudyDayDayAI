@@ -1,8 +1,25 @@
 {
   "version": 1,
   "date": "2026-12-12",
-  "exception": "马自达整车仿真和 HiddenBench 实验各有一张直接说明协作方式的原图。模型发布、冷却机组融资和插件版本记录没有同等解释价值的可核实静态原图，故只配这两张。",
   "visuals": [
+    {
+      "id": "hyprlabs-roobot-demo-source",
+      "sourceUrl": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "originalImageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?w=1024",
+      "asset": "https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?w=1024",
+      "credit": "Hyprlabs / TechCrunch",
+      "review": "accepted",
+      "zh": {
+        "heading": "Hyprlabs 演示送餐机器人 Roobot，计划明年在美国试点",
+        "alt": "三台带宽轮的双轮 Roobot 并排站立，左侧机器人的载物架上放着纸箱",
+        "caption": "两只宽轮分居机身两侧，货物放在轮轴上方。照片展示的是载物布局，能不能带着餐盒越过路沿，还要看街头试验。"
+      },
+      "ja": {
+        "heading": "Hyprlabsが配達ロボットRoobotを実演、来年米国で試験運用へ",
+        "alt": "太いタイヤを2本ずつ備えたRoobotが3台並び、左の機体の荷台に段ボール箱が載っている",
+        "caption": "本体の両側に太い車輪を置き、車軸より上に荷物を載せる構造が分かる。食事を積んだまま縁石を越えられるかは、公道での試験を待ちたい。"
+      }
+    },
     {
       "id": "mazda-agent-shared-memory",
       "sourceUrl": "https://openai.com/index/mazda-openai-automotive-design-astra/",

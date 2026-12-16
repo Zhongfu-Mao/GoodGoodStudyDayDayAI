@@ -5,14 +5,17 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
-audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-10.ja.mp3
-audioDuration: 1311
-audioSize: 10492491
-audioNotice: 本号の音声は、確定した日本語原稿をもとにNotebookLMで生成しました。
-coverImage: /images/radar/daily-ai-radar-2026-12-10.ja-infographic.webp
 plainSummary: "Broadcomの四半期AI半導体売上高は223億ドル。GoogleはWorkspaceの一部新規顧客にGeminiエージェントを提供。NVIDIAは遅れて四半期報告書を提出し、クラウド事業者の資金調達や契約履行のリスクを開示した。"
 tags: []
+coverImage: /images/radar/daily-ai-radar-2026-12-10.ja-infographic.webp
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-10.ja-07fb0fb0ce8d281bc3a22ec7903b4c2bfd9ab7cca560ff909484e3a1e796c8c8.mp3
+audioDuration: 1158
+audioSize: 9266199
+audioNotice: 音声は本号の日本語本文をもとにNotebookLMが生成しました。
+draft: false
 ---
+
+対象期間：2026-12-09 12:00〜2026-12-10 12:00（日本時間。開始時刻は含まず、終了時刻は含む）。
 
 ## 今日の重要な変化
 
@@ -45,6 +48,28 @@ tags: []
 - 要約：NVIDIAは、2026年10月25日を期末とする2027年度第3四半期の報告書（10-Q）を米証券取引委員会に遅れて提出した。一部のGPUクラウド事業者では、資金調達の遅れや計画変更、用地・電力の確保や工期の問題がすでに起きている。一部の契約は、事業者が資金を確保し、計算設備が稼働してNVIDIAが受け入れた段階で発効する。その後、第三者に売れなかった契約分の計算容量は、NVIDIAが引き取る可能性がある。これとは別に、SB Energyへの信用補完など、各種保証のグロスの最大エクスポージャーは1,180億ドル。損失計上額ではなく、同社はこれらの保証に基づく支払いはまだ行っていないとした。
 
   同社はまた、ある顧客が関わる台湾での規制対象製品の引き渡しの一部を調べている。制裁金が科される合理的な可能性があり、金額も重大になり得るとみているが、現時点では見積もれず、違反は認定されていない。財務報告の内部統制や開示統制が有効だったとする過去の判断の一部には依拠できなくなった。一方、報告書によれば、これらの不備による過去および当四半期の財務諸表の誤りはなかった。
+
+### Nscale、資金調達が整うまで米ウェストバージニア州のAI拠点工事を一時中断へ
+
+<a id="radar-nscale-monarch-financing-pause"></a>
+
+- 出典：Reuters / Nscale
+- 情報経路：報道
+- エビデンス区分：取材調査
+- 初出日：2026-12-10
+- リンク：https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/
+- 要約：Nscaleはロイターに対し、ウェストバージニア州のMonarch Compute Campusで工事の段階的な縮小を始め、資金調達への対応中は一時中断する見通しだと説明した。拠点はAnthropic向けの計算資源を供給する計画だ。顧客の需要があっても、建設資金を確保できているとは限らない。再開時期は示されておらず、計画の中止や顧客との契約解消を発表したわけではない。今号で紹介したNVIDIAの四半期報告書はクラウド事業者の資金調達リスクを開示したが、該当箇所でNscaleを特定してはいない。
+
+### 英競争当局、Metaによる他社AIエージェントのWhatsApp接続制限を調査
+
+<a id="radar-uk-cma-whatsapp"></a>
+
+- 出典：UK Competition and Markets Authority
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-12-09
+- リンク：https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp
+- 要約：英国の競争・市場庁（CMA）は1998年競争法に基づきMetaの調査を始めた。Metaは11月23日に英国で自社のAIエージェントMuseを公開し、WhatsAppで目立つ場所から使えるようにした。一方、これまでWhatsApp経由で利用者とやり取りできた一部の他社製エージェントは、接続を取り消されたり制限されたりしたと当局はみている。チャットアプリに営業窓口を頼る開発者には、モデルの更新以上に配信経路の変更が響き得る。CMAは調査中の接続を保つ暫定措置を検討中とMetaに通知した。今回は違法認定でも暫定命令の発出でもない。
 
 ### 米上院議員、AIデータセンターの新設・増強を1年間止める法案
 
@@ -80,6 +105,17 @@ tags: []
 - 初出日：2026-12-09
 - リンク：https://exa.ai/blog/announcing-series-d
 - 要約：ExaはMenlo Venturesが主導するシリーズDで5億ドルを調達したと発表した。評価額は70億ドル。エージェント向け検索をウェブページ以外のデータにも広げており、Search APIで定期便の運航予定や最新状況を調べたり、金融文書を検索したりできると説明した。公共交通の時刻表、天気、スポーツの試合結果も例に挙げた。開発者は一部の用途でウェブページから情報を抜き出す以外の選択肢を持てる。対応範囲は同社の説明であり、結果の完全性や正確性、顧客の非公開資料へのアクセスを保証するものではない。
+
+### Rapidus、北海道の半導体工場で製造データを設計検証に生かすデジタルツインを構築
+
+<a id="radar-rapidus-dream-fab"></a>
+
+- 出典：Rapidus
+- 情報経路：公式
+- エビデンス区分：公式発表
+- 初出日：2026-12-09
+- リンク：https://www.rapidus.inc/en/news_topics/information/20261209-2/
+- 要約：半導体受託製造のRapidusは[DREAMを発表した](https://www.prnewswire.com/news-releases/rapidus-unveils-digital-twin-integration-platform-302961028.html)。顧客のチップ設計と工場の製造条件を同じ仮想環境で扱う基盤だ。設計値を変えたときに、工程や工場の稼働への影響をデジタルモデル上で試せば、実際のラインで検証すべき変更を絞り込める。北海道千歳市のIIM-1では、現場のデータをAIとデジタルツインに継続的に反映する仕組みを構築している。開発期間の短縮はあくまで目標であり、量産歩留まりや納期がどこまで改善したかは示していない。工場の自律運転が実現したという発表でもない。
 
 ## プロダクトと実際の導入
 
@@ -146,6 +182,50 @@ tags: []
 - 要約：OpenAIは、オンライン上の安全と暴力予防に取り組む団体Moonshotと協力し、ChatGPTでの警告や会話の終了といった介入を順次導入している。対象は懸念される行動が続く場合で、暴力に関するニュースを話題にするだけで会話を終了するわけではない。複数の会話でリスクが続くと、アカウントへのアクセスを24時間停止することがある。終了した該当の会話は再び開けず、重大な利用規定違反は別途アカウント停止の対象になる。深刻な懸念から10代の利用者の会話が終了したり、アカウントへのアクセスが停止されたりした場合、連携済みの保護者に通知が届くこともある。OpenAIが初期の比較で測ったのはリスクを示すメッセージであり、現実の暴力が減ったかどうかではない。
 
 ## 構築と運用
+
+### OpenAI Agents SDKのPython版、開発中の新版でモデル呼び出し10回の既定上限を撤廃
+
+<a id="radar-agents-sdk-alpha6-turns"></a>
+
+- 出典：OpenAI / Agents SDK for Python
+- 情報経路：GitHub
+- エビデンス区分：プロジェクト説明
+- 初出日：2026-12-09
+- リンク：https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6
+- 要約：OpenAIのPython向けエージェントSDKは1.0.0-alpha.5からalpha.6で `max_turns` の既定値を10から `None` に変えた。ツールの呼び出しやエージェント間の引き継ぎを繰り返すと、実行時間も料金も膨らみ得る。以前の制限を保つには `run()` や `stream()` に `max_turns=10` を明示する。数えるのはモデルを呼んだ回数で、一度に三つのツールを要求しても1回だ。引き継ぎ先とは回数を共有するが、ネイティブの子エージェントは含まず、次のターンでリセットする。金額の上限ではない。Classicの既定値は引き続き10回だ。
+
+### Claudeのツールが実行中と先に返せるように、完了を待たず別の作業へ
+
+<a id="radar-claude-async-tools"></a>
+
+- 出典：Anthropic / Claude
+- 情報経路：公式
+- エビデンス区分：公式発表
+- 初出日：2026-12-09
+- リンク：https://claude.com/changelog/async-tools-keep-claude-working
+- 要約：AnthropicはClaude Messages APIで非同期ツール結果を正式提供し、Managed Agentsでは公開ベータにした。アプリはツールがまだ実行中だと伝え、結果が出てから改めて返せる。ほかに進められる作業がない場合はモデルが待つこともできる。モデル呼び出し回数の上限を変える話ではない。対象はOpus 4.8以降の対応モデルで、バッチリクエストや一部の組織・プラットフォームでは利用できない。実行中は完了ではなく、結果を元の呼び出しに結び付けるのはアプリ側の責任で、自動で再試行する機能でもない。
+
+### 続報｜Claude Code、定期タスクの重複実行と再起動後の実行漏れを修正
+
+<a id="radar-claude-code-task-restart"></a>
+
+- 出典：Anthropic / Claude Code
+- 情報経路：GitHub
+- エビデンス区分：プロジェクト説明
+- 初出日：2026-12-09
+- リンク：https://github.com/anthropics/claude-code/releases/tag/v2.1.341
+- 要約：[会話の所属や作業ツリーの整理を扱った前回](../daily-ai-radar-2026-12-08/#radar-claude-code-account-prompt)に続き、Claude Code 2.1.341は複数のセッションにまたがる別の不具合を修正した。同じ定期タスクが複数のセッションで同時に動く一方、再起動したバックグラウンドセッションでは実行されないことがあった。再起動後に最初の指示やツールの呼び出しを繰り返す問題も直した。日報の自動作成なら、起動の有無に加えて日付ごとに最終ファイルと送信記録を照合したい。既知の不具合の修正だけでは、外部への書き込みが必ず一度で済むとは限らない。
+
+### LangChain、途中で切れた応答を完了扱いしないよう終了信号の確認を追加
+
+<a id="radar-langchain-incomplete-stream"></a>
+
+- 出典：LangChain / langchain-core
+- 情報経路：GitHub
+- エビデンス区分：プロジェクト説明
+- 初出日：2026-12-09
+- リンク：https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3
+- 要約：モデルが生成を続けている途中で接続だけが切れたとき、エラーの有無しか見ていないと、書きかけの応答を最終回答として受け取ってしまう。langchain-core 1.9.3は[終了信号を確認する機能](https://github.com/langchain-ai/langchain/pull/42321)を追加した。`require_finish_signal=True` にすると、応答全体に終了を示す情報がなければ、途中までの内容を保持して再試行可能な `IncompleteStreamError` を返す。提供元が必ず終了信号を送る仕様なのかを先に確認しないと、正常な応答まで失敗とみなす恐れがある。信号があっても回答の内容まで正しいとは限らない。
 
 ### 続報｜Datasetteの新プラグインで、Agentがローカルモデルを使える
 

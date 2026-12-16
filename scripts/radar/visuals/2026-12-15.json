@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "date": "2026-12-15",
+  "visuals": [
+    {
+      "id": "skydive-mac-rollout-source",
+      "sourceUrl": "https://openai.com/index/meet-skydive/",
+      "originalImageUrl": "https://images.ctfassets.net/kftzwdyauwt9/kelmdpx32kKDJ1PzZTPnX/9521875fc7cd549bdc03e5a3707488ec/meet-skydive-filmstrip-desktop-light.png?w=3840&q=90&fm=webp",
+      "asset": "https://images.ctfassets.net/kftzwdyauwt9/kelmdpx32kKDJ1PzZTPnX/9521875fc7cd549bdc03e5a3707488ec/meet-skydive-filmstrip-desktop-light.png?w=3840&q=90&fm=webp",
+      "credit": "OpenAI",
+      "review": "accepted",
+      "zh": {
+        "heading": "OpenAI 在 Mac 推出 Skydive：看着它操作，随时接手",
+        "alt": "上方按获取截图、传图、操作和新截图依次排列，下方视频、语音与操作共用一条时间轴",
+        "caption": "上方每次操作后都要再取一张截图。下方即使在点击时也能接收桌面画面，用户可以边看边改口。"
+      },
+      "ja": {
+        "heading": "OpenAIがMac向けSkydiveを提供開始、操作を見守りながらいつでも交代",
+        "alt": "上段は画面取得、送信、操作、再取得の順。下段は映像、音声、操作を同じ時間軸に並べている",
+        "caption": "従来は操作のたびに新しいスクリーンショットが必要だった。Skydiveはクリック中も画面を受け取り、ユーザーは様子を見ながら指示を変えられる。"
+      }
+    },
+    {
+      "id": "apple-siri-273-beta-boundary-source",
+      "sourceUrl": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+      "originalImageUrl": "https://www.apple.com/newsroom/images/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/article/Apple-Siri-AI-app-intents_inline.jpg.large.jpg",
+      "asset": "https://www.apple.com/newsroom/images/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/article/Apple-Siri-AI-app-intents_inline.jpg.large.jpg",
+      "credit": "Apple",
+      "review": "accepted",
+      "zh": {
+        "heading": "Apple 27.3 扩展 Siri AI，手表的两项语音功能仍在测试",
+        "alt": "iPhone 上的 Siri 对话显示，原定 12 月 8 日的会议收到 12 月 9 日早上的改期提议",
+        "caption": "用户只说按下次空闲时间改约。Siri 找到次日 8:00 至 8:30，回复的是已提议新时间，没说另一方已接受。"
+      },
+      "ja": {
+        "heading": "Appleの27.3でSiri AIが対応を拡大、Watchの音声機能2つはベータのまま",
+        "alt": "iPhoneのSiriが12月8日の会議について、翌朝の新しい時間を提案したと回答している",
+        "caption": "ユーザーが指定したのは「次に時間が空くとき」。Siriは翌日の8時から8時半までを提案したと答えており、相手が承諾したとは表示されていない。"
+      }
+    },
+    {
+      "id": "windows-small-vsr-models-source",
+      "sourceUrl": "https://commandline.microsoft.com/small-models-real-time-frames-bringing-streaming-super-resolution-to-windows-11-pcs/",
+      "originalImageUrl": "https://commandline.microsoft.com/wp-content/uploads/2026/12/Figure2.png",
+      "asset": "https://commandline.microsoft.com/wp-content/uploads/2026/12/Figure2.png",
+      "credit": "Microsoft Applied Sciences Group",
+      "review": "accepted",
+      "zh": {
+        "heading": "Windows App SDK 的实验版为视频超分辨率加入 GPU 支持",
+        "alt": "同一块控制面板的两幅局部画面，红色按钮下方的小字在右图中边缘更清楚",
+        "caption": "看红色按钮下方的 Munich 和右下角的 OT Network。左边是摄像头输入，右边是文字增强结果；这里比较的是字形边缘，不是文字识别率。"
+      },
+      "ja": {
+        "heading": "Windows App SDKの実験版、動画の超解像にGPU対応を追加",
+        "alt": "同じ操作盤の一部を左右に並べた比較。右側では赤いボタンの下の小さな文字の輪郭が鮮明になっている",
+        "caption": "赤いボタンの下の「Munich」と右下の「OT Network」に注目したい。左はカメラの入力、右は文字の輪郭を強調した結果で、文字認識の正答率を示すものではない。"
+      }
+    },
+    {
+      "id": "langsmith-persistent-agent-design-source",
+      "sourceUrl": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
+      "originalImageUrl": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b20234490302890e5342a46_ask-engine-02-architecture.png",
+      "asset": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b20234490302890e5342a46_ask-engine-02-architecture.png",
+      "credit": "LangChain",
+      "review": "accepted",
+      "zh": {
+        "heading": "LangSmith 如何让一次对话变成持续排查",
+        "alt": "LangSmith 或 Slack 经身份验证连接 Ask Engine，再由 LangSmith 的 MCP 服务核查数据权限",
+        "caption": "沿着图中的 as you 看：Slack 身份先关联到发言人的 LangSmith 账号，右侧服务再按该账号核查数据权限。中间负责对话的沙箱不保管凭据。"
+      },
+      "ja": {
+        "heading": "LangSmithが一度きりのチャットを継続調査に変える仕組み",
+        "alt": "LangSmithまたはSlackからAsk Engineを経て、LangSmithのMCPサーバーがデータ権限を確認する流れ",
+        "caption": "図の「as you」をたどると、Slackの発言者を本人のLangSmithアカウントに結び付け、右側のサービスで権限を確かめる流れが分かる。中央の会話ごとのサンドボックスには認証情報を置かない。"
+      }
+    }
+  ]
+}

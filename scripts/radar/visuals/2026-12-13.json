@@ -1,7 +1,6 @@
 {
   "version": 1,
   "date": "2026-12-13",
-  "exception": "两张原图分别解释架构设计的引用关系和 MCP 服务器的用途。采访和订阅成本案例不配装饰图，登录插件也不拿其他版本的界面代替。",
   "visuals": [
     {
       "id": "raschka-architecture-lineage",
@@ -22,6 +21,24 @@
       }
     },
     {
+      "id": "langchain-robin-routing-source",
+      "sourceUrl": "https://www.langchain.com/blog/second-frontier-of-intelligence",
+      "originalImageUrl": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b1d91c4ba700721d7627afb_6b1d90926c97b3c603870140_fig5-router.png",
+      "asset": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b1d91c4ba700721d7627afb_6b1d90926c97b3c603870140_fig5-router.png",
+      "credit": "LangChain / Robin",
+      "review": "accepted",
+      "zh": {
+        "heading": "LangChain 给内部助手分派模型：先问用户是否已经知道要怎么做",
+        "alt": "Jev 依据第一条消息判断是否需要探索未知答案，以及任务是否超出已知解法，分别分流到 Opus 或 Sol",
+        "caption": "两个问题都答「是」，请求才交给 Opus。只要其中一个答「否」，就交给 Sol。整段会话只在开头判断一次。"
+      },
+      "ja": {
+        "heading": "LangChainの社内エージェント、依頼の解き方が決まっているかでモデルを選択",
+        "alt": "Jevが初回メッセージから未知の答えを探す必要があるか、既知の手順を超えるかを判定し、OpusかSolへ振り分ける図",
+        "caption": "二つとも「はい」のときだけOpusに送り、片方でも「いいえ」ならSolを使う。判定は会話の最初の1回だけだ。"
+      }
+    },
+    {
       "id": "bytebytego-mcp-boundaries",
       "sourceUrl": "https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every",
       "originalImageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/c16da429-0988-47ba-81ba-b0391d845c4b_1695x2048.png",
@@ -37,6 +54,24 @@
         "heading": "エージェントにウェブの不具合を調べさせるなら、ブラウザーとデータベースのどちらを先につなぐか",
         "alt": "九つのMCPサーバーを用途別に4組に分け、左上にはPlaywrightとChrome DevToolsを並べた図",
         "caption": "左上の2枚は操作と観察を分けている。Playwrightで利用者の操作を再現し、Chrome DevToolsでブラウザーが送ったリクエストを調べられる。"
+      }
+    },
+    {
+      "id": "rivian-d2-design-source",
+      "sourceUrl": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+      "originalImageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/rivian-d2-rider-initials.jpg?w=680",
+      "asset": "https://techcrunch.com/wp-content/uploads/2026/12/rivian-d2-rider-initials.jpg?w=680",
+      "credit": "Rivian / TechCrunch",
+      "review": "accepted",
+      "zh": {
+        "heading": "车里没有司机，谁来提醒乘客别坐错车、别落下手机？",
+        "alt": "Rivian 首席执行官指着 D2 后侧车窗上亮起的姓名首字母 RJ",
+        "caption": "几辆车同时抵达时，乘客先看灯带颜色，再到后侧车窗核对姓名首字母。这里演示的是上车前的认车环节。"
+      },
+      "ja": {
+        "heading": "無人タクシーの乗り間違いと忘れ物、運転手に代わって誰が気付くか",
+        "alt": "RivianのCEOがD2の後部側面ガラスに光るイニシャル「RJ」を指している",
+        "caption": "何台も迎えに来たとき、ライトの色に加えて側面のイニシャルでも自分の車を確かめられる。乗車前に車を見分ける場面の実演だ。"
       }
     }
   ]

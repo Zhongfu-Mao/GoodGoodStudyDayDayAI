@@ -5,11 +5,11 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
-plainSummary: EUでAIを使って人物を裸に見せるアプリへの禁止措置が適用され、Dotsは対応地域のChatGPT Plusの成人利用者にも順次提供される。C3 AIの従量課金への移行と通期見通しの取り下げ、AWSが顧客の施設内で提供する推論、日本語の音声AIが文字のQを数字の9と入力した事例も取り上げる。
+plainSummary: "EUでAIによる「脱衣」アプリの禁止規定が適用され、C3 AIは従量課金への移行に伴い通期見通しを撤回した。Googleはリアルタイムの対話・翻訳モデルを発表し、AWS TransformはDevinを統合。日本企業では資料のファイルサイズ条件が逆になっていることをdotが指摘した。"
 coverImage: /images/radar/daily-ai-radar-2026-12-03.ja-infographic.webp
-audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-03.ja.mp3
-audioDuration: 1111
-audioSize: 8889826
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-03.ja-33215c9f09d7f61b6cd736c82d3f39c62b5cb20055361dd5bec2ecc88c68e42f.mp3
+audioDuration: 1339
+audioSize: 10716099
 audioNotice: 音声は本号の日本語本文をもとにNotebookLMが生成しました。
 draft: false
 tags: []
@@ -20,7 +20,7 @@ tags: []
 ## 今日の重要な変化
 
 - [AIで人物を裸に見せるアプリなどへのEUの禁止措置が適用開始。欧州委はApple、Google、Metaの四つのサービスに情報提供を求めた。](#radar-eu-regulatory-app-distribution)
-- [Dotsの提供が、対応地域の18歳以上のChatGPT Plus利用者にも広がる。欧州経済領域、英国、スイスでも複数プランで利用対象を広げた。](#radar-dots-plus-regions)
+- [GoogleがGemini 4 Liveと音声翻訳モデルの提供を開始。Google翻訳では手持ちのイヤホンで70以上の言語の訳をリアルタイムで聞ける。](#radar-gemini-four-live-translate)
 - [C3 AIは企業向けソフトを従量課金に移行。当面の業績を予測しにくくなったとして、通期見通しを取り下げた。](#radar-c3-code-guidance)
 
 ## 産業とガバナンス
@@ -34,7 +34,7 @@ tags: []
 - エビデンス区分：公表資料
 - 初出日：2026-12-02
 - リンク：https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply
-- 要約：EUでは12月2日、AIで人物を裸に見せるアプリなどを対象とする禁止措置が適用され始めた。本人の明示的な同意を得ず、特定可能な人物の身体の私的な部位や性行為をリアルに描写した画像・動画・音声を生成・加工する行為、児童性的虐待記録物を生成する行為が対象に含まれる。欧州委員会によれば、こうしたコンテンツの生成を防ぐ十分な技術的対策が、関連システムをEU市場に出す条件となる。同日、欧州委はデジタルサービス法に基づき、Google Play、AppleのApp Store、Google検索、Metaに情報提供を求めた。各サービスでの入手の可否や、拡散を防ぐ措置を尋ねている。 [EU規則2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng) · [欧州委員会による適用範囲の説明](https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en)
+- 要約：EUでは12月2日、AIで人物を裸に見せるアプリなどを対象とする禁止措置が適用され始めた。対象は、本人の明示的な同意なく、個人を特定できる形で身体の私的な部位や露骨な性的行為をリアルに描いた画像・動画・音声などと、児童性的虐待記録物だ。前者の場合、私的な部位の露出を増やさず、描かれた行為の性質も変えない編集は、規定上の改変には当たらない。こうした素材の生成を目的としないシステムでも、繰り返し生成できると合理的に予見される場合、提供者には適切で十分な防止策が求められる。同日、欧州委はデジタルサービス法に基づき、Google Play、AppleのApp Store、Google検索、Metaに情報提供を求めた。各サービスでの入手の可否や、拡散を防ぐ措置を尋ねている。 [EU規則2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng) · [欧州委員会による適用範囲の説明](https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en)
 
 ### C3 AI、従量課金への移行で通期見通しを取り下げ
 
@@ -47,31 +47,83 @@ tags: []
 - リンク：https://www.sec.gov/Archives/edgar/data/1577526/000157752626000186/ex991-fy27xq2earnings.htm
 - 要約：企業向けAIソフトを手がけるC3 AIは、従来個別に販売していたプラットフォームとアプリをC3 Codeに組み込み、従量課金に移行した。10月31日までの四半期売上高は5,320万ドル。同社は移行で当面の業績を予測しにくくなったとして、2027年4月期の通期見通しを取り下げた。一方、次の四半期の売上高は4,700万～5,700万ドルと見込む。
 
+### Discovery Loopがシードで12億ドルを調達、エージェントでモデルと実験基盤の改良を繰り返す
+
+<a id="radar-discovery-loop-seed"></a>
+
+- 出典：Discovery Loop
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-12-02
+- リンク：https://www.discoveryloop.com/blog/our-seed-round/
+- 要約：Jeff Dean氏らが8月に設立したDiscovery Loopは、Radical VenturesとKhosla Venturesが主導するシードラウンドで12億ドルを調達した。Alphabetも出資した。科学や工学のより複雑な問題に研究者が取り組めるよう、AIで支援するのが目標だ。Dean氏によると、チームはバージョン管理や分散ストレージ、計算資源の割り当てを担うシステムを自作した。エージェントが実験結果をもとにモデルや基盤を改良する工程を繰り返し、試行回数は5,000回を超えたという。チームは一部の企業と初期の成果を共有し始めている。
+
+### Zeta、Tealium買収で合意。取引完了時の対価は5億2,500万ドル
+
+<a id="radar-zeta-tealium-agreement"></a>
+
+- 出典：Zeta Global / SEC EDGAR
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-12-02
+- リンク：https://www.sec.gov/Archives/edgar/data/1851003/000119312526485185/zeta-ex99_1.htm
+- 要約：マーケティング技術を手がけるZeta Globalは、Tealiumが扱う顧客データを自社のAI基盤AthenaOSに連携させる計画だ。Tealiumは顧客の行動をリアルタイムで把握し、本人の識別やデータ利用への同意の管理も担う。企業はこうした情報を基に、販促用のAIにどのデータを使わせてよいか判断できる。買収契約は締結したが、取引はまだ完了していない。[開示資料](https://www.sec.gov/Archives/edgar/data/1851003/000119312526485185/zeta-20261202.htm)によると、当初の対価は現金1億7,500万ドルと株式3億5,000万ドルで、取引完了時に調整される場合がある。2027～2029年度の業績次第で、最大2億ドル分の株式を追加で支払う。
+
 ### 米3機関がAIと暗号のリスク評価を公表、NSAは国家安全保障システムに移行加速を要請
 
 <a id="radar-us-agencies-cryptography"></a>
 
-- 出典：ONCD / NSA / CISA
+- 出典：ONCD / NSA / CISA / OpenAI et al.
 - 情報経路：公式
 - エビデンス区分：公表資料
 - 初出日：2026-12-02
 - リンク：https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/
-- 要約：米国家サイバー長官室、国家安全保障局（NSA）など3機関が共同声明を公表した。米国の技術企業は、先端AIモデルに関する最近の研究成果が、現在使われている暗号技術の一部の安全性に影響すると政府に報告した。3機関は企業と協議し、現時点でその成果が当該技術に差し迫った広範な脅威を及ぼすものではないと評価した。同日、NSAは米国の国家安全保障システムの所有者、運用者、供給事業者に、耐量子計算機暗号への移行を直ちに加速するよう求めた。 [NSAの国家安全保障システム向け勧告](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+- 要約：米国家サイバー長官室、国家安全保障局（NSA）、サイバーセキュリティー・インフラ安全保障庁の3機関が共同声明を公表した。米国の技術企業は、先端AIモデルに関する最近の研究成果が、現在使われている暗号技術の一部の安全性に影響すると政府に報告した。3機関は企業と協議し、現時点でその成果が当該技術に差し迫った広範な脅威を及ぼすものではないと評価した。同日、NSAは米国の国家安全保障システムの所有者、運用者、供給事業者に、耐量子計算機暗号への移行を直ちに加速するよう求めた。Amazon、Google、OpenAIなど9社も[共同声明](https://openai.com/index/joint-statement-post-quantum-cryptography/)で、米国立標準技術研究所の耐量子計算機暗号規格への早期移行を支持した。 [NSAの国家安全保障システム向け勧告](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 
 ## プロダクトと実際の導入
 
-### ChatGPT Plusの成人利用者にDotsを順次提供、欧州でも複数プランに拡大
+### Gemini 4 Live、処理の完了を待たずに応答。音声翻訳は70以上の言語に対応
+
+<a id="radar-gemini-four-live-translate"></a>
+
+- 出典：Google
+- 情報経路：公式
+- エビデンス区分：公式発表
+- 初出日：2026-12-02
+- リンク：https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
+- 要約：音声アシスタントが返事を始めるまでの時間と、頼んだ作業を終えるまでの時間は違う。GoogleはGeminiアプリでGemini 4 Liveの提供を順次始めた。同社の測定では、応答を始めるまでの時間は従来のGemini 3.8 Liveの1秒超から0.39秒に短縮した。複数のツールを使う依頼では、まず応答を返し、裏で処理を進められる。
+
+音声翻訳を担うのは別のモデル、Gemini 4 Live Translateだ。AndroidとiOSのGoogle翻訳では手持ちのイヤホンで70以上の言語に対応する。Google Meetの会議中の音声翻訳は、対象のGoogle AIまたはWorkspaceの契約が必要となる。
+
+<!-- radar-visual:gemini-4-live-first-audio-benchmark -->
+[![Big Bench Audio における最初の音声までの時間。Gemini 4 Live（高）は0.39秒、Gemini 3.8 Live は1.18秒。](<https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__AA.height-605.format-webp.webp>)](<https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__AA.height-605.format-webp.webp>)
+
+*青い棒を比べると、モデルが最初の音声を返すまでの違いが分かります。発話全体にかかる時間や、実際の業務アプリの総遅延を示すものではありません。 画像出典：[Google / The Keyword](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)。画像をクリックすると原寸で表示します。*
+<!-- /radar-visual:gemini-4-live-first-audio-benchmark -->
+
+### SalesforceがChatGPTプラグインを拡張、顧客情報の更新は誰が承認するのか
+
+<a id="radar-salesforce-chatgptforce-workflows"></a>
+
+- 出典：Salesforce / OpenAI
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-12-02
+- リンク：https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/
+- 要約：SalesforceとOpenAIは、ChatGPT向けのSalesforceプラグインの機能を拡充した。営業担当者はdotに商談資料を随時更新するよう頼める。たとえば商談前に顧客の問い合わせが上位の担当部署に引き継がれたら、dotがその経緯を資料に反映し、Slackで営業担当者に知らせる。Salesforceの顧客レコードを更新する場合は別の手続きが必要だ。[OpenAIの説明](https://openai.com/index/expanding-our-salesforce-partnership/)によると、新版はベータ版で、書き込みの可否はワークスペースの管理者が設定する。利用者が画面で更新案を承認し、連携先の権限とSalesforceの承認手続きにも従う。
+
+### 「1 MB未満」が「1 MB以上」に。登壇前日にdotがスライドの誤りを指摘
 
 <a id="radar-dots-plus-regions"></a>
 
 - 出典：OpenAI
 - 情報経路：公式
-- エビデンス区分：公表資料
+- エビデンス区分：著者の説明
 - 初出日：2026-12-02
-- リンク：https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/
-- 要約：OpenAIは、対応地域の18歳以上のChatGPT Plus利用者に個人用アシスタントのDotsを順次提供する。欧州経済領域、英国、スイスでも複数プランで対象を広げ、同地域の18歳以上のPro利用者も使えるようにした。対象のPlusアカウントでも利用できるまでに時間がかかる場合がある。
+- リンク：https://openai.com/business/customer-stories/leave-a-nest/
+- 要約：OpenAIが日本企業リバネスでの事例を紹介した。CIOのGeorge Yoshida氏は、モバイル版Slackで開けるHTMLファイルが1 MB未満であることを同僚と確認していた。ところが、ワークショップ資料の37枚目は「1 MB以上」になっていた。dotはSlackでのやり取りと資料を照らし合わせ、依頼を受ける前に食い違いを指摘し、修正文を提案した。資料自体には手を加えなかった。
 
-日本企業リバネスのCIOには、dotの側から注意を促すメッセージが届いた。OpenAIが紹介した事例によれば、Slackのモバイルアプリで開けるHTMLファイルは1 MB未満なのに、ワークショップ用のスライドには「1 MB以上」と書かれていた。dotが以前のやり取りと照合して、説明が逆になっていることに気付いた。 [プラン・年齢の条件](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) · [順次提供の案内](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) · [リバネスの事例](https://openai.com/business/customer-stories/leave-a-nest/)
+このアシスタントは、対応地域の18歳以上のChatGPT Plus利用者にも順次提供される。欧州経済領域、英国、スイスでも同地域の18歳以上のPro利用者を含む複数のプランに対象が広がった。 [提供範囲](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/) · [プラン・年齢の条件](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) · [順次提供の案内](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot)
 
 ### AWS、企業の自社データセンターでClaudeとOpenAIモデルの推論を提供
 
@@ -83,6 +135,17 @@ tags: []
 - 初出日：2026-12-02
 - リンク：https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/
 - 要約：AWSは、企業のデータセンター内に設置するAWS AI Factoriesで、Amazon Bedrockを通じてClaudeとOpenAIのモデルを利用できると公表した。推論を実行する場所は顧客の施設内で、顧客は設置場所と電力を提供し、AWSがインフラを構築・運用する。入力と出力を自社のセキュリティ境界内に置く必要がある組織にとって、導入の選択肢が増える。利用できるモデルは地域によって異なる。 [設備と運用の分担に関するAWSの説明](https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents)
+
+### 米国の民事法律扶助7団体、Copilotを1年間試行へ
+
+<a id="radar-lsc-microsoft-copilot-pilot"></a>
+
+- 出典：Legal Services Corporation / Microsoft
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-12-02
+- リンク：https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot/
+- 要約：米国のLegal Services Corporation（LSC）とMicrosoftが、1年間の試行を発表した。参加する7団体にMicrosoft 365 Copilotのライセンスと職種別の研修を提供する。ワシントン州のNorthwest Justice ProjectはすでにAIでウェブ上の法律情報を平易な表現に書き換えている。一方、インディアナ州では災害相談窓口の弁護士が資料や紹介先を探すためのアシスタントを開発中だ。LSCは利用者の声を集め、時間を節約できる業務と導入の壁を検証する。 [LSCの発表](https://www.lsc.gov/press-release/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot)
 
 ### OpenAIとSpaceXが新たに合意、Grok BuildでOpenAIモデルを継続提供
 
@@ -108,7 +171,7 @@ tags: []
 - リンク：https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual
 - 要約：ServiceNowが日本語で行ったIT窓口の模擬通話での一幕だ。英字のQも数字の9も「きゅう」と読める。電話の相手は、診断コードの該当箇所が英字だと念を押した。それでも、音声エージェントが問い合わせ票に入力したのは9だった。会話中の訂正と、システムに渡った値を照合して初めて見つかる誤りだ。
 
-研究チームは企業の窓口業務213シナリオを9言語に合わせて作り、6種類のシステムを試した。EVA-Aはタスクの達成度、与えられた情報への忠実さ、音声の忠実な再現を併せて評価する。1回の試行での合格率（pass@1）が英語で上位だったのはCartesia Managed Agents（86%）とElevenAgents（79%）。日本語ではそれぞれ32%と26%で、同じ条件のGemini 3.8 Live Extended Thinking（Low）は50%だった。英語は各シナリオを3回、他の言語は1回ずつ試している。
+研究チームは企業の窓口業務213シナリオを9言語に合わせて作り、6種類のシステムを試した。EVA-Aはタスクの達成度、与えられた情報への忠実さ、音声の忠実な再現を併せて評価する。1回の試行での合格率（pass@1）が英語で上位だったのはCartesia Managed Agents（86%）とElevenAgents（79%）。日本語ではそれぞれ32%と26%で、同じ条件のGemini 3.8 Live Extended Thinking（Low）は50%だった。英語は各シナリオを3回、他の言語は1回ずつ試している。発信者には合成音声を使い、評価はモデルが担う。実際の電話窓口で同じ結果が得られるとは限らない。
 
 <!-- radar-visual:eva-japanese-q-nine -->
 [![EVAの日本語模擬通話で文字Qと指定されたのに数字9を診断コードへ送った例](<https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/NgNwFI9wZm0I5mlQqoVsb.png>)](<https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/NgNwFI9wZm0I5mlQqoVsb.png>)
@@ -127,7 +190,7 @@ tags: []
 - リンク：https://huggingface.co/blog/allenai/molmoweb2
 - 要約：Ai2はウェブを操作するエージェントを3サイズで公開し、学習データとコードも提供した。実際のサイトで課題をこなすOnline-Mind2Webで、27Bモデルの成功率は教師あり微調整後に64.8%だった。サイトを操作させ、一連の手順で目的を達成できたかを報酬にして強化学習すると、75.3%に上がった。
 
-別の評価では有害な依頼を111件与え、エージェントが自ら断った場合と、サイト側に阻まれて失敗した場合などを区別する。27Bの拒否率が61.9%から95.5%に上がったのは、第2段階の教師あり微調整の後だ。この段階では約4,000件の拒否例に加え、より難しいウェブ操作の課題も学んでいる。その後の強化学習でタスクの成功率は伸びたが、拒否率は95.5%のままだった。
+別の評価では[WebTailBench-Refusalsの有害な依頼111件](https://huggingface.co/datasets/microsoft/WebTailBench/blob/main/README.md)を使い、エージェントが自ら断れるかを調べた。27Bの拒否率が61.9%から95.5%に上がったのは、第2段階の教師あり微調整の後だ。この段階では約4,000件の拒否例に加え、より難しいウェブ操作の課題も学んでいる。その後の強化学習でタスクの成功率は伸びたが、拒否率は95.5%のままだった。
 
 <!-- radar-visual:molmoweb2-refusal-stages -->
 [![MolmoWeb 2 27Bの学習3段階での有害依頼の拒否率は61.9%、95.5%、95.5%](<https://www.datocms-assets.com/64837/1796195576-image5.png>)](<https://www.datocms-assets.com/64837/1796195576-image5.png>)
@@ -136,6 +199,17 @@ tags: []
 <!-- /radar-visual:molmoweb2-refusal-stages -->
 
 ## 構築と運用
+
+### AWS TransformにDevinを統合、コード変換後のビルドやテストも依頼可能に
+
+<a id="radar-devin-aws-transform"></a>
+
+- 出典：Cognition / Amazon Web Services
+- 情報経路：公式
+- エビデンス区分：公式発表
+- 初出日：2026-12-02
+- リンク：https://press.aboutamazon.com/aws/2026/12/cognition-launches-devin-in-aws-transform-to-help-enterprises-modernize-more-software-at-scale
+- 要約：Cognitionによると、AWS Transformでコード変換後の作業をそのままDevinに依頼できるようになった。AWS Transformが旧コードを変換し、Devinは変換結果とレポートを受け取ってビルドの問題を直し、テストを追加し、デプロイ手順を設定する。変更はプルリクエストとして戻る。エンジニアは同じ画面でテスト結果を確認し、修正を求め、マージやデプロイの時期を決められる。
 
 ### LangChainが文書アシスタントを刷新、質問1,000件当たり8ドル安く
 

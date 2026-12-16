@@ -5,22 +5,47 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
-audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-11.mp3
-audioDuration: 893
-audioSize: 7147146
-audioNotice: 本期音频由 NotebookLM 根据本期中文定稿生成。
+plainSummary: "Anthropic 上调对自动研发风险的不确定性判断。英国发布三份自愿 AI 安全实践草案。Claude Duet 取消候补，日本计费的符合条件账号可用。"
 coverImage: /images/radar/daily-ai-radar-2026-12-11-infographic.webp
-plainSummary: "据报道，NVIDIA 拟保留供云商整机的产权。Meta 向澳洲小企业推出 Muse。谷歌更新 SynthID 检测，图片核验 API 仍需申请。"
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-11-0dbf8c0a26e5e1bba764b6711e125ce3c0094937d41c64211d1088856107fd42.mp3
+audioDuration: 1129
+audioSize: 9028798
+audioNotice: 本期音频由 NotebookLM 根据本期中文定稿生成。
+draft: false
 tags: []
 ---
 
+覆盖窗口：2026-12-10 12:00 至 2026-12-11 12:00（日本时间，起点不含、终点含）。
+
 ## 本期重点
 
-- [据报道，NVIDIA 拟在向云商供应整机后保留产权，并要求披露最终用户，把合规检查延伸到交付之后。](#radar-nvidia-compliance-plan)
-- [Meta 将 Muse 带给澳洲小企业，并接入 Xero 等更多经营工具；发布、发送和支出仍由用户批准。](#radar-meta-muse-business-australia)
-- [SynthID Detector 把水印与来源凭证放进同一次检查；接入云端核验 API 的项目仍须获批，且只能传图片。](#radar-google-synthid-verify)
+- [Claude Duet 取消候补名单，适用日本计费的 Pro、Max、Ultra，以及由管理员开启的 Team 账号。](#radar-claude-duet-waitlist-ended)
+- [Anthropic 仍把模型偏离预期的灾难性风险列为「低」，但把 AI 自动参与研发的风险由「低」改为「不确定」。](#radar-anthropic-risk-report-updates)
+- [英国发布三份自愿草案，建议把监测、研发进度披露和独立复核提前到训练和内部使用阶段。](#radar-aisi-voluntary-frontier-practices)
 
 ## 产业与治理
+
+### Anthropic 更新两项内部模型风险判断，下一次前沿预训练仍延至 1 月
+
+<a id="radar-anthropic-risk-report-updates"></a>
+
+- 来源：Anthropic
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-12-10
+- 链接：https://www.anthropic.com/news/risk-report-updates
+- 摘要：Anthropic 根据内部模型 Model 7 的评估修订两项灾难性风险判断：模型行为偏离预期的风险仍列为「低」，但比 8 月更高；AI 自动参与研发的风险由「低」改为「不确定」，这不等于评为「中」或「高」。公司称后者有一个原因是难以确信最强模型的权重能得到充分保护，也没有证明 AI 已能自行完成整个下一代模型的研发。此前披露的安排不变：下一次前沿预训练延至 2027 年 1 月，期间加强权重保护与对齐；这不是宣布 Model 7 上线，也没有停止小规模实验和现有基模的后训练。
+
+### 英国 AI 安全研究所发布三份自愿实践草案，把审查提前到训练和内部使用
+
+<a id="radar-aisi-voluntary-frontier-practices"></a>
+
+- 来源：UK AI Security Institute
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-12-10
+- 链接：https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices
+- 摘要：英国 AI 安全研究所（AISI）公布三份自愿实践草案：验证高风险内部使用中的监测是否能及时发现并阻断异常；用可比较的指标报告 AI 自动开展研发的程度与进展；在大型训练或新的内部部署启动前记录风险、安排独立复核，并明确由谁承担批准责任。这让外部评估不必只盯着模型对外发布的那一天。[英国政府](https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice)明确这些讨论稿不产生新的法律义务，遵循草案也不是获得安全认证。
 
 ### 持续追踪｜NVIDIA 拟保留供云商整机的产权，核查最终用户
 
@@ -35,6 +60,17 @@ tags: []
 
   [委员会主席的公开声明](https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/)确认了闭门听证及仍有问题待查，但没有确认方案细节。报道未给出实施时间或适用合同；这不是已全面实施的做法，也不构成新出口规则或新的对华出口许可。
 
+### 路透社：DeepSeek 讨论以约 2500 亿美元估值在上海上市
+
+<a id="radar-deepseek-ipo-exploration"></a>
+
+- 来源：Reuters
+- 来源渠道：新闻报道
+- 证据性质：记者调查
+- 原始日期：2026-12-10
+- 链接：https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/
+- 摘要：路透社援引两名知情人士称，DeepSeek 内部讨论约 2500 亿美元的 IPO 估值目标，拟争取于 2027 年 2 月 6 日前提交上海科创板上市材料。报道区分了公司设想的估值和筹资额；估值和日程都未敲定，公司未回应置评。下一步看是否出现公司披露或交易所受理记录，不能把这个目标写成已提交、获批或已融资。
+
 ### Conduct 完成 1 亿美元 B 轮，押注企业旧系统的变更分析
 
 <a id="radar-conduct-series-b"></a>
@@ -47,6 +83,17 @@ tags: []
 - 摘要：Conduct 公布完成 1 亿美元 B 轮融资，投后估值 13.5 亿美元。ICONIQ 领投，现有投资者 Index Ventures 和 Creandum 跟投。它瞄准企业 ERP、CRM 变更中发生在写代码之前的工作：读代码和业务流程，查清现行逻辑以及改动会影响哪些环节，减少人工摸排，再由团队设计、测试和审批。公司列举了 Rio Tinto 和 Continental 的使用案例；这些是公司披露的案例，不代表普遍成效。融资额和投后估值均不是营业收入。
 
 ## 产品与真实采用
+
+### Claude Duet 结束候补，日本计费的符合条件账号也能用
+
+<a id="radar-claude-duet-waitlist-ended"></a>
+
+- 来源：Anthropic / Claude
+- 来源渠道：官方
+- 证据性质：官方宣称
+- 原始日期：2026-12-10
+- 链接：https://claude.com/changelog/claude-duet-out-of-research-preview
+- 摘要：Anthropic 将主动助手 Claude Duet 移出研究预览，在 150 多个国家和地区取消候补名单，适用 Pro、Max、Ultra 和 Team。[官方支持页](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)明确以订阅的计费地区为准，日本在名单里，英国、欧洲经济区和瑞士仍未开放。Team 默认于 12 月 17 日启用，管理员可以提前开启或维持关闭。Duet 可在用户同意接入的邮箱、日历等应用中准备工作，不等于所有操作都免确认；厂商称发邮件、付款等重要动作默认会请求批准，而预定任务可在后台运行。
 
 ### Meta 在澳洲推出小企业版 Muse，为经营工具增加连接器
 
@@ -102,6 +149,19 @@ tags: []
 - 链接：https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/
 - 摘要：谷歌通过 Gemini 4 Live 给现有 Search Live 加入随语音对话更新的屏幕内容，查询流程时可以看步骤，比较选项时可以看要点，也能打开相关网页。谷歌给出的用法是在 Android 或 iOS 的 Google 应用中点 Live 图标并启用视频。公司称这一更新已在全球提供，但未逐项列明各地区、语言与账号的适用条件。
 
+### Gemini 把实时听写和长录音转写分开，八小时录音不等于能全程分清八个人
+
+<a id="radar-gemini-transcribe-split"></a>
+
+- 来源：Google
+- 来源渠道：官方
+- 证据性质：官方宣称
+- 原始日期：2026-12-10
+- 链接：https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+- 摘要：谷歌向开发者开放两种语音转文字模型，均可从 Google AI Studio 和 Gemini API 使用。面向实时对话的 Gemini Transcribe Live 1 支持 88 种语言，重点处理带背景杂音的 8 kHz 电话音频。转写已有录音的 Gemini Transcribe 1 支持 93 种语言，单次最长八小时，可为每个词标出时间。两款模型每次都能接收最多 1,000 个自定义术语。
+
+  如果要整理一场两小时的圆桌讨论，逐词时间戳便于回听，但还要单独核对每句话是谁说的。谷歌给出的「最多区分八名说话人」有两个前提：使用批处理模型，录音短于 15 分钟。不能把这项能力直接套到整场会议上。
+
 ## 能力与证据
 
 ### Ai2 预告下一版 Olmo，披露 TPU 预训练和专家路由调整
@@ -129,6 +189,17 @@ tags: []
 - 摘要：OpenAI 与 Ligo Biosciences 公布 CryoAnalysisBench，100 项任务覆盖从原始冷冻电镜数据重建密度图、由给定密度图和蛋白序列建立原子模型等环节。研究团队在隔离、无外网的 Codex 环境中评估 GPT-6.2 Astra，比较有无 RELION、Coot 等专用软件的条件，并以专家结构为参照；没有专用软件不等于不使用任何计算工具。
 
   作者报告，模型在部分较容易的复合体上接近专家结果；有些任务则因早期判断失误而拖累后续分析。这是基准上的初步结果，不是 100 项均通过，也不是临床验证或替代专家的证明。
+
+### Qwen-SVG 研究演示用一个可编辑的 SVG 表达画面、字幕和声音
+
+<a id="radar-qwen-svg-media-as-code"></a>
+
+- 来源：Qwen / Qwen-Image Team
+- 来源渠道：官方
+- 证据性质：作者研究
+- 原始日期：2026-12-10
+- 链接：https://github.com/QwenLM/Qwen-SVG
+- 摘要：通义千问团队公布 Qwen-SVG 技术报告和样例：研究把画面、动作、字幕和声音组织成同一个可渲染和编辑的 SVG。声轨以压缩后的系数形式放入文件，经浏览器端脚本重建；改字幕、调整绘图对象或动作时间点，可以改源代码，而不是再生成整段视频。这是可检查的示例和研究流程；首发仓库没有提供可自行运行的生成模型权重或推理代码，不能当成已开放的通用视频生成 API。
 
 ### QVAC 发布两档可本地运行的欧语语音识别模型
 

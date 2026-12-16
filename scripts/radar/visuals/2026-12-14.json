@@ -1,8 +1,25 @@
 {
   "version": 1,
   "date": "2026-12-14",
-  "exception": "本期两条主讯加一篇实务深读；保留能直接说明静帧拆分的作者原图，不用颁证宣传照片替代认证范围，也不以通用插画装饰规则案例。",
   "visuals": [
+    {
+      "id": "mixi-codex-device-playtest-source",
+      "sourceUrl": "https://openai.com/business/customer-stories/mixi-codex",
+      "originalImageUrl": "https://images.ctfassets.net/kftzwdyauwt9/zX8DcfnRVDvU5OtUdtrX9/2a7cb8eee9d19825fb56d15aa1287804/MIXI-Codex-real-device-testing.png?w=3840&q=90&fm=webp",
+      "asset": "https://images.ctfassets.net/kftzwdyauwt9/zX8DcfnRVDvU5OtUdtrX9/2a7cb8eee9d19825fb56d15aa1287804/MIXI-Codex-real-device-testing.png?w=3840&q=90&fm=webp",
+      "credit": "MIXI / OpenAI",
+      "review": "accepted",
+      "zh": {
+        "heading": "MIXI 让 Codex 在真机上试玩，卡在同一关也可能是测试结果",
+        "alt": "桌面同时显示三个手机游戏画面、测试文件夹和右侧 Codex 会话",
+        "caption": "同一屏可以核对给 Codex 的任务和手机实际停留的画面。卡在提示框和卡在关卡操作上，测试人员要回查的步骤不一样。"
+      },
+      "ja": {
+        "heading": "MIXIがCodexに実機でゲームを試させる。どこで迷うかもテストの手掛かりに",
+        "alt": "デスクトップにスマホゲームの画面が三つ並び、その上にテスト用フォルダー、右側にCodexとの会話が表示されている",
+        "caption": "Codexへの指示と実機がどの画面で止まったかを見比べられる。案内表示で迷った場合とプレイ中の操作で止まった場合では、確認する箇所が違う。"
+      }
+    },
     {
       "id": "willison-astra-three-panel-source-frame",
       "sourceUrl": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
@@ -19,6 +36,24 @@
         "heading": "Simon Willison、Astraで静止画6枚を30秒のアニメーションに",
         "alt": "一枚の参考画像に並ぶ三つの静止コマ。自転車に乗るペリカン、スマートフォンを見る子猫、いいねの印を掲げる子猫",
         "caption": "動画の切り出しではなく、三つのコマを並べた静止素材です。原文の完成映像と見比べると、各コマからコードで動きを作り出したことが分かります。"
+      }
+    },
+    {
+      "id": "fdfo-feedback-loop-source",
+      "sourceUrl": "https://mcallisterdavid.com/fdfo-blog/",
+      "originalImageUrl": "https://mcallisterdavid.com/fdfo-blog/assets/img/fdfo/fdfo_human_reward_interface.jpg",
+      "asset": "https://mcallisterdavid.com/fdfo-blog/assets/img/fdfo/fdfo_human_reward_interface.jpg",
+      "credit": "David McAllister et al. / FDFO",
+      "review": "accepted",
+      "zh": {
+        "heading": "只让人选左右两张图，模型怎样逐轮学到个人偏好？",
+        "alt": "红熊猫跳伞的两幅候选图并排显示，下方可以选左、平局或右",
+        "caption": "中间按钮允许评审者表示没有偏好。模型按批吸收比较反馈，供人下一轮评估。"
+      },
+      "ja": {
+        "heading": "左右の画像から好みを選ぶと、生成モデルの画風はどう変わるか",
+        "alt": "スカイダイビングをするレッサーパンダの候補画像2枚と、左、引き分け、右の選択ボタン",
+        "caption": "中央のボタンでは好みの差がないと答えられる。比較の評価をひとまとまりずつモデルに反映し、次の評価に進む。"
       }
     }
   ]

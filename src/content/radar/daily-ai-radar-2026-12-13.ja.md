@@ -5,12 +5,13 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
-audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-13.ja.mp3
-audioDuration: 1170
-audioSize: 9357105
-audioNotice: 本号の音声は、確定した日本語原稿をもとにNotebookLMで生成しました。
+plainSummary: "米著作権局長の任命手続きが変更された。OpenAIが加えた数学原稿12本のうち、一部の形式化資料が独立検証された。元AI安全担当者2人が研究開発に待機期間を提言。"
 coverImage: /images/radar/daily-ai-radar-2026-12-13.ja-infographic.webp
-plainSummary: "AIの安全性に携わった2人が、モデルを次の研究開発に投入する時期を法律で制限するよう訴えた。Raschka氏は大規模言語モデルの設計の系譜を整理。DatasetteにBlueskyでログインできるようになった。"
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-13.ja-98f0df97ee06edf5ea1ffd0b580499a5a97fe168904a3b484446477f17c1ebe7.mp3
+audioDuration: 1148
+audioSize: 9183861
+audioNotice: 音声は本号の日本語本文をもとにNotebookLMが生成しました。
+draft: false
 tags: []
 ---
 
@@ -18,10 +19,22 @@ tags: []
 
 ## 今日の重要な変化
 
+- [米国の歳出法が著作権局長の任命手続きを変更した。AIの学習に著作物を使うことが侵害に当たるかは、この法律で決まったわけではない。](#radar-us-copyright-register-hr1520)
 - [AnthropicとOpenAIで安全性を担当していた2人が、法制化を働きかける理由を語った。論点の一つは、重みを変えたモデルをいつから次世代のモデル開発に使ってよいかだ。](#radar-encode-research-pacing)
-- [二つのモデルの設計が似ていれば、一方が他方を参考にしたと言えるのか。Raschka氏は、引用が確認できる場合と、共通点だけが見つかった場合を2種類の線で描き分けた。](#radar-raschka-architecture-lineage)
+- [OpenAIが数学の原稿12本を追加。MITの数学者による独立検証では二つの分野の形式化資料、計2,008モジュールが再検査を通った。全原稿の検証ではない。](#radar-openai-math-verification-scope)
 
 ## 産業とガバナンス
+
+### 米歳出法で著作権局長の任命手続きを変更、AI学習の著作権問題は別
+
+<a id="radar-us-copyright-register-hr1520"></a>
+
+- 出典：The White House / U.S. Copyright Office / U.S. Congress
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-12-12
+- リンク：https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/
+- 要約：ホワイトハウスは、トランプ大統領が12月12日にH.R. 1520へ署名したと発表した。[米著作権局の立法記録](https://www.copyright.gov/legislation/)によると、同法211条は下院が可決したH.R. 10204の条文を法律に取り込んだ。[その条文](https://www.govinfo.gov/content/pkg/BILLS-119hr10204eh/xhtml/BILLS-119hr10204eh.html)は、著作権局長の任命を議会図書館長による任命から、大統領による任命と上院の同意を要する手続きに変え、著作権局と議会図書館との指揮監督関係も改める。人事と組織の変更であり、モデルの学習に著作物を用いることの適法性を直接決めるものではない。個別の争点では適用法、事実関係、裁判所の判断を区別する必要がある。
 
 ### AnthropicとOpenAIの元安全担当者がEncodeに参加、モデルを研究開発に使うまでに待機期間を設けるよう提言
 
@@ -37,6 +50,21 @@ tags: []
   Encodeが成立を後押しするカリフォルニア州の法案「SB 27」は、最先端モデルの重みを最後に変更してから、そのモデルを先端AIの研究開発に使うまでに一定の期間を置くよう求める。取材時点で期間の長さは未定だ。一般公開を遅らせる話とは違う。社内でしか使わないモデルでも、次の開発を加速できるからだ。OpenAIは、経営陣が最先端モデルの訓練を過去に2度中断したほか、GPT-6.1 Astraが安全基準を満たさず公開を延期したこともあると答えた。こうした社内の判断と、法案が義務付けようとしている待機期間は別のものだ。
 
 ## 能力とエビデンス
+
+### OpenAIが数学の原稿12本を追加、どの主張に形式化の資料があるか
+
+<a id="radar-openai-math-verification-scope"></a>
+
+- 出典：OpenAI / math
+- 情報経路：GitHub
+- エビデンス区分：著者の研究
+- 初出日：2026-12-12
+- リンク：https://github.com/openai/math/pull/8
+- 要約：OpenAIは数学リポジトリで変更第8号を取り込み、名称を公表していない社内モデルが作った原稿を3組、計12本追加した。abc予想、シャヌエル予想、デデキントゼータ関数の拡張リーマン予想などを扱う。原稿の日付は12月11日。12日に公開リポジトリへ取り込まれた版には、原稿や補足資料とともに検証範囲の説明がある。
+
+  新しい3組のうち一部の命題について、Lean Comparatorで照合する課題を27件追加した。1件は特定の主張に対応し、論文全体とは限らない。例えば[第384組の説明](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/384.md)で、形式化した命題がどの数体や零点を対象にするか確認できる。今回の変更をまとめる際にはLeanとComparatorを実行していないと明記しており、課題数を検証済み・査読済みの成果数と見なすことはできない。
+
+  同じ日、[MITの数学者Andrew Sutherland氏が独立検証の記録](https://math.mit.edu/~drew/erh/index.html)を公開した。同じコミットの形式化資料を再ビルドして確認したところ、拡張リーマン予想に関連する1,081とabc予想に関連する927の計2,008モジュールが再検査を通過した。検査したのは課題ファイルに書かれた命題と提出された形式的な証明だ。論文中の主張がその命題と完全に対応するか、ほかの原稿の主張が成り立つかは別に確かめる必要がある。
 
 ### 大規模言語モデルの設計をたどる：論文で引用された技術と、よく似た設計の違い
 
@@ -58,6 +86,25 @@ tags: []
 <!-- /radar-visual:raschka-architecture-lineage -->
 
 ## 構築と運用
+
+### LangChainの社内エージェント、依頼の解き方が決まっているかでモデルを選択
+
+<a id="radar-langchain-robin-routing"></a>
+
+- 出典：LangChain / Sydney Runkle, Daniel Shea, Harrison Chase
+- 情報経路：ブログ
+- エビデンス区分：著者の実測
+- 初出日：2026-12-12
+- リンク：https://www.langchain.com/blog/second-frontier-of-intelligence
+- 要約：「先週の登録者数を日別にまとめて」と「先週、登録者数が減った理由を調べて」は、同じデータを使っても後者には原因の探索が要る。LangChainは社内エージェントRobinに人が依頼した658件の会話を振り返った。不具合修正か機能開発かでは差が見えにくかったが、解き方が決まっていない依頼で比べるとClaude Opus 5.5は利用者による軌道修正が少なかった。
+
+  そこで会話の最初のメッセージだけをJevが判定し、約7割を推論量が中のGPT-6.1 Sol、3割を高に設定したOpusに振り分けた。全件をOpusで処理する場合に比べ、本番の1会話当たり平均費用は振り分け分を含めて1.94ドルから1.13ドルへ約42%下がった。完了度、利用者の手直し、コードのマージに目立った悪化はないが、マージされたコードの品質までは測っていない。
+
+<!-- radar-visual:langchain-robin-routing-source -->
+[![Jevが初回メッセージから未知の答えを探す必要があるか、既知の手順を超えるかを判定し、OpusかSolへ振り分ける図](<https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b1d91c4ba700721d7627afb_6b1d90926c97b3c603870140_fig5-router.png>)](<https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b1d91c4ba700721d7627afb_6b1d90926c97b3c603870140_fig5-router.png>)
+
+*二つとも「はい」のときだけOpusに送り、片方でも「いいえ」ならSolを使う。判定は会話の最初の1回だけだ。 画像出典：[LangChain / Robin](https://www.langchain.com/blog/second-frontier-of-intelligence)。画像をクリックすると原寸で表示します。*
+<!-- /radar-visual:langchain-robin-routing-source -->
 
 ### 続報｜DatasetteにBlueskyでログイン、データへのアクセス権は別途設定
 
@@ -107,3 +154,23 @@ tags: []
 - 要約：「老范讲故事」は学生の課題を例に、動画生成の秒単価が決まっていても、一つのカットを仕上げる費用は決まらないと指摘する。登場人物が立ち上がって窓辺まで歩く途中で、服の色が変わってしまった。学生は気づいたが、後のカットに使うクレジットを残すため、立ち上がる動作を省いて窓の外の映像に切り替えたという。
 
   契約プランを比べるなら、採用したカットごとに総消費クレジット、やり直した回数、人の手で修正した時間を合わせて記録するとよい。完成品だけでは失敗した試行や予算のために諦めたカットは見えない。筆者が紹介した一例であり、学生の平均支出や高額プランの学習効果を示すデータではない。
+
+### 無人タクシーの乗り間違いと忘れ物、運転手に代わって誰が気付くか
+
+<a id="radar-rivian-d2-design"></a>
+
+- テーマ：プロダクトと実際の導入
+- 出典：TechCrunch / Tim De Chant
+- 情報経路：報道
+- エビデンス区分：見解・推論
+- 初出日：2026-12-12
+- リンク：https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/
+- 要約：Rivianは[12月9日の発表会](https://rivian.com/stories/rivian-autonomy-and-ai-day-2026)で、Uber向けの無人配車車両D2を披露した。TechCrunchのTim De Chant氏が12日に考察したのは、不特定多数が交代で使う車に自家用車と同じ設計が合うかという点だ。似た車が何台も迎えに来る場所では、前後のライトバーの色を変え、後部の側面ガラスに乗客のイニシャルを表示することで、自分の車を見分けられるようにした。
+
+  車内に長く物を置かない乗客には、グローブボックスや座席裏のポケットは忘れ物の死角にもなる。D2はこうした収納をなくし、置き忘れを車内カメラで検知してUberアプリで知らせる設計にした。運行は2028年にUber限定で始める計画だ。乗り間違いや忘れ物がどこまで減るかは運行実績を待ちたい。
+
+<!-- radar-visual:rivian-d2-design-source -->
+[![RivianのCEOがD2の後部側面ガラスに光るイニシャル「RJ」を指している](<https://techcrunch.com/wp-content/uploads/2026/12/rivian-d2-rider-initials.jpg?w=680>)](<https://techcrunch.com/wp-content/uploads/2026/12/rivian-d2-rider-initials.jpg?w=680>)
+
+*何台も迎えに来たとき、ライトの色に加えて側面のイニシャルでも自分の車を確かめられる。乗車前に車を見分ける場面の実演だ。 画像出典：[Rivian / TechCrunch](https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/)。画像をクリックすると原寸で表示します。*
+<!-- /radar-visual:rivian-d2-design-source -->
