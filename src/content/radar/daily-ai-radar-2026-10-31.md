@@ -10,7 +10,7 @@ audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-
 audioDuration: 1157
 audioSize: 9252760
 coverImage: /images/radar/daily-ai-radar-2026-10-31-infographic.webp
-audioNotice: "封面与 AI 播客保留首发版的 7 条选题。正文另补 4 条，共 11 条。"
+audioNotice: "AI 播客保留首发版的 7 条选题。正文另补 4 条，共 11 条。"
 draft: false
 plainSummary: "丰田与 Waymo 明确日本初期运行计划，Ollie 公布停运日，xAI 供电案仍在审理。Cognizant 又怎样把培训和客户交付分开？"
 ---

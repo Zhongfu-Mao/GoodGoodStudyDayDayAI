@@ -10,7 +10,7 @@ coverImage: /images/radar/daily-ai-radar-2026-11-09-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-11-09.mp3
 audioDuration: 1143
 audioSize: 9147016
-audioNotice: "封面与 AI 播客保留首发版的 3 条选题。正文另补 7 条，共 10 条。"
+audioNotice: "AI 播客保留首发版的 3 条选题。正文另补 7 条，共 10 条。"
 draft: false
 plainSummary: "英伟达董事会启动独立调查。Open WebUI 把编程助手接到终端，VistaPrint 公开广告实测，CrewAI 区分评测失败和答错。"
 ---

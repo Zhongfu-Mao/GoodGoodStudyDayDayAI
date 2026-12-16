@@ -6,11 +6,11 @@ cadence: daily
 radarFormat: 2
 lang: ja
 tags: []
-coverImage: /images/radar/daily-ai-radar-2026-10-25.ja-infographic-imagegen-20261030.webp
+coverImage: /images/radar/daily-ai-radar-2026-10-25.ja-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-10-25.ja-a976007ffb8b41044699b229e5199808cdd5a9df83e8e1de0aa1d627d832cd49.mp3
 audioDuration: 1425
 audioSize: 11401279
-audioNotice: "表紙とAI音声は初版（5件）のものです。本文は5件を追加し、全10件に更新しました。"
+audioNotice: "AI音声は初版（5件）のものです。本文は5件を追加し、全10件に更新しました。"
 draft: false
 plainSummary: "思考の設定、接続方法、質問の制約で結果はどう変わるのか。選択を求めた実験から構造化回答の解析まで、測定の前提を確かめる。"
 ---

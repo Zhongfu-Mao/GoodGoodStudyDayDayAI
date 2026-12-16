@@ -8,6 +8,7 @@ lang: ja
 draft: false
 tags: []
 description: "Anthropicの公募・売り出しと私募の決済、日本の小売実証、文書抽出の根拠をたどる手掛かり。"
+coverImage: /images/radar/daily-ai-radar-2026-11-21.ja-infographic.webp
 ---
 
 補遺｜対象期間は日本時間の2026年11月20日12時から21日12時まで。深掘りは当日の新規ニュースと区別した。

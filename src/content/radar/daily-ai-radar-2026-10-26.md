@@ -6,11 +6,11 @@ cadence: daily
 radarFormat: 2
 lang: zh
 tags: []
-coverImage: /images/radar/daily-ai-radar-2026-10-26-infographic-imagegen-20261030.webp
+coverImage: /images/radar/daily-ai-radar-2026-10-26-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-10-26-5b9c944b6b55e8c6a42f81a369803217aaeb6c0d871bbe831e4b7a32c20bd7b9.mp3
 audioDuration: 921
 audioSize: 7369018
-audioNotice: "封面与 AI 播客保留首发版的 4 条选题。正文另补 5 条，共 9 条。"
+audioNotice: "AI 播客保留首发版的 4 条选题。正文另补 5 条，共 9 条。"
 draft: false
 plainSummary: "Terra 的单价、AI 初面省下的排期时间和具身智能比赛的成绩，各自能说明什么？另看按需加载技能和推理服务升级。"
 ---

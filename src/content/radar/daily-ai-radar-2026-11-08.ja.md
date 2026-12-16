@@ -10,7 +10,7 @@ coverImage: /images/radar/daily-ai-radar-2026-11-08.ja-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-11-08.ja.mp3
 audioDuration: 625
 audioSize: 5004414
-audioNotice: "表紙とAI音声は初版（2件）のものです。本文は7件を追加し、全9件に更新しました。"
+audioNotice: "AI音声は初版（2件）のものです。本文は7件を追加し、全9件に更新しました。"
 draft: false
 plainSummary: "上海の港湾物流でエージェントを実証し、DeepSeekが一部障害を報告。ツールの処理を待つ間に文脈や質問をどう保ち、結果を届けるか。"
 ---

@@ -8,6 +8,7 @@ plainSummary: "行動別の評価、検証ループ、推論コストから企�
 difficulty: intermediate
 tags: [AI Engineering, Agents, Evaluation]
 lang: ja
+coverImage: /images/radar/monthly-ai-radar-2026-11.ja-infographic.webp
 ---
 
 ## 対象範囲

@@ -8,6 +8,7 @@ lang: zh
 draft: false
 tags: []
 description: "Anthropic 公布发行价，微软与英特尔细分 Azure 供应合作，Gemini 4 Neon 公布缓存定价。"
+coverImage: /images/radar/daily-ai-radar-2026-11-19-infographic.webp
 ---
 
 回溯补编｜本期覆盖 2026 年 11 月 18 日 12:00 至 19 日 12:00（日本时间）。延伸阅读单列，不计入当日新事件。

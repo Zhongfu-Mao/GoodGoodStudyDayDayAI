@@ -8,6 +8,7 @@ lang: ja
 draft: false
 tags: []
 description: "Anthropicの公開価格、Azureの供給契約、Gemini 4 Neonのキャッシュ料金。"
+coverImage: /images/radar/daily-ai-radar-2026-11-19.ja-infographic.webp
 ---
 
 補遺｜対象期間は日本時間の2026年11月18日12時から19日12時まで。深掘りは当日の新規ニュースと区別した。

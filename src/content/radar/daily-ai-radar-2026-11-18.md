@@ -8,6 +8,7 @@ lang: zh
 draft: false
 tags: []
 description: "英伟达数据中心收入翻番，微软尝试授权权重，GPT‑6.2 分为复杂任务和日常任务两条路线。"
+coverImage: /images/radar/daily-ai-radar-2026-11-18-infographic.webp
 ---
 
 回溯补编｜本期覆盖 2026 年 11 月 17 日 12:00 至 18 日 12:00（日本时间）。延伸阅读单列，不计入当日新事件。

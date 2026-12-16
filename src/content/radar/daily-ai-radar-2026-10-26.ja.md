@@ -6,11 +6,11 @@ cadence: daily
 radarFormat: 2
 lang: ja
 tags: []
-coverImage: /images/radar/daily-ai-radar-2026-10-26.ja-infographic-imagegen-20261030.webp
+coverImage: /images/radar/daily-ai-radar-2026-10-26.ja-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-10-26.ja-e43a9751fdf0d420046a7a7b9619535650c5bbd91e7a6f20d0798e01d3046cd0.mp3
 audioDuration: 1323
 audioSize: 10585005
-audioNotice: "表紙とAI音声は初版（4件）のものです。本文は5件を追加し、全9件に更新しました。"
+audioNotice: "AI音声は初版（4件）のものです。本文は5件を追加し、全9件に更新しました。"
 draft: false
 plainSummary: "Terraの単価、AI面接で減った日程調整、ロボット競技の成績から何が分かるか。スキルの読み込みや推論サービスの更新も取り上げる。"
 ---

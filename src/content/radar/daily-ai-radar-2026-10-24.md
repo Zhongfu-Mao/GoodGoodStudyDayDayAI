@@ -6,11 +6,11 @@ cadence: daily
 radarFormat: 2
 lang: zh
 tags: []
-coverImage: /images/radar/daily-ai-radar-2026-10-24-infographic-imagegen-20261030.webp
+coverImage: /images/radar/daily-ai-radar-2026-10-24-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-10-24-ba9b6953fc2209adf42bcafe1bb1e771381ff1dd721e5265b3b13b792912a059.mp3
 audioDuration: 1266
 audioSize: 10130683
-audioNotice: "封面与 AI 播客保留首发版的 8 条选题。正文另补 4 条，共 12 条。"
+audioNotice: "AI 播客保留首发版的 8 条选题。正文另补 4 条，共 12 条。"
 draft: false
 plainSummary: "Kin 允许购物助手访问网站之后，又让助手直接参与房屋保险报价。另看 Higgsfield 的 B 轮追加投资、Kimi 的开放时间表和生成工具升级。"
 ---
