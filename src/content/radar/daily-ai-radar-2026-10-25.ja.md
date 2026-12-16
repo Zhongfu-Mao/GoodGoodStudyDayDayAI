@@ -5,26 +5,36 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
+tags: []
 coverImage: /images/radar/daily-ai-radar-2026-10-25.ja-infographic-imagegen-20261030.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-10-25.ja-a976007ffb8b41044699b229e5199808cdd5a9df83e8e1de0aa1d627d832cd49.mp3
 audioDuration: 1425
 audioSize: 11401279
-audioNotice: AI生成の音声です。内容へのフィードバックをお寄せください。
+audioNotice: "表紙とAI音声は初版（5件）のものです。本文は5件を追加し、全10件に更新しました。"
 draft: false
-tags: []
-plainSummary: "評価から強化学習・蒸留へ、推論講座は実装で学ぶ道筋を示す。CUDA Graph、RAGの制御ループ、会社向けHarnessは、計算効率・証拠・権限を別々に扱う。"
+plainSummary: "思考の設定、接続方法、質問の制約で結果はどう変わるのか。選択を求めた実験から構造化回答の解析まで、測定の前提を確かめる。"
 ---
 
-*図注：下部のID分岐はOpenSWEのユーザー要求とバックグラウンドレビューの例。各ツール・場面ごとにIDと権限を確認する。CUDA Graphは新入力を同じバッファーへ入れ、捕獲した計算を再実行し、過去の出力を返すものではない。*
-
-今日は「モデルに考えさせること」「GPUの待ち時間を減らすこと」「システムが何をすべきかを決めること」を分けて見る。推論講座は実装で学ぶ道筋を、CUDA Graphは計算の起動方法を、RAGの制御ループと会社向けHarnessは証拠の集め方と行動する主体を扱う。
+思考の設定、接続方法、質問の制約で結果はどう変わるのか。選択を求めた実験から構造化回答の解析まで、測定の前提を確かめる。
 
 ## 今日の重要な変化
 
-- [同じ検証器で基準を作り、推論時の計算とRL・蒸留を分けて改善の由来を調べる。](#radar-reasoning-course)
-- [CUDA Graphは起動計画を再利用し、新入力は再計算する。形状・アドレス・制御の適合が要る。](#radar-cuda-graph-replay)
-- [深掘り：会社のAgentは道具ごとにIDを選び、個人メールはDMに限定する。接続と利用権限は別だ。](#radar-company-harness-reading)
+- [候補者を一人選ばせるAPI実験と日常のチャットを区別する](#radar-convovo-interface-evidence)
+- [Pydantic AIで思考を無効にしても最低の設定が残る場合がある](#radar-pydantic-minimum-thinking)
+- [同じ検証器で訓練前後を比べる推論モデルの講座](#radar-reasoning-course)
 
+## 産業とガバナンス
+
+### 候補者を一人選ばせる実験で、チャット製品の通常の挙動まで分かるか
+
+<a id="radar-convovo-interface-evidence"></a>
+
+- 出典：TechCrunch / Rebecca Bellan
+- 情報経路：報道
+- エビデンス区分：取材調査
+- 初出日：2026-10-24
+- リンク：https://techcrunch.com/2026/10/24/forced-to-pick-groks-ai-model-chooses-republicans-openais-picks-democrats/
+- 要約：TechCrunchは、米国の選挙に関するConvovoの実験について研究者に取材した。[研究チームが公表した方法](https://convovo.ai/ballot/)では、検索を有効にしてGPT-6.1 SolとGrok 4.7をAPI経由で呼び、各選挙で必ず一人の候補者を選ぶよう求めた。報道によると、この条件下では両モデルが異なる方向に偏った一方、個人向けのチャットアプリは当初の質問に対して推薦を断った。特定の接続方法と指示による差は分かっても、一般利用者が同じ回答を受け取る確率までは分からない。要因を絞るには、利用する窓口、検索の有無、回答を断れるかを一つずつ変える必要がある。
 
 ## 能力とエビデンス
 
@@ -55,6 +65,30 @@ plainSummary: "評価から強化学習・蒸留へ、推論講座は実装で�
 
 *事前学習済みモデルから評価、推論技術、強化学習や蒸留へ進む。四つの枠は内容構成で、講義が四本だけという意味でも、事前学習全体をやり直す意味でもない。 画像出典：[Sebastian Raschka / Ahead of AI](https://magazine.sebastianraschka.com/p/building-reasoning-models)。画像をクリックすると原寸で表示します。*
 <!-- /radar-visual:reasoning-course -->
+
+### Pydantic AI、思考を無効にできないモデルには最低の設定を送信
+
+<a id="radar-pydantic-minimum-thinking"></a>
+
+- 出典：Pydantic AI
+- 情報経路：GitHub
+- エビデンス区分：プロジェクト説明
+- 初出日：2026-10-24
+- リンク：https://github.com/pydantic/pydantic-ai/releases/tag/v2.61.0
+- 要約：同じ「思考を無効にする」という指定でも、モデルごとの計算量がそろうとは限らない。Pydantic AI 2.61.0では、思考を完全には止められないモデルに対してthinking=Falseを指定すると、そのモデルが受け付ける最低の設定を送る。上位の設定にあるサービス固有の値が共通の思考設定を上書きした場合は警告も出す。推論費用を比較する実験では、画面上のオン・オフだけを残すとこの差を見落とす。モデルの版と実際に適用された設定、入出力の使用量、応答時間を同じ課題の正答率と照らし合わせたい。
+
+## プロダクトと実際の導入
+
+### Qwen Code、監査履歴を残したままワークスペースの会話を手動圧縮
+
+<a id="radar-qwen-managed-compression"></a>
+
+- 出典：Qwen Code
+- 情報経路：GitHub
+- エビデンス区分：プロジェクト説明
+- 初出日：2026-10-24
+- リンク：https://github.com/QwenLM/qwen-code/releases/tag/v0.26.1
+- 要約：長い作業の途中で文脈の上限が近づいたとき、Qwen Code 0.26.1ではWeb Shellまたは公開APIから手動で文脈を圧縮できる。対象はワークスペースにひも付く管理対象セッションで、実行できるのは処理のない時だけだ。監査履歴は残る。ワークスペースの復旧時には状態の保存が確定するまで待ち、次に選べる操作を表示する。ここでは二つの履歴を区別したい。モデルが次の応答で参照する要約と、人が過去の判断を調べる操作記録だ。後者がそろっていても、要約から以前の制約が抜けることはある。再開時にはその点を先に確かめたい。
 
 ## 構築と運用
 
@@ -110,6 +144,28 @@ plainSummary: "評価から強化学習・蒸留へ、推論講座は実装で�
 - 初出日：2026-10-24
 - リンク：https://simonwillison.net/2026/Oct/24/battledrones/
 - 要約：従来の2人用に加え、Claude Opus 5.5で4方向対称のCompass RoseとWebSocketコードを変更し、最大4人に対応した。空席はAIが埋める。音声通信を使わない経路で、以前の音響マルチプレイとは別。本誌では独立に試遊しておらず、具体的な更新例として扱う。
+
+### 一度の応答に複数のJSONがある場合、AI SDKは最後の確定回答を解析
+
+<a id="radar-ai-sdk-last-answer"></a>
+
+- 出典：Vercel AI SDK
+- 情報経路：GitHub
+- エビデンス区分：プロジェクト説明
+- 初出日：2026-10-24
+- リンク：https://github.com/vercel/ai/releases/tag/ai%407.0.153
+- 要約：モデルが下書きを返してから修正案を出し、両方にJSONがある場合、テキストを単純につなぐと解析の段階で失敗することがある。Vercel AI SDK 7.0.153は、ストリーミングを使わないResponses APIでこの問題に対処した。OpenAIとAzureの対応モデルでは、構造化データの解析用に最後のfinal_answerだけを取り出せる。生成内容、注釈、会話履歴、使用量は別に残るため、単独の結果を読みながら途中の処理も追える。解析に通ることは形式の確認であって、最終回答に含まれる数値の正しさを保証するものではない。
+
+### LiteLLMがイメージ署名鍵を変更、旧系列の保守版にも適用
+
+<a id="radar-litellm-signing-key"></a>
+
+- 出典：BerriAI / LiteLLM
+- 情報経路：GitHub
+- エビデンス区分：プロジェクト説明
+- 初出日：2026-10-24
+- リンク：https://github.com/BerriAI/litellm/releases/tag/v1.106.3
+- 要約：LiteLLMは1.106.3のリリースノートで、DockerイメージとHelmチャートへの署名に新しい鍵を使い始めたと告知した。1.103.8、1.104.6、1.105.4にも同じ変更が入った。古い公開鍵だけを信頼していると、開発環境ではイメージを取得できても、本番では検証段階で配備を拒否される場合がある。更新時は版番号だけでなく、プロジェクトが公表した公開鍵の指紋とビルド時の検査、クラスターの受け入れ規則を照合したい。旧鍵で検証が通らないことだけで改ざんを断定することも、完全性の確認を省くこともできない。
 
 ## 深掘り
 

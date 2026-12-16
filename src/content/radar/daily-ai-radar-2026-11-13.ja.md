@@ -5,26 +5,71 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
+tags: []
 coverImage: /images/radar/daily-ai-radar-2026-11-13.ja-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-11-13.ja.mp3
 audioDuration: 1305
 audioSize: 10440129
-audioNotice: AI生成の音声です。内容へのフィードバックをお寄せください。
+audioNotice: "表紙とAI音声は初版（8件）のものです。本文は5件を追加し、全13件に更新しました。"
 draft: false
-tags: []
-description: "モデルが指示とデータを区別する方法から、複数エージェントによる共有状態のマージまで。"
-plainSummary: "入力構造、書き込み競合、製品指標を分けて確かめ、自動化の信頼性を判断する。"
+plainSummary: "NVIDIAの経営交代、百度のAPIと重みの公開日程、Mirendilの資金調達を確認。Museの電話代行とExpoのクラウド検証も取り上げる。"
 ---
 
-対象期間は2026年11月12日12:00から11月13日12:00まで（日本時間）。製品発表、会議デモ、著者の見解を分けて読む。
+対象期間：2026-11-12 12:00 から 2026-11-13 12:00（日本時間、開始時刻を含まず終了時刻を含む）。
 
 ## 今日の重要な変化
 
-- [Granite LLMON：指示とデータを分けても、ツールの権限確認は必要](#radar-granite-llmon)
-- [Omnigraph：複数のエージェントが並行して変更を提案し、主ブランチへの書き込みを競わずに済む](#radar-omnigraph-shared-state)
-- [Amplitude Wave：製品データから課題を見つけ、実験で変更の効果を測る](#radar-amplitude-wave)
+- [NVIDIAのフアン氏が即日辞任、クレスCFOが暫定CEOに](#radar-nvidia-ceo-transition)
+- [百度がERNIEのプレビュー版をAPIで提供、重みの公開は後日](#radar-baidu-ernie-flash)
+- [Mirendilの10億ドルの調達額と事前学習に使った計算費用を区別](#radar-mirendil-series-a)
+
+## 産業とガバナンス
+
+### NVIDIAのジェンスン・フアン氏が社長、CEO、取締役を辞任、CFOが暫定CEOに
+
+<a id="radar-nvidia-ceo-transition"></a>
+
+- 出典：NVIDIA
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-11-12
+- リンク：https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition
+- 要約：NVIDIAの取締役会は11月12日、ジェンスン・フアン氏が社長、CEO、取締役を即日辞任したと発表した。コレット・クレス氏はエグゼクティブ・バイス・プレジデント兼CFOの職務を続けながら暫定CEOを務める。取締役会は正式な後任を社内外から探し、初代取締役会議長にハーベイ・C・ジョーンズ氏を任命した。NVIDIAの製品計画に沿って調達を進める顧客にとっては、事業運営、顧客への約束、製品計画に支障はないとの議長の見通しが重要だ。個別の納入や検収が済んだことを示すものではない。
+
+### MirendilがシリーズAで10億ドル調達、研究者1人とエージェントによる事前学習の範囲
+
+<a id="radar-mirendil-series-a"></a>
+
+- 出典：Mirendil
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-11-12
+- リンク：https://www.prnewswire.com/news-releases/mirendil-raises-1b-to-democratize-frontier-ai-rd-302937248.html
+- 要約：MirendilはKleiner PerkinsとClearlake Capitalが主導するシリーズAで10億ドルを調達し、研究者向けのAI開発ツールを拡充すると発表した。分業の例に挙げたのは、先に公表したコード向けモデルMirendil-Baseだ。同社によれば、研究者1人が実作業の一部をエージェントに任せ、3カ月半でゼロから事前学習し、計算資源の費用は1千万ドル未満だった。「1人」はこの事前学習の体制であり、計算費用は研究開発や事後学習、製品運営全体の経費ではない。小規模なチームで再現できるかは、再利用できる基盤や実験条件にもよる。
+
+### 『持械入宋』：制作工程を短縮できても、配信と精算は別の話
+
+<a id="radar-red-fruit-ai-drama"></a>
+
+- 出典：老范讲故事
+- 情報経路：ブログ
+- エビデンス区分：見解・推論
+- 初出日：2026-11-13
+- リンク：https://lukefan.com/2026/11/13/chi-xie-ru-song-red-fruit-ai-drama
+- 要約：公開インタビューをもとに、番茄小説での作品選定と翻案、即夢での映像生成、紅果での配信を一つの事例として整理した記事。キャラクター、背景、小道具の共有は離れた場所で働く小チームの協業を助ける。著者はこの人気作品をプラットフォームのショーケースと見る。制作手順は参考にできても、推薦、成果として計上される視聴、精算は別の工程だ。広告出稿の帳簿や収益を独立に確認しておらず、全体の再生回数から利益は推定できない。
 
 ## 能力とエビデンス
+
+### 百度、ERNIE 5.5 Flashプレビュー版のAPIを提供、重みの公開は別日程
+
+<a id="radar-baidu-ernie-flash"></a>
+
+- 出典：Baidu
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-11-12
+- リンク：https://www.prnewswire.com/news-releases/baidu-unveils-latest-ernie-models-amid-broader-full-stack-ai-lineup-and-debuts-token-exchange-to-power-intelligent-organizations-302937959.html
+- 要約：百度はBaidu WorldでERNIE 5.5 Flash Previewを発表し、千帆でAPIの提供を始めた。公表した料金は100万トークンあたり通常の入力が1元、キャッシュ済みの入力が0.04元、出力が4元。長い資料を繰り返し使う場合、キャッシュを再利用できる部分を区別し、新しい入力と毎回の回答にかかる費用を積算したい。自前で動かす場合の日程は異なる。百度は11月25日までに重みを公開する予定で、発表当日にAPIを呼べることは、重みのファイルを入手できることを意味しない。
 
 ### Granite LLMON：指示とデータの分離は権限管理の代わりにならない
 
@@ -54,7 +99,59 @@ plainSummary: "入力構造、書き込み競合、製品指標を分けて確�
 - リンク：https://latent.space/p/jev-revolution
 - 要約：UiPathは会議デモで文書の断片を小グループに分け、Jevで関連性の高い候補を選び、勝ち残った断片を次のラウンドに進めた。報道によると多数の呼び出しでもこのデモは1秒未満だったが、他の環境に当てはめるための負荷条件や再現手順は示されていない。自分の検索環境では再現率、順位付けの品質、全体の処理時間を別々に測る必要がある。
 
+## プロダクトと実際の導入
+
+### 米国の有料会員向けにMuseが電話を代行、先週の対話機能との違い
+
+<a id="radar-muse-business-calls"></a>
+
+- 出典：Alexandr Wang / Meta
+- 情報経路：X
+- エビデンス区分：著者の説明
+- 初出日：2026-11-12
+- リンク：https://x.com/alexandr_wang/status/2120930586827391350
+- 要約：Metaのアレクサンダー・ワン氏は、米国の有料会員がMuseに電話を頼めるようになったと発表し、保険会社への問い合わせや飲食店の予約を例に挙げた。先週の機能では利用者がアシスタントと話したが、今度の通話相手はサービスの提供者だ。飲食店なら、空席を尋ねること、別の時間を受け入れること、キャンセル料に同意することはそれぞれ違う。変更してよい条件を依頼時に明確にし、相手の確認を得て初めて予約が成立したと判断できる。
+
+### Google検索にHydrogen：複合的な質問を分けて並行検索
+
+<a id="radar-hydrogen-search"></a>
+
+- 出典：Google
+- 情報経路：公式
+- エビデンス区分：公式発表
+- 初出日：2026-11-12
+- リンク：https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade
+- 要約：Googleは検索でGemini 4 Hydrogenを世界展開すると発表した。複雑な質問を関連する小テーマに分け、複数の検索を同時に行い、リンクや構造化された回答、比較表を示せるとしている。文章生成だけでなく、何を検索するかにもモデルが関わる。発表には独立した正確性評価や参照元の網羅性比較がない。検索経路を増やしても、すべての小問に信頼できる根拠が見つかるとは限らない。
+
+### Amplitude Wave：セッションの再生から課題を見つけ、A/Bテストで検証
+
+<a id="radar-amplitude-wave"></a>
+
+- 出典：OpenAI／Amplitude
+- 情報経路：公式
+- エビデンス区分：公式発表
+- 初出日：2026-11-12
+- リンク：https://openai.com/business/customer-stories/amplitude
+- 要約：AmplitudeはWaveで利用データ、セッションの再生、フィードバック、コードをまとめ、コーディングエージェントに渡せる変更案を作る。紹介事例では、ホーム画面の汎用的な提案を最近の利用状況に応じたものへ変更し、人のレビューを経て実装した。同社によるとA/Bテスト開始から1日後、提案カード経由の送信数は対照群より160%増えた。全体のエンゲージメントや長期の継続率が上がったこと、他の変更でも同じ効果が得られることを示す数字ではない。
+
+<!-- radar-visual:amplitude-card-proposal -->
+[![Amplitudeホーム画面の汎用提案と、最近の利用状況に合わせた提案の比較](<https://images.ctfassets.net/kftzwdyauwt9/3LjZcXouhYtaCOBh1oGfTt/9dc30c9597dbff3dd6174b34b4c907c6/amplitude-wave-personalized-suggestions.png>)](<https://images.ctfassets.net/kftzwdyauwt9/3LjZcXouhYtaCOBh1oGfTt/9dc30c9597dbff3dd6174b34b4c907c6/amplitude-wave-personalized-suggestions.png>)
+
+*上段のカードは最近の操作に依存しない。下段の提案では各カードが対応するグラフやダッシュボードに結び付く。画面変更の例で、実験結果のグラフではない。 画像出典：[OpenAI／Amplitude](https://openai.com/business/customer-stories/amplitude)。画像をクリックすると原寸で表示します。*
+<!-- /radar-visual:amplitude-card-proposal -->
+
 ## 構築と運用
+
+### Expoがモバイルの動作検証をクラウドへ、コード変更と実行映像を一緒に確認
+
+<a id="radar-expo-cloud-simulators"></a>
+
+- 出典：Expo
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-11-12
+- リンク：https://www.prnewswire.com/news-releases/expo-launches-cloud-ios-simulators-and-android-emulators-for-ai-coding-agents-302937712.html
+- 要約：Expoはコーディングエージェント向けに、クラウドのiOSシミュレーターとAndroidエミュレーターを公開した。エージェントはLinuxで動いていても、iOSシミュレーターにはAppleのハードウェアが要る。遠隔でアプリを動かして問題を再現し、修正後に検証すれば、開発者の端末を占有せずに済む。Expoによると、プルリクエストには画面録画、画像、ログが残り、チームはリンクから実行中のビルドも開ける。レビュアーは問題の操作を実際に試したかを見てから、タッチ操作や性能など実機で確認すべき点を絞れる。
 
 ### Omnigraph：変更はブランチに分け、古いレコードによる上書きを防ぐ
 
@@ -85,49 +182,6 @@ plainSummary: "入力構造、書き込み競合、製品指標を分けて確�
 - 初出日：2026-11-12
 - リンク：https://blog.bytebytego.com/p/top-types-of-hidden-coupling-and
 - 要約：APIが別のサービスでも、同じデータベース容量やログ基盤に依存したり、一緒にデプロイする必要があったりする。リクエストの流れだけを描いた構成図では見落としやすい。エージェントの運用をレビューする際も、どの構成要素が状態、容量、リリースのタイミングを共有するかを別に書き出し、片方の障害時にもう片方が独立して稼働・復旧できるかを確認するとよい。構成を点検する考え方であり、負荷試験の結果ではない。
-
-## プロダクトと実際の導入
-
-### Google検索にHydrogen：複合的な質問を分けて並行検索
-
-<a id="radar-hydrogen-search"></a>
-
-- 出典：Google
-- 情報経路：公式
-- エビデンス区分：公式発表
-- 初出日：2026-11-12
-- リンク：https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade
-- 要約：Googleは検索でGemini 4 Hydrogenを世界展開すると発表した。複雑な質問を関連する小テーマに分け、複数の検索を同時に行い、リンクや構造化された回答、比較表を示せるとしている。文章生成だけでなく、何を検索するかにもモデルが関わる。発表には独立した正確性評価や参照元の網羅性比較がない。検索経路を増やしても、すべての小問に信頼できる根拠が見つかるとは限らない。
-
-### Amplitude Wave：セッションの再生から課題を見つけ、A/Bテストで検証
-
-<a id="radar-amplitude-wave"></a>
-
-- 出典：OpenAI／Amplitude
-- 情報経路：公式
-- エビデンス区分：公式発表
-- 初出日：2026-11-12
-- リンク：https://openai.com/business/customer-stories/amplitude
-- 要約：AmplitudeはWaveで利用データ、セッションの再生、フィードバック、コードをまとめ、コーディングエージェントに渡せる変更案を作る。紹介事例では、ホーム画面の汎用的な提案を最近の利用状況に応じたものへ変更し、人のレビューを経て実装した。同社によるとA/Bテスト開始から1日後、提案カード経由の送信数は対照群より160%増えた。全体のエンゲージメントや長期の継続率が上がったこと、他の変更でも同じ効果が得られることを示す数字ではない。
-
-<!-- radar-visual:amplitude-card-proposal -->
-[![Amplitudeホーム画面の汎用提案と、最近の利用状況に合わせた提案の比較](<https://images.ctfassets.net/kftzwdyauwt9/3LjZcXouhYtaCOBh1oGfTt/9dc30c9597dbff3dd6174b34b4c907c6/amplitude-wave-personalized-suggestions.png>)](<https://images.ctfassets.net/kftzwdyauwt9/3LjZcXouhYtaCOBh1oGfTt/9dc30c9597dbff3dd6174b34b4c907c6/amplitude-wave-personalized-suggestions.png>)
-
-*上段のカードは最近の操作に依存しない。下段の提案では各カードが対応するグラフやダッシュボードに結び付く。画面変更の例で、実験結果のグラフではない。 画像出典：[OpenAI／Amplitude](https://openai.com/business/customer-stories/amplitude)。画像をクリックすると原寸で表示します。*
-<!-- /radar-visual:amplitude-card-proposal -->
-
-## 産業とガバナンス
-
-### 『持械入宋』：制作工程を短縮できても、配信と精算は別の話
-
-<a id="radar-red-fruit-ai-drama"></a>
-
-- 出典：老范讲故事
-- 情報経路：ブログ
-- エビデンス区分：見解・推論
-- 初出日：2026-11-13
-- リンク：https://lukefan.com/2026/11/13/chi-xie-ru-song-red-fruit-ai-drama
-- 要約：公開インタビューをもとに、番茄小説での作品選定と翻案、即夢での映像生成、紅果での配信を一つの事例として整理した記事。キャラクター、背景、小道具の共有は離れた場所で働く小チームの協業を助ける。著者はこの人気作品をプラットフォームのショーケースと見る。制作手順は参考にできても、推薦、成果として計上される視聴、精算は別の工程だ。広告出稿の帳簿や収益を独立に確認しておらず、全体の再生回数から利益は推定できない。
 
 ## 深掘り
 

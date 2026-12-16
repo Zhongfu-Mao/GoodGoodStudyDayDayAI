@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "date": "2026-11-22",
+  "exception": "Muru 工具栏原图展示请求的嵌套调用。演员授权、研究审阅和融资约束以相应原文为准，不用剧照、人物照或融资概念图替代证据。",
+  "visuals": [
+    {
+      "id": "muru-request-trace",
+      "sourceUrl": "https://simonwillison.net/2026/Nov/21/muru/",
+      "originalImageUrl": "https://grahamdumpleton.me/posts/2026/11/muru-tracing-in-the-toolbar/trace.png",
+      "asset": "https://grahamdumpleton.me/posts/2026/11/muru-tracing-in-the-toolbar/trace.png",
+      "credit": "Graham Dumpleton",
+      "review": "accepted",
+      "zh": {
+        "heading": "Muru：把请求内部的 SQL 与外部调用展示出来",
+        "alt": "Muru 的请求追踪树中，获取书单之后交替出现作者查询和外部库存请求",
+        "caption": "先看缩进：books 下面的作者查询与库存调用反复出现，右侧时间条显示它们在同一请求中依次执行。这是作者书店示例修改前的追踪画面，不是修复后的一次查询结果，也不是通用性能基准。"
+      },
+      "ja": {
+        "heading": "Muru：リクエスト内部のSQLと外部呼び出しを可視化",
+        "alt": "Muruのrequest traceで書籍一覧の後に著者クエリと外部在庫呼び出しが交互に並ぶ",
+        "caption": "字下げに注目すると、booksの下で著者クエリと在庫呼び出しが繰り返され、右の時間帯は同じrequest内での順序を示す。これは著者の書店例の修正前の画面であり、修正後の一回のクエリや一般的な性能指標ではない。"
+      }
+    }
+  ]
+}

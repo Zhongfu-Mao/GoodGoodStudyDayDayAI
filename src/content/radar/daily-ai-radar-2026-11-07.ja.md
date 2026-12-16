@@ -5,22 +5,71 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
+tags: []
 coverImage: /images/radar/daily-ai-radar-2026-11-07.ja-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-11-07.ja.mp3
 audioDuration: 819
 audioSize: 6550863
-audioNotice: AI生成の音声です。内容へのフィードバックをお寄せください。
+audioNotice: "表紙とAI音声は初版（6件）のものです。本文は4件を追加し、全10件に更新しました。"
 draft: false
-tags: []
+plainSummary: "Googleがデータセンター用地を取得。Alexaは米国の一部でメッセージによる買い物に対応し、Museは管理画面を披露。ADKで同じ課題を複数回評価できる。"
 ---
 
-対象は 2026 年 11 月 6 日 12:00 から 11 月 7 日 12:00 まで（日本時間）。深掘りでは初出日を記載する。
+対象期間：2026-11-06 12:00 から 2026-11-07 12:00（日本時間、開始時刻を含まず終了時刻を含む）。
 
 ## 今日の重要な変化
 
-- [ToyBlocks：制御可能な積み木環境で、ロボットの計画と動作を別々に試す](#radar-toyblocks)
-- [MoE ルーティング：トークン当たりの専門家数だけでなく通信と負荷を見る](#radar-moe-routing)
-- [OpenAI と Hacktron：外部サービスとの連携を共同テストの対象に](#radar-hacktron)
+- [Googleがワイオミング州の用地を取得、稼働までは別の工程](#radar-crusoe-wyoming-site)
+- [米国の一部でAlexaへのメッセージから検索・注文が可能に](#radar-alexa-shopping-invite)
+- [Google ADKが反復評価に対応、注文番号と自由記述の照合を分ける](#radar-adk-eval-repeat)
+
+## 産業とガバナンス
+
+### Googleがワイオミング州のデータセンター用地を取得、着工前の準備を引き継ぐ
+
+<a id="radar-crusoe-wyoming-site"></a>
+
+- 出典：Crusoe
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-11-06
+- リンク：https://www.crusoe.ai/resources/newsroom/crusoe-wyoming-data-center-campus-update
+- 要約：Crusoeは、米ワイオミング州南東部のデータセンター用地をGoogleが取得したと発表した。Crusoeは場所の選定や行政の許認可を進め、Tallgrass Energyと複数の電源を組み合わせる計画を策定した。電力設計、用地開発、大口顧客の要望をすり合わせる必要があるため、買い手はその一部を終えた段階から開発を引き継げる。AIの計算能力を見積もる際には、用地取得、建設、通電、サーバーの提供開始を分けたい。今回確認できるのは用地の取得だ。
+
+### OpenAI と Hacktron：外部サービスとの連携を共同で検証
+
+<a id="radar-hacktron"></a>
+
+- 出典：OpenAI
+- 情報経路：公式
+- エビデンス区分：公式発表
+- 初出日：2026-11-06
+- リンク：https://openai.com/index/partnering-with-hacktron/
+- 要約：OpenAI はセキュリティチーム Hacktron との提携を発表した。両者が優先度の高いテスト対象を選び、OpenAI のシステムと外部サービスのやり取りを重点的に調べる。Daybreak Red を通じて Hacktron の先端モデルへのアクセスも拡大する。新しいのは特定の研究チームとテストの焦点であり、全顧客向けの開放ではない。今回の提携で発見・修正した脆弱性の件数も発表されていない。個別の入力に対するモデルの反応だけでなく、アプリ、クラウド基盤、認証基盤の組み合わせを見る取り組みだ。
+
+## プロダクトと実際の導入
+
+### Amazonが米国の一部利用者を招待、メッセージや写真でAlexaと買い物
+
+<a id="radar-alexa-shopping-invite"></a>
+
+- 出典：TechCrunch / Amazon
+- 情報経路：報道
+- エビデンス区分：取材調査
+- 初出日：2026-11-06
+- リンク：https://techcrunch.com/2026/11/06/after-blocking-muse-amazon-now-lets-users-text-alexa-to-help-them-shop/
+- 要約：TechCrunchの当日の報道によると、Amazonは米国の一部利用者に招待を送り、スマートフォンのメッセージからAlexaを通じて商品の検索、カートへの追加、購入ができるようにした。未招待の人は順番待ちに登録できる。着こなしの写真から似た商品を探したり、購入後に配送状況を確認したりする使い方もある。一つの会話で買い物を進めるほど、写真から見つかった候補とカートのサイズ、注文が確定した商品が一致しているかが重要になる。開始時点では全アカウント向けの機能ではない。
+
+### Muse Spaces、イベントの追跡や家庭用の操作盤を繰り返し使える画面に
+
+<a id="radar-muse-spaces-demo"></a>
+
+- 出典：Mark Zuckerberg / Meta
+- 情報経路：X
+- エビデンス区分：著者の説明
+- 初出日：2026-11-06
+- リンク：https://x.com/finkd/status/2118765774034579808
+- 要約：Metaのマーク・ザッカーバーグ氏は、Muse Spacesで作ったイベントの管理ツールや家庭用の操作盤、ゲームを披露した。次の予定を一度尋ねるのとは異なり、何度も見る情報を専用の画面に残しておける。[同日の製品報道](https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/)によると、アプリを連携すれば公演日や価格などをバックグラウンドで更新できる。継続して頼れる画面かどうかは、データの出所、最終更新時刻、連携が切れたときの表示で見極めたい。
 
 ## 能力とエビデンス
 
@@ -54,6 +103,17 @@ tags: []
 
 ## 構築と運用
 
+### Google ADKで同じ課題を複数回実行、ツールの引数には個別の照合基準
+
+<a id="radar-adk-eval-repeat"></a>
+
+- 出典：Google / Agent Development Kit
+- 情報経路：GitHub
+- エビデンス区分：プロジェクト説明
+- 初出日：2026-11-07
+- リンク：https://github.com/google/adk-python/releases/tag/v2.14.0
+- 要約：GoogleのPython版Agent Development Kit 2.14.0は、同じ評価ケースを複数回並行して実行し、点数や合格率を集計できるようにした。ツールの引数は完全一致、大文字と小文字の区別なし、数値の許容差、モデルによる意味の照合から選べる。たとえば注文番号は1桁違えば別の注文を指すが、備考欄の同義語なら差がない場合もある。項目に合った採点基準を決めて同じ課題の成功率を見れば、実行が不安定なのか、照合条件が厳しすぎたのかを切り分けやすい。
+
 ### MoE ルーティング：トークン当たりの専門家数を固定しても負荷は均等にならない
 
 <a id="radar-moe-routing"></a>
@@ -70,19 +130,6 @@ tags: []
 
 *矢印を追うと、専門家の選択後にトークンを転送し、各専門家がそれぞれのバッチを処理する。通信と小さなバッチでの計算のどちらもボトルネックになり得る。七つの設計の実測遅延を比較した図ではない。 画像出典：[Daily Dose of Data Science](https://blog.dailydoseofds.com/p/7-moe-routing-strategies-in-production)。画像をクリックすると原寸で表示します。*
 <!-- /radar-visual:moe-expert-dispatch -->
-
-## 産業とガバナンス
-
-### OpenAI と Hacktron：外部サービスとの連携を共同で検証
-
-<a id="radar-hacktron"></a>
-
-- 出典：OpenAI
-- 情報経路：公式
-- エビデンス区分：公式発表
-- 初出日：2026-11-06
-- リンク：https://openai.com/index/partnering-with-hacktron/
-- 要約：OpenAI はセキュリティチーム Hacktron との提携を発表した。両者が優先度の高いテスト対象を選び、OpenAI のシステムと外部サービスのやり取りを重点的に調べる。Daybreak Red を通じて Hacktron の先端モデルへのアクセスも拡大する。新しいのは特定の研究チームとテストの焦点であり、全顧客向けの開放ではない。今回の提携で発見・修正した脆弱性の件数も発表されていない。個別の入力に対するモデルの反応だけでなく、アプリ、クラウド基盤、認証基盤の組み合わせを見る取り組みだ。
 
 ## 深掘り
 

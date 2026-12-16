@@ -5,24 +5,84 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
+tags: []
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-11-01.mp3
 audioDuration: 910
 audioSize: 7283127
-audioNotice: 音频由AI生成，欢迎反馈内容问题。
 coverImage: /images/radar/daily-ai-radar-2026-11-01-infographic.webp
+audioNotice: "封面与 AI 播客保留首发版的 8 条选题。正文另补 3 条，共 11 条。"
 draft: false
-tags: []
+plainSummary: "Naviu 为访日游客显示 AR 路线；纽约选前现场讨论数据中心选址。多账号浏览器测试如何避免切错身份？"
 ---
 
-覆盖窗口：2026年10月31日12:00至11月1日12:00（日本时间）。项目观察另标确认日；延伸阅读保留原始日期，不视为本日发布。
+覆盖窗口：2026-10-31 12:00 至 2026-11-01 12:00（日本时间，起点不含、终点含）。没有明确首发日期的项目另标观察日。
 
 ## 本期重点
 
-- [Arca：长周期Agent依靠持久状态和人员交接，交易仍由人执行](#radar-arca)
-- [HarnessRouter观察：统一调用接口，不等于统一安全边界或必然降本](#radar-harnessrouter)
-- [已修复的ChatGPT分享漏洞：隔离页面仍需核对跨窗口消息的接收者](#radar-preview-boundary)
+- [Naviu 上线，29 种语言问答怎样接上眼前的街道](#radar-naviu-japan-ar)
+- [数据中心建在哪里，居民来得及在什么时候参与](#radar-brooklyn-siting-debate)
+- [Playwright MCP 用命名区分会话，新标签页本身不隔离账号](#radar-playwright-named-contexts)
+
+## 产品与真实采用
+
+### Naviu 在日本推出 AR 导览，眼前的路和问答共用位置
+
+<a id="radar-naviu-japan-ar"></a>
+
+- 来源：TANGLE / Naviu
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-10-31
+- 链接：https://www.prnewswire.com/news-releases/a-new-way-to-explore-japan-with-ai-naviu-ar-travel-companion-for-japan-launches-november-1-2026-302925556.html
+- 摘要：TANGLE 宣布于 11 月 1 日在 iOS 和 Android 推出面向访日旅行者的 Naviu。问“附近有什么”时，助手用当前位置组织回答，支持 29 种语言；行走时，相机画面上会叠加半透明的逐段路线。厂商列出浅草寺、东京晴空塔和东京站等已经有 AR 内容的地标。查到地点、选对出口和把箭头准确放在眼前的路口是三个问题。公告列出了可体验的地点，没有给出地下通道或高楼密集区的定位误差。
+
+### Arca：Agent跨十天保存状态，但不代替顾问转账交易
+
+<a id="radar-arca"></a>
+
+- 来源：Latent.Space／Arca
+- 来源渠道：Newsletter、播客
+- 证据性质：作者说明
+- 原始日期：2026-10-31
+- 链接：https://latent.space/p/arca/
+- 摘要：Arca的Aman Singh在访谈中解释，财富管理工作可能跨越十天，却不是模型连续运行十天：任务在人员、决策点和交接之间停停走走。系统为每位客户保存已发生事项、下一步、长期跟踪项与责任人，并用内部评测选择模型。Agent负责分析与提议，交易和资金移动留给人类顾问；权限限制依赖确定性规则，而不让Agent自行判断能否越界。计算使用沙箱，系统还把模型写出的查询转换为受约束格式，在触达后端前加规则。团队再结合顾问反馈与轨迹改进运行框架。以上是从业者对内部流程的说明，不是独立安全审计，也没有证明投资收益或全面自治；值得借鉴的是持久状态、交接责任与不可委派的执行边界。
+
+### Joseph Kim访谈：行业Agent的关键在数据接入、工作流与评估
+
+<a id="radar-chatgpt-finance-interview"></a>
+
+- 来源：Latent.Space／OpenAI Joseph Kim
+- 来源渠道：播客
+- 证据性质：官方宣称
+- 原始日期：2026-10-31
+- 链接：https://www.youtube.com/watch?v=v-d1WTqIULs
+- 摘要：Joseph Kim在访谈中解释，面向金融服务的产品不只是给通用模型加一个行业名字：还要处理机构模板、授权数据、可靠连接和既有工作流程。团队对第三方MCP接入的测试促使其选择更直接地控制部分数据体验，但这是团队的特定测试与产品判断，不能推成所有MCP均不可靠。他把已交付形态描述为有人监督和复核的知识工作工具，将更自治的协作、更高阶分析与新评估体系放在后续方向。访谈也指出，基准可能受答案错误、问题定义和奖励投机影响；模型升级后分数不变，不一定说明能力未变。这是从业者对产品与评估的说明，不是当天新模型发布、独立安全审计或投资效果验证；向更广泛Pro用户扩展仍属预告。
+
+## 产业与治理
+
+### 布鲁克林选前讨论：谁有机会参与数据中心选址
+
+<a id="radar-brooklyn-siting-debate"></a>
+
+- 来源：TechCrunch / Dominic-Madori Davis
+- 来源渠道：新闻报道
+- 证据性质：记者调查
+- 原始日期：2026-10-31
+- 链接：https://techcrunch.com/2026/10/31/data-centers-are-now-a-midterm-issue-even-in-brooklyn/
+- 摘要：TechCrunch 记者 Dominic-Madori Davis 在纽约布鲁克林主持了一场数据中心讨论。她的现场报道记录了居民担忧的一个时间差：一些项目在土地用途调整时很难看出最终会建什么，等用途明确，公众表达反对的机会可能已经很少。另一个分歧是就业，支持建设的一方重视施工岗位，居民关心项目建成后还留下多少长期工作。报道呈现的是一场选前活动中的不同意见，不是代表选民比例的抽样调查，也没有宣布新的审批制度。
 
 ## 构建与运行
+
+### Playwright MCP 让同一浏览器里的两套账号分开保存状态
+
+<a id="radar-playwright-named-contexts"></a>
+
+- 来源：Microsoft / Playwright MCP
+- 来源渠道：GitHub
+- 证据性质：项目说明
+- 原始日期：2026-10-31
+- 链接：https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.84
+- 摘要：Microsoft 发布 Playwright MCP 0.0.84。新建标签页时给 isolatedContext 指定名字，名字相同的标签页共用 Cookie 和存储，不同名字则分开；省略时仍进默认上下文。比如验收一笔申请，可以让申请人开两个页面核对资料，再用另一个名字打开审批人的页面，切换角色时不用反复登出。读写 Cookie 和存储的工具跟随当前标签页，因此测试记录还得写清当时选中的角色。仅仅新开一个标签页并不能隔离账号。
 
 ### HarnessRouter观察：让不同Agent运行框架接入同一个后端
 
@@ -82,30 +142,6 @@ tags: []
 *从上往下读：每个SM内有调度器、寄存器、计算与Load/Store单元及L1／共享内存，再通过片上网络连接L2与显存。图中重复方块是架构示意，不对应所有GPU的真实数量；底部的高带宽与相对较高延迟可以同时存在。 图片来源：[ByteByteGo](https://blog.bytebytego.com/p/ep231-ai-terms-you-need-to-know)。点击图片查看原尺寸。*
 <!-- /radar-visual:gpu -->
 
-## 产品与真实采用
-
-### Arca：Agent跨十天保存状态，但不代替顾问转账交易
-
-<a id="radar-arca"></a>
-
-- 来源：Latent.Space／Arca
-- 来源渠道：Newsletter、播客
-- 证据性质：作者说明
-- 原始日期：2026-10-31
-- 链接：https://latent.space/p/arca/
-- 摘要：Arca的Aman Singh在访谈中解释，财富管理工作可能跨越十天，却不是模型连续运行十天：任务在人员、决策点和交接之间停停走走。系统为每位客户保存已发生事项、下一步、长期跟踪项与责任人，并用内部评测选择模型。Agent负责分析与提议，交易和资金移动留给人类顾问；权限限制依赖确定性规则，而不让Agent自行判断能否越界。计算使用沙箱，系统还把模型写出的查询转换为受约束格式，在触达后端前加规则。团队再结合顾问反馈与轨迹改进运行框架。以上是从业者对内部流程的说明，不是独立安全审计，也没有证明投资收益或全面自治；值得借鉴的是持久状态、交接责任与不可委派的执行边界。
-
-### Joseph Kim访谈：行业Agent的关键在数据接入、工作流与评估
-
-<a id="radar-chatgpt-finance-interview"></a>
-
-- 来源：Latent.Space／OpenAI Joseph Kim
-- 来源渠道：播客
-- 证据性质：官方宣称
-- 原始日期：2026-10-31
-- 链接：https://www.youtube.com/watch?v=v-d1WTqIULs
-- 摘要：Joseph Kim在访谈中解释，面向金融服务的产品不只是给通用模型加一个行业名字：还要处理机构模板、授权数据、可靠连接和既有工作流程。团队对第三方MCP接入的测试促使其选择更直接地控制部分数据体验，但这是团队的特定测试与产品判断，不能推成所有MCP均不可靠。他把已交付形态描述为有人监督和复核的知识工作工具，将更自治的协作、更高阶分析与新评估体系放在后续方向。访谈也指出，基准可能受答案错误、问题定义和奖励投机影响；模型升级后分数不变，不一定说明能力未变。这是从业者对产品与评估的说明，不是当天新模型发布、独立安全审计或投资效果验证；向更广泛Pro用户扩展仍属预告。
-
 ## 延伸阅读
 
 ### 已修复的ChatGPT分享漏洞：预览沙箱之外的消息接收器也需要验证
@@ -118,7 +154,7 @@ tags: []
 - 原始日期：2026-10-28
 - 主题：产业与治理
 - 链接：https://www.parameter.ai/labs/we-found-a-gap-at-openai
-- 摘要：Simon于10月31日介绍的这篇研究说明，HTML Preview自身的跨源隔离并未直接失效；问题出在主页面的MathLive键盘组件接收了未经充分验证的跨窗口消息，把外来内容注入可信页面。研究者在受控账户间验证了读取未分享会话并向自己的服务器发送少量内容的路径。原文称OpenAI已于10月26日确认两个前端版本都修复，不能描述成今天仍可直接利用的漏洞，也不是只要打开任何分享链接就会遭窃。重读的价值在于组合边界：消息接收方应同时核对来源与获准窗口，避免跨窗口设置携带原始HTML，让动态文档继续受沙箱约束，并把CSP作为补充防线而非唯一防线。
+- 摘要：Simon 10 月 31 日介绍了一项关于 ChatGPT 分享功能的安全研究。按研究者的说明，OpenAI 已于 10 月 26 日确认两个前端版本均已修复；不应将它描述为仍可直接利用的问题。对开发者有用的是防御原则：即使预览内容放进了沙箱，消息接收方也应同时核对来源与获准窗口，内容安全策略只是多层防护的一部分。
 
 ### DecisionRAG：用非生成式决策导航文档树，但剪掉的分支不会自动回来
 

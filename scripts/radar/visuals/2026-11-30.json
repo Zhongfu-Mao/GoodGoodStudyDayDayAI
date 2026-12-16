@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "date": "2026-11-30",
+  "exception": "两幅图解释 MeMo 的训练与查询、选拔方式的区别；平台停服、支付授权与模型评估各有适用条件，不以产品宣传图替代。",
+  "visuals": [
+    {
+      "id": "memo-training-query",
+      "sourceUrl": "https://blog.dailydoseofds.com/p/rag-vs-memo-rag-clearly-explained",
+      "originalImageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/1362ff7b-712a-48fe-90f5-4b1757e0044f_1280x720.jpeg",
+      "asset": "https://substack-post-media.s3.amazonaws.com/public/images/1362ff7b-712a-48fe-90f5-4b1757e0044f_1280x720.jpeg",
+      "credit": "Daily Dose of Data Science / Avi Chawla",
+      "review": "accepted",
+      "zh": {
+        "heading": "MeMo 教程：把跨文档关系训进独立记忆模型，主 LLM 保持冻结",
+        "alt": "MeMo 教程将文档转问答、记忆模型训练与冻结主模型查询分为三栏",
+        "caption": "左侧把文档转成包含跨文档关系的问答，中间用问答微调独立记忆模型，右侧冻结的主模型拆分问题、询问记忆模型并组织短回复。图里的“不看文档”指记忆模型的这项训练输入，不表示训练免费、知识永远正确或查询无需计算。"
+      },
+      "ja": {
+        "heading": "MeMo解説：文書間の関係を独立メモリモデルに学習し、主LLMは凍結",
+        "alt": "文書の問答化、記憶モデルの学習、凍結した主モデルの問い合わせを三列で示すMeMoの解説図",
+        "caption": "左で文書間の関係を含む問答を作り、中央で別の記憶モデルを微調整します。右では凍結した主モデルが問いを分け、記憶モデルへの問い合わせと短い返答から回答を組み立てます。「文書を見ない」は記憶モデルのこの学習入力を指し、無料の学習や常に正しい知識、計算不要の検索を意味しません。"
+      }
+    },
+    {
+      "id": "assessment-exam-trial",
+      "sourceUrl": "https://lukefan.com/2026/11/30/meritocracy-ai-exams/",
+      "originalImageUrl": "https://pictures.lukefan.com/meritocracy-ai-exams/meritocracy-ai-exams-01.jpg",
+      "asset": "https://pictures.lukefan.com/meritocracy-ai-exams/meritocracy-ai-exams-01.jpg",
+      "credit": "老范讲故事 / Luke Fan",
+      "review": "accepted",
+      "zh": {
+        "heading": "持续追踪 · AI 工作如何考核：资格底线之外，用付费试单观察能力",
+        "alt": "作者用考试阶梯与 AI 样片试做对照两种评价路径的示意插画",
+        "caption": "左边是以试卷和排名进入既定位置，右边是把样片交给客户、再听取反馈。它表达作者对选拔方式的比较，不是招聘实验或真实客户成交截图，也不表示安全资质可以取消。"
+      },
+      "ja": {
+        "heading": "継続追跡 · AIの仕事をどう評価するか：資格の最低線とは別に、有償の試作を見る",
+        "alt": "試験の階段とAI試作品の提示を対比し、二つの評価経路を表す著者のイラスト",
+        "caption": "左は試験と順位で既存の席を目指す経路、右は試作品を顧客に見せて反応を聞く経路です。著者の評価方法に関する比較であり、採用実験や実際の成約画面、安全上の資格を不要とする証拠ではありません。"
+      }
+    }
+  ]
+}

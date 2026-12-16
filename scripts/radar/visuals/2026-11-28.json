@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "date": "2026-11-28",
+  "visuals": [
+    {
+      "id": "scenario-missing-origin",
+      "sourceUrl": "https://blog.dailydoseofds.com/p/test-agents-using-agents-528",
+      "originalImageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/90083405-8782-488e-8bed-1752d17a9167_1666x592.png",
+      "asset": "https://substack-post-media.s3.amazonaws.com/public/images/90083405-8782-488e-8bed-1752d17a9167_1666x592.png",
+      "credit": "Daily Dose of Data Science / Avi Chawla",
+      "review": "accepted",
+      "zh": {
+        "heading": "Scenario：把模拟用户、被测 Agent 与裁判接入测试",
+        "alt": "旅行规划测试失败的终端截图：裁判无法确认目的地在四小时车程内",
+        "caption": "这是一次场景运行的失败报告，不是整体成功率调查。裁判确认了目的地、行程和预算，却因缺少出发地而无法确认四小时车程；应先追问位置，而不是把“无法判定”直接当作路线确实超时。"
+      },
+      "ja": {
+        "heading": "Scenario：模擬ユーザー、被験Agent、審査員をテストにつなぐ",
+        "alt": "旅行計画テストの失敗画面：審査員が四時間以内の移動か確認できない",
+        "caption": "一回のシナリオ実行の失敗報告で、全体の成功率調査ではありません。目的地・日程・予算は確認できても、出発地がなく四時間以内か判定できません。判定不能を実際の時間超過と扱わず、先に位置を質問する必要があります。"
+      }
+    },
+    {
+      "id": "kvae-feature-alignment",
+      "sourceUrl": "https://huggingface.co/blog/kandinskylab/kvae-3",
+      "originalImageUrl": "https://huggingface.co/datasets/rtyasdf/k3-blog-asset/resolve/main/image-training.svg",
+      "asset": "https://huggingface.co/datasets/rtyasdf/k3-blog-asset/resolve/main/image-training.svg",
+      "credit": "Kandinsky Lab / KVAE-3.0 authors",
+      "review": "accepted",
+      "zh": {
+        "heading": "KVAE-3.0：分别为图像、视频与立体声构造潜空间",
+        "alt": "KVAE图像训练图：重建支路与加噪潜变量对齐冻结DINOv2特征的辅助支路",
+        "caption": "编码器输出一边用于解码重建，一边经归一化、加噪和预测头，与冻结 DINOv2 的图像特征计算对齐损失。预测头仅辅助训练，训练后移除；图中并不是推理时再额外运行一套 DINOv2。"
+      },
+      "ja": {
+        "heading": "KVAE-3.0：画像・動画・ステレオに別々の潜在空間を作る",
+        "alt": "KVAEの画像学習：再構成の枝とノイズ付き潜在変数を凍結DINOv2特徴に整列する補助枝",
+        "caption": "エンコーダ出力は復元用デコーダと、正規化・加ノイズ・予測ヘッドを通る枝に分かれます。後者を凍結DINOv2の画像特徴に整列させます。補助ヘッドは学習後に外し、推論時にDINOv2を追加実行する図ではありません。"
+      }
+    },
+    {
+      "id": "trainium-parallel-layout",
+      "sourceUrl": "https://huggingface.co/blog/video-trainium3",
+      "originalImageUrl": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/parallelism-layout.svg",
+      "asset": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/video-trainium3/parallelism-layout.svg",
+      "credit": "Hugging Face / Video on Trainium3 engineering team",
+      "review": "accepted",
+      "zh": {
+        "heading": "Trainium3 跑 LTX-2.5：先消除主机端重复工作，再谈并行",
+        "alt": "32个NeuronCore的布局：四路权重张量分片与八路视频序列分片",
+        "caption": "四行对应张量并行的权重分片，八列对应视频 token 的时间分片，共 32 个 rank。每个核持有部分权重并处理部分序列；不是 32 个核各自生成完整视频。图示条件为十秒、2048×1024，实际耗时还区分模型已加载与冷启动。"
+      },
+      "ja": {
+        "heading": "Trainium3でLTX-2.5：並列化の前にホストの重複処理を減らす",
+        "alt": "32基のNeuronCore配置：重みを四方向、動画系列を八方向へ分割",
+        "caption": "四行がテンソル並列の重み分割、八列が動画tokenの時間方向の分割で、計32 rankです。各コアが重みと系列の一部を担当し、32基がそれぞれ完全な動画を生成する意味ではありません。十秒・2048×1024の条件で、時間評価は読込済みと冷起動を区別します。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "date": "2026-11-26",
+  "visuals": [
+    {
+      "id": "rust-shadow-replay",
+      "sourceUrl": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+      "originalImageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/e18955d2-25dd-431b-a5b9-55727dc8789f_1374x860.png",
+      "asset": "https://substack-post-media.s3.amazonaws.com/public/images/e18955d2-25dd-431b-a5b9-55727dc8789f_1374x860.png",
+      "credit": "Anthropic / The Pragmatic Engineer",
+      "review": "accepted",
+      "zh": {
+        "heading": "Anthropic 用生产影子流量和三层验证循环迁移核心 API",
+        "alt": "Python与Rust两路比较解析、校验、提示构造和输出处理，模型仅调用一次并回放输出的影子验证图",
+        "caption": "看上方的分叉与虚线：只有 Python 路径调用一次模型，结果回放给 Rust，以排除模型采样差异。下方用首个不同字节的位置、阶段与长度构成差异记录，而不是把客户请求正文存进诊断日志；图内数值是说明机制的示例。"
+      },
+      "ja": {
+        "heading": "Anthropic、シャドートラフィックと3層の検証ループで中核APIを移行",
+        "alt": "PythonとRustで解析・検証・プロンプト構築・出力処理を比較し、モデル出力を一度だけ生成して再生する図",
+        "caption": "上段の分岐と破線に注目すると、モデルを呼ぶのはPython側の一度だけで、その出力をRustへ再生し、生成の揺らぎを比較から除きます。下段は最初の差分位置、処理段階、長さを記録する例で、顧客のリクエスト本文を診断ログへ残すものではありません。数値は仕組みを示す例です。"
+      }
+    },
+    {
+      "id": "policy-gmpo-aggregation",
+      "sourceUrl": "https://blog.dailydoseofds.com/p/16-policy-optimization-methods-for-8e6",
+      "originalImageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/08c5278d-9e86-4053-9301-7760faf00e4a_2528x1696.jpeg",
+      "asset": "https://substack-post-media.s3.amazonaws.com/public/images/08c5278d-9e86-4053-9301-7760faf00e4a_2528x1696.jpeg",
+      "credit": "Daily Dose of Data Science / Avi Chawla",
+      "review": "accepted",
+      "zh": {
+        "heading": "16 种策略优化方法的差异，落在基线、缩放、裁剪与信用分配",
+        "alt": "GMPO将多个token概率比通过几何平均聚合为目标的教学示意",
+        "caption": "这张图聚焦综述中的 GMPO：左侧 token 概率比经几何平均聚合后参与构造目标，意在降低极端比值的影响。它解释的是聚合方式，不是16种算法的实测排名，也不能只凭图示推出训练总成本更低。"
+      },
+      "ja": {
+        "heading": "16の方策最適化手法、差は基準・スケーリング・クリッピング・信用割当にある",
+        "alt": "GMPOが複数tokenの確率比を幾何平均で集約して目的関数へつなぐ解説図",
+        "caption": "総説のGMPOに絞った図です。左のtoken確率比を幾何平均で集約し、極端な比の影響を抑える目的関数へつなぎます。集約方法の説明であり、16手法の実測順位でも、訓練総費用の削減を示す証拠でもありません。"
+      }
+    },
+    {
+      "id": "inkling-weight-reuse",
+      "sourceUrl": "https://lukefan.com/2026/11/26/mira-inkling-2-mini-qwen-local-ai/",
+      "originalImageUrl": "https://pictures.lukefan.com/mira-inkling-2-mini-qwen-local-ai/mira-inkling-2-mini-qwen-local-ai-02.jpg",
+      "asset": "https://pictures.lukefan.com/mira-inkling-2-mini-qwen-local-ai/mira-inkling-2-mini-qwen-local-ai-02.jpg",
+      "credit": "Luke Fan（原文机制示意 / 原文の仕組みの模式図）",
+      "review": "accepted",
+      "zh": {
+        "heading": "作者试用 Inkling 2 Mini：速度感受与实际选型分开看",
+        "alt": "Inkling Mini前后各6层，中间12层反复3次，存24层而执行48层访问的示意",
+        "caption": "沿着中间的回环看：前后两段各6层，中段12层走3遍，因此保存24层权重，对每个 token 却有48次层访问。它说明权重复用与重复计算的区别，是原文的机制示意，不是本机速度或内存峰值的测量图。"
+      },
+      "ja": {
+        "heading": "Inkling 2 Miniの著者試用：速度の体感と実際の選定を分けて考える",
+        "alt": "前後各6層と中間12層を3回使い、24層の重みで48回の層処理を行うInkling Miniの模式図",
+        "caption": "中央の循環は12層を3回通る意味です。前後各6層を加えると保存する重みは24層分、tokenあたりの層処理は48回になります。図中の中国語「存」は保存、「算」は計算を指します。原文の仕組みの模式図で、端末速度やメモリ使用ピークの測定ではありません。"
+      }
+    },
+    {
+      "id": "pixel-as-code-two-routes",
+      "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+      "originalImageUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B/resolve/main/assets/pixel-as-code-overview.png",
+      "asset": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B/resolve/main/assets/pixel-as-code-overview.png",
+      "credit": "NVIDIA / Nemotron-Labs-VisualCreation",
+      "review": "accepted",
+      "zh": {
+        "heading": "NVIDIA 视觉模型卡观察：图像生成器与完整工具链分开看",
+        "alt": "视觉token经tokenizer解码为栅格图，显式程序经渲染器生成可编辑作品的两路示意",
+        "caption": "左侧是视觉 token 解码成像素，右侧是 SVG、HTML、LaTeX 等程序经过渲染形成可编辑作品；底部把两路连到生成、渲染、检查的共同接口。这是框架构想与示例，不能由右侧作品倒推出当前图像模型下载包已包含完整可编辑工具链。"
+      },
+      "ja": {
+        "heading": "NVIDIA視覚モデルカードを読む：画像生成器と全体の道具立ては別",
+        "alt": "視覚tokenから画素への復号と、明示プログラムから編集可能作品へのレンダリングを並べた図",
+        "caption": "左は視覚tokenを画素へ復号し、右はSVG・HTML・LaTeXなどのプログラムをレンダリングして編集可能な作品へ変えます。下段は両方を生成・描画・検査という共通インターフェースへ接続します。枠組みの考え方と例であり、右の作品から現行画像モデルの配布物に全編集ツールが含まれるとは判断できません。"
+      }
+    }
+  ]
+}

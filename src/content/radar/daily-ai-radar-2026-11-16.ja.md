@@ -5,23 +5,60 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
+tags: []
 coverImage: /images/radar/daily-ai-radar-2026-11-16.ja-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-11-16.ja.mp3
 audioDuration: 1188
 audioSize: 9502438
-audioNotice: AI生成の音声です。内容へのフィードバックをお寄せください。
+audioNotice: "表紙とAI音声は初版（6件）のものです。本文は4件を追加し、全10件に更新しました。"
 draft: false
-tags: []
-description: "格子の位相補正、回転位置エンコーディング、RAGの切り分け、地図表示と重み編集の限界。"
+plainSummary: "Appleが健康研究向けに専用アプリを公開し、MyScribeは単独サービスを終了へ。ロボットの納入とシミュレーション、クラウドの一時許可と認証情報の保存を区別する。"
 ---
 
-対象期間は2026年11月15日12:00から11月16日12:00まで（日本時間）。
+対象期間：2026-11-15 12:00 から 2026-11-16 12:00（日本時間、開始時刻を含まず終了時刻を含む）。
 
 ## 今日の重要な変化
 
-- [標準模型の格子構成：格子を細かくして位相補正を求める](#radar-lattice-phase-construction)
-- [位置エンコーディング：RoPEが内積に相対位置を反映する仕組み](#radar-rope-relative-shift)
-- [RAGの切り分け：検索・文脈・同期・インデックスのどこが原因か](#radar-rag-four-layers)
+- [Appleが米国で研究アプリを公開、連携するデータを参加者が選択](#radar-apple-health-study)
+- [Berry StreetがMyScribeの技術を取得、既存利用者は単独サービス終了に直面](#radar-berry-street-myscribe)
+- [FFRの大学納入機はAegis Ultra、部品仕分けは別機種のシミュレーション](#radar-ffr-sorting-simulation)
+
+## プロダクトと実際の導入
+
+### Appleが米国で研究用アプリを提供、質問に使うヘルスケアデータは参加者が選択
+
+<a id="radar-apple-health-study"></a>
+
+- 出典：Apple / App Store
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-11-15
+- リンク：https://apps.apple.com/us/app/apple-health-ai-study-app/id6800060365
+- 要約：Appleは米国のApp Storeで、調査に参加するiPhone利用者向けの独立アプリ「Apple Health AI Study App」を公開した。OpenEvidenceの技術を使い、自分が共有するヘルスケアデータを選んで質問し、個別の回答を受け取れる。研究の目的は、人が健康情報を理解する際にAIをどう活用するかを調べることで、参加者の質問自体も研究に役立てられる。全iPhone向けの標準機能ではなく、アプリも研究も医療上の助言や診断、治療を提供しないと明記している。
+
+### FFR、大学にはロボット2台を納入、部品仕分けの検証はシミュレーション段階
+
+<a id="radar-ffr-sorting-simulation"></a>
+
+- 出典：FF EAI Robotics Ecosystem
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-11-15
+- リンク：https://www.prnewswire.com/news-releases/ff-eai-robotics-ecosystem-inc-ffr-ceo-yt-jia-shares-weekly-updates-on-robots-delivery-to-central-michigan-university-brain-blocks-ai-module-and-industrial-scenario-validation-302939853.html
+- 要約：FF EAI Robotics Ecosystemは米セントラルミシガン大学にAegis Ultraを2台納入したと報告した。同じ事業報告には、車輪で移動するマニピュレーターFaber Uがラベルを読んで部品を仕分ける話も出てくる。ただし後者で終わったのはシミュレーションでの検証だ。同社は実機試験や現地での概念実証を次の段階に挙げている。大学に仕分けシステムを納入したのではなく、異なる製品と用途の話だ。生産ラインへの導入を判断するには、実際の処理時間や仕分けミスの記録が必要になる。
+
+## 産業とガバナンス
+
+### Berry StreetがMyScribeの技術と知的財産を取得、単独サービスは段階的に終了
+
+<a id="radar-berry-street-myscribe"></a>
+
+- 出典：Berry Street
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-11-15
+- リンク：https://www.prnewswire.com/news-releases/berry-street-welcomes-myscribe-founder-dr-wasif-bokhari-to-its-ai-team-and-acquires-myscribe-302939778.html
+- 要約：栄養管理サービスを提供するBerry Streetは、臨床支援ツールMyScribeの技術と知的財産を取得し、創業者のワシフ・ボカリ氏をAI開発の責任者に迎えた。既存の利用者にとって大きな変更は、単独のサービスが段階的に終了することだ。Berry Streetは、専門職が診療時に使うツールと、次の面談までの間に患者が使うアプリの両方を手がける。発表では技術と人員の移り先を明らかにしたが、旧アカウントや履歴、契約を自動移行する手順は示していない。
 
 ## 能力とエビデンス
 
@@ -60,6 +97,17 @@ description: "格子の位相補正、回転位置エンコーディング、RAG
 <!-- /radar-visual:rope-shared-shift -->
 
 ## 構築と運用
+
+### Qwen Codeの管理セッションにローカルフォルダーを一時許可、端末接続には短期チケット
+
+<a id="radar-qwen-managed-directory"></a>
+
+- 出典：Qwen Code
+- 情報経路：GitHub
+- エビデンス区分：プロジェクト説明
+- 初出日：2026-11-15
+- リンク：https://github.com/QwenLM/qwen-code/releases/tag/v0.27.4
+- 要約：Qwen Code 0.27.4ではブラウザから選んだローカルフォルダーへのアクセスを、管理型エージェントに一時的に許可できる。リリースノートによれば、この仕組みは認証情報やパスを永続保存しない。新しい対話型ウェブ端末は短期チケットで接続し、つながっている間は実行環境が動き続ける。共同作業ではフォルダーの範囲、端末の接続、内容へのアクセスを分けて確認したい。認証情報を永続保存しないことは、処理中のファイルの中身が一切端末外に出ないという保証ではない。
 
 ### RAGの切り分け：検索・文脈・同期・インデックスのどこが原因か
 

@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "date": "2026-11-25",
+  "visuals": [
+    {
+      "id": "chabot-diary",
+      "sourceUrl": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+      "originalImageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/3308b848-1190-43ea-a105-f7b2878a688a_2000x1208.jpeg",
+      "asset": "https://substack-post-media.s3.amazonaws.com/public/images/3308b848-1190-43ea-a105-f7b2878a688a_2000x1208.jpeg",
+      "credit": "Generative History / Mark Humphries · Lafayette Microfilm Collection, Special Collections, Cleveland State University",
+      "review": "accepted",
+      "zh": {
+        "heading": "历史研究个案：模型提出作者假说，研究者调取档案完成关键验证",
+        "alt": "旅行日记第36至37页的原文扫描，右页开头记载作画行为",
+        "caption": "右页开头可见记载作画的句子，这是作者后来调取的日记材料，而非模型凭空生成的证据。将日期、地点、笔迹和对应画作放在一起核对，才把搜索所得假说推进到具体史料支持；图片本身不能代替完整的作者归属论证。"
+      },
+      "ja": {
+        "heading": "歴史研究の一例：モデルが作者仮説を出し、研究者が取り寄せた資料で検証",
+        "alt": "旅行日記36〜37ページのスキャン。右ページ冒頭に絵を描いたとの記述がある",
+        "caption": "右ページ冒頭には作画したとの記述が見えます。著者が後から取り寄せた日記であり、モデルが生成した証拠ではありません。日付、場所、筆跡、対応する絵を照合して、探索上の仮説を史料で裏付けます。この画像だけで作者帰属の全論証に代わるわけではありません。"
+      }
+    },
+    {
+      "id": "kv-cache-wait",
+      "sourceUrl": "https://blog.dailydoseofds.com/p/kv-cache-aware-load-balancing-clearly",
+      "originalImageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/c4effe15-0c49-4d33-bf85-72e96c1c74ef_2528x1696.jpeg",
+      "asset": "https://substack-post-media.s3.amazonaws.com/public/images/c4effe15-0c49-4d33-bf85-72e96c1c74ef_2528x1696.jpeg",
+      "credit": "Daily Dose of Data Science / Avi Chawla",
+      "review": "accepted",
+      "zh": {
+        "heading": "KV 缓存感知路由：少重算前缀，也要防止把热副本排满",
+        "alt": "有前缀缓存但长队列的副本A，与无缓存但短队列的副本B的总等待和计算时间对比",
+        "caption": "看下方的时间条：左侧虽然减少了 prefill，却被较长等待抵消；右侧多算一段前缀，仍可能更早结束。这是缓存收益与排队代价的机制示意，不是两台实际服务器的延迟基准，也不表示总应选无缓存副本。"
+      },
+      "ja": {
+        "heading": "KVキャッシュを考慮したルーティング：前半の再計算を減らし、混雑も避ける",
+        "alt": "接頭辞キャッシュと長い列がある副本A、キャッシュなしで短い列の副本Bの待機・計算時間の比較",
+        "caption": "下の時間帯を見ると、左はprefillを減らしても長い待機で相殺され、右は接頭辞を再計算しても先に終わり得ます。キャッシュの利得と混雑の関係を説明する図で、実サーバーの遅延測定ではなく、常に未キャッシュ副本を選ぶという意味でもありません。"
+      }
+    },
+    {
+      "id": "agent-lake-flow",
+      "sourceUrl": "https://www.langchain.com/blog/the-agent-lake",
+      "originalImageUrl": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b0512f552f4543358bae21f_agent-lake-flow-hires.png",
+      "asset": "https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b0512f552f4543358bae21f_agent-lake-flow-hires.png",
+      "credit": "LangChain / LangSmith",
+      "review": "accepted",
+      "zh": {
+        "heading": "持续追踪 · Agent Lake：从执行轨迹与结果，走向存储、搜索与修复工具链",
+        "alt": "生产智能体的trace进入SmithDB，分流到评估搜索及智能分析自动化，再将改进反馈到生产的流程图",
+        "caption": "箭头从生产轨迹进入存储，向右分成在线评估与搜索、Insights/Engine/SmithTune等改进工具，再回到生产。它表示产品体系的数据与反馈路径，不意味着评审模型的高分就是业务成功，或生成的修复可以免除人工审阅。"
+      },
+      "ja": {
+        "heading": "継続追跡 · Agent Lake：軌跡と成果の関連付けから、保存・検索・修正の道具立てへ",
+        "alt": "本番エージェントのtraceがSmithDBへ入り、評価・検索と分析自動化へ分岐し、改善を本番へ返す流れ",
+        "caption": "本番の軌跡が保存層へ入り、右側のオンライン評価・検索とInsights/Engine/SmithTuneなどへ分かれ、改善を本番へ返します。製品体系のデータとフィードバック経路であり、高い評価点が業務成功を意味したり、修正の人手レビューが不要になったりするわけではありません。"
+      }
+    },
+    {
+      "id": "microduck-layouts",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
+      "originalImageUrl": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/uesbJUW3FYJxujnhTMbxN.png",
+      "asset": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/uesbJUW3FYJxujnhTMbxN.png",
+      "credit": "NVIDIA / Hugging Face team blog",
+      "review": "accepted",
+      "zh": {
+        "heading": "Microduck 避障：冻结步行策略，另训感知控制层，再监督迁移到实机",
+        "alt": "四组模拟场景在机器人与绿色目标之间重排纸箱、锥桶、垃圾桶和挡板",
+        "caption": "比较四格中机器人到绿色目标之间的不同障碍排列：训练改变布局，避免只记住一条固定路线。这里展示的是模拟训练场景，不是四次实机成功率，也不能仅凭场景随机化推出真实环境中的安全性。"
+      },
+      "ja": {
+        "heading": "Microduckの障害物回避：歩行方策を固定し、感知制御層を訓練して監督下で実機へ",
+        "alt": "四つの模擬場面でロボットと緑の目標の間の箱、コーン、ごみ箱、仕切りを並べ替えている",
+        "caption": "四つの場面で機体から緑の目標までの障害配置を比べます。固定経路の暗記を避けるため、訓練時に配置を変えています。模擬訓練の場面であり、実機の成功率を表す四試行ではなく、配置のランダム化だけで現実の安全性を保証しません。"
+      }
+    }
+  ]
+}

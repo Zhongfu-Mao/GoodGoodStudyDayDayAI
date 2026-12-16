@@ -5,24 +5,77 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
+tags: []
 coverImage: /images/radar/daily-ai-radar-2026-10-26-infographic-imagegen-20261030.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-10-26-5b9c944b6b55e8c6a42f81a369803217aaeb6c0d871bbe831e4b7a32c20bd7b9.mp3
 audioDuration: 921
 audioSize: 7369018
-audioNotice: 音频由AI生成，欢迎反馈内容问题。
+audioNotice: "封面与 AI 播客保留首发版的 4 条选题。正文另补 5 条，共 9 条。"
 draft: false
-tags: []
-plainSummary: "Terra 将视觉与电脑任务放到较低标准单价；Kimi 发布后争议提醒把跑分、任务成本和额度分开比较。Seam Cutter 改变截图的连续性，SAP 延伸讨论理解与行动权限。"
+plainSummary: "Terra 的单价、AI 初面省下的排期时间和具身智能比赛的成绩，各自能说明什么？另看按需加载技能和推理服务升级。"
 ---
 
-本期覆盖 10 月 25 日 12:00 至 26 日 12:00（日本时间）。Terra 的官方更新与 Kimi 发布后的评论，从不同角度提出同一个问题：怎样把模型分数、资源消耗与实际交付联系起来。Seam Cutter 则把这种边界带到日常截图处理。
+Terra 的单价、AI 初面省下的排期时间和具身智能比赛的成绩，各自能说明什么？另看按需加载技能和推理服务升级。
 
 ## 本期重点
 
-- [Terra 降低标准 API 单价；专业电脑任务的能力、费用与推理档仍须一起比较。](#radar-terra-visual-computer)
-- [Kimi 发布后的讨论，把跑分、实际任务费与订阅额度分开问。](#radar-kimi-evaluation-cost)
-- [Seam Cutter 可移除长图中段再拼接；分享时要说明删减，避免把拼接内容当作连续记录。](#radar-seam-cutter-tool)
+- [AI 接手部分初面，招聘工时为什么能减半](#radar-peoplex-first-interviews)
+- [Terra 的标准单价更低，一项电脑任务实际花费多少仍取决于用量](#radar-terra-visual-computer)
+- [上海具身智能大赛收官，23 个赛项怎样接上产线](#radar-gdps-embodied-benchmark)
 
+## 产品与真实采用
+
+### 日本招聘企业 En把部分初面交给 AI，每天省下的约百分钟原本用来排期
+
+<a id="radar-peoplex-first-interviews"></a>
+
+- 来源：PeopleX
+- 来源渠道：官方
+- 证据性质：官方宣称
+- 原始日期：2026-10-26
+- 链接：https://prtimes.jp/main/html/rd/p/000000316.000139786.html
+- 摘要：人力资源公司エン在合同制员工和部分正式员工的社会招聘中，用 AI 面试取代人事部门的第一轮面试。候选人可自行安排时间，后续面试官沿用初面的记录继续追问。供应商 PeopleX 称，原本每天约 100 分钟的排期工作不再需要，相关招聘工时减半。两家公司通过合资企业提供这套服务，数字来自导入案例。少排日程、同一时间能见更多人，可以解释招聘提速；至于是否错过合适的人，仍需另看候选人退出率、复核改判和入职后的表现。
+
+### MarCoP 给营销助手一份汇总数据，不必逐个交出广告平台账号
+
+<a id="radar-marcop-marketing-data"></a>
+
+- 来源：プラウドエンジン
+- 来源渠道：官方
+- 证据性质：官方宣称
+- 原始日期：2026-10-26
+- 链接：https://prtimes.jp/main/html/rd/p/000000007.000087719.html
+- 摘要：日本公司プラウドエンジン推出营销数据服务 MarCoP。按发布说明，各广告平台的认证信息留在客户的 Google Workspace 环境内，AI 通过 MarCoP 自己签发的凭据，在约定范围里调用服务。不同平台的数据先汇总加工，再随判断指标和业务规则一起提供给模型。以比较获客成本为例，若两家平台对“转化”的定义不同，先统一统计口径比让模型读两张原始表更重要。原始凭据留在客户侧，也不等于汇总数据不会送到外部，接入前仍要确认传送字段和保留期限。
+
+### Open WebUI 加入按需加载，选中技能不再一定每轮都带上全文
+
+<a id="radar-open-webui-skill-loading"></a>
+
+- 来源：Open WebUI
+- 来源渠道：GitHub
+- 证据性质：项目说明
+- 原始日期：2026-10-25
+- 链接：https://github.com/open-webui/open-webui/releases/tag/v0.12.4
+- 摘要：在 Open WebUI 0.12.4 中，管理员可以让聊天中选定或绑定到模型的技能先只列一张清单，用到时再读完整指令。用户在消息里直接点名的技能仍会立即加载。这个选项默认关闭，启用还需要内置的 Skills 工具。对于装了很多工作流程的团队，节省多少输入量取决于每轮真正需要几个技能。可以把“按名称要求生成周报”和“请整理过去七天变动”并排测试：前者走显式加载，后者才考验模型能否自己找对流程。加载指令和获得执行权限仍是两件事。
+
+### Seam Cutter：长截图的中间裁切，也改变了证据含义
+
+<a id="radar-seam-cutter-tool"></a>
+
+- 来源：Simon Willison
+- 来源渠道：博客
+- 证据性质：作者说明
+- 原始日期：2026-10-25
+- 链接：https://simonwillison.net/2026/Oct/25/seam-cutter/
+- 摘要：Simon 介绍的小工具可横向或纵向切开图片，再相对滑动两侧，移除中间一段。他的需求来自手机拼接长截图后，还想删掉转写里无关的提示词。
+
+普通裁切保留一个矩形区域，这里则让两块原本分开的内容接在一起，适合清理长图。它是具体工作流的小工具，不是图像生成或通用视觉能力演示。分享处理后的对话截图时应说明删减，不能再把相邻段落当作原始连续记录。
+
+<!-- radar-visual:seam-cutter-tool -->
+[![长图去除中间一段后拼接上下两侧的机制示意](/images/radar/daily-ai-radar-2026-10-26-seam-cutter-tool.webp)](/images/radar/daily-ai-radar-2026-10-26-seam-cutter-tool.webp)
+
+*左为完整长图，中间移除灰色段并滑动两侧，右为保留上下内容的较短图。此为机制示意，不是工具真实界面；裁切后的图不再是完整原始记录。 图片来源：[AI Radar illustration / Simon Willison](https://simonwillison.net/2026/Oct/25/seam-cutter/)。点击图片查看原尺寸。*
+<!-- /radar-visual:seam-cutter-tool -->
 
 ## 能力与证据
 
@@ -57,26 +110,29 @@ plainSummary: "Terra 将视觉与电脑任务放到较低标准单价；Kimi 发
 
 文中关于推广安排、资本压力与公司动机的说法属于作者评论，不能凭这篇文章认定其已获独立证实；作者的个人订阅体验也不是受控性能试验。它补充的是发布之后应追问的评价方法，不能把争议本身当作模型能力已被推翻。
 
-## 产品与真实采用
+### 上海具身智能大赛收官，23 个赛项怎样接上产线验证
 
-### Seam Cutter：长截图的中间裁切，也改变了证据含义
+<a id="radar-gdps-embodied-benchmark"></a>
 
-<a id="radar-seam-cutter-tool"></a>
-
-- 来源：Simon Willison
-- 来源渠道：博客
-- 证据性质：作者说明
+- 来源：劳动观察 / 陈宁
+- 来源渠道：新闻报道
+- 证据性质：记者调查
 - 原始日期：2026-10-25
-- 链接：https://simonwillison.net/2026/Oct/25/seam-cutter/
-- 摘要：Simon 介绍的小工具可横向或纵向切开图片，再相对滑动两侧，移除中间一段。他的需求来自手机拼接长截图后，还想删掉转写里无关的提示词。
+- 链接：https://www.51ldb.com/shsldb/cj/content/01a172716a1ec001000066d533acd97d.html
+- 摘要：10 月 25 日，全球开发者先锋大会暨国际具身智能技能大赛在上海闭幕。闭幕报道披露，本届竞赛共设九条重点赛道、23 个赛项，制造商、零售商和物流企业把现场任务带到赛场。中国电子技术标准化研究院等单位在会期发布“求索”EIBench 评测体系和五项工具。赛题给出了可反复比较的任务，评测体系则要解决不同团队如何用同一把尺子记录结果。以分拣为例，一次成功抓取之外，还得记录换包装后的失败率、人员介入次数和连续运行时间，才便于判断换到另一条产线是否可用。
 
-普通裁切保留一个矩形区域，这里则让两块原本分开的内容接在一起，适合清理长图。它是具体工作流的小工具，不是图像生成或通用视觉能力演示。分享处理后的对话截图时应说明删减，不能再把相邻段落当作原始连续记录。
+## 构建与运行
 
-<!-- radar-visual:seam-cutter-tool -->
-[![长图去除中间一段后拼接上下两侧的机制示意](/images/radar/daily-ai-radar-2026-10-26-seam-cutter-tool.webp)](/images/radar/daily-ai-radar-2026-10-26-seam-cutter-tool.webp)
+### Xinference 接入 TensorRT-LLM，升级时让旧请求先跑完
 
-*左为完整长图，中间移除灰色段并滑动两侧，右为保留上下内容的较短图。此为机制示意，不是工具真实界面；裁切后的图不再是完整原始记录。 图片来源：[AI Radar illustration / Simon Willison](https://simonwillison.net/2026/Oct/25/seam-cutter/)。点击图片查看原尺寸。*
-<!-- /radar-visual:seam-cutter-tool -->
+<a id="radar-xinference-backend-swap"></a>
+
+- 来源：Xorbits / Xinference
+- 来源渠道：GitHub
+- 证据性质：项目说明
+- 原始日期：2026-10-25
+- 链接：https://github.com/xorbitsai/inference/releases/tag/v4.1.0
+- 摘要：Xinference 4.1 把 TensorRT-LLM 接到统一的推理接口，Xavier 也把前缀缓存复用扩展到这个后端。对兼容的模型，已有输入的计算结果可以在不同推理引擎之间交接。另一项实验功能面向支持的 POSIX 部署：换服务进程时，先让已接收的请求和流式输出结束，再退出旧进程。两项功能要分别验证。让同一段长提示词重复出现，可以观察首个词元的等待时间；在升级时保持长回复不断流，测到的才是服务交接是否可靠。兼容列表之外的模型没有同样保证。
 
 ## 延伸阅读
 

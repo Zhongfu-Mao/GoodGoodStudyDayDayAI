@@ -5,23 +5,60 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
+tags: []
 coverImage: /images/radar/daily-ai-radar-2026-11-16-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-11-16.mp3
 audioDuration: 1385
 audioSize: 11077517
-audioNotice: 音频由 AI 生成，欢迎反馈内容问题。
+audioNotice: "封面与 AI 播客保留首发版的 6 条选题。正文另补 4 条，共 10 条。"
 draft: false
-tags: []
-description: "从格点相位和旋转位置编码，到 RAG 故障定位、地图预览与权重编辑的证据边界。"
+plainSummary: "苹果为健康研究单独推出应用，MyScribe 的独立服务正逐步结束。机器人交付和模拟测试、云端临时授权和凭据保存也要分开看。"
 ---
 
-本期覆盖 2026 年 11 月 15 日 12:00 至 11 月 16 日 12:00（日本时间）。
+覆盖窗口：2026-11-15 12:00 至 2026-11-16 12:00（日本时间，起点不含、终点含）。
 
 ## 本期重点
 
-- [标准模型的格点构造：逐级细化，找出相位修正](#radar-lattice-phase-construction)
-- [位置编码：RoPE 如何让点积感知相对位置](#radar-rope-relative-shift)
-- [RAG 排障：先判断是检索、上下文、同步还是索引](#radar-rag-four-layers)
+- [苹果在美上架独立研究应用，参与者可选择共享哪些数据](#radar-apple-health-study)
+- [Berry Street 取得 MyScribe 的技术，旧用户面临服务收尾](#radar-berry-street-myscribe)
+- [FFR 向高校交付的是 Aegis Ultra，零件分拣还只在仿真中验证](#radar-ffr-sorting-simulation)
+
+## 产品与真实采用
+
+### 苹果在美国推出独立研究应用，让参与者选择用哪些健康数据提问
+
+<a id="radar-apple-health-study"></a>
+
+- 来源：Apple / App Store
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-11-15
+- 链接：https://apps.apple.com/us/app/apple-health-ai-study-app/id6800060365
+- 摘要：苹果在美国 App Store 上架 Apple Health AI Study App，供参与研究的 iPhone 用户使用。这款应用采用 OpenEvidence 的技术，参与者可以选择共享哪些 Apple 健康数据，再用自己的问题查看个性化回答。研究想了解的是人们如何借助 AI 理解健康信息，提问本身也是研究的一部分。这不是为所有 iPhone 用户打开的系统功能，苹果也明确说明，应用与研究均不提供医疗建议、诊断或治疗。
+
+### FFR 的两项机器人进展：高校收到两台实机，工厂分拣还在仿真
+
+<a id="radar-ffr-sorting-simulation"></a>
+
+- 来源：FF EAI Robotics Ecosystem
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-11-15
+- 链接：https://www.prnewswire.com/news-releases/ff-eai-robotics-ecosystem-inc-ffr-ceo-yt-jia-shares-weekly-updates-on-robots-delivery-to-central-michigan-university-brain-blocks-ai-module-and-industrial-scenario-validation-302939853.html
+- 摘要：FF EAI Robotics Ecosystem 在业务更新中披露，已经向美国中密歇根大学交付两台 Aegis Ultra。公告还介绍了另一款带轮式底盘的机械臂 Faber U，团队让它根据标签给零件分类。这项工作完成的是仿真验证，公司把真机测试和现场概念验证列为下一步。两条消息放在一起容易让人误以为分拣系统已交给大学使用，实际是不同产品、不同任务；判断产线能否采用，还缺真实节拍与错误分拣记录。
+
+## 产业与治理
+
+### Berry Street 收购 MyScribe 的技术与知识产权，独立服务逐步结束
+
+<a id="radar-berry-street-myscribe"></a>
+
+- 来源：Berry Street
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-11-15
+- 链接：https://www.prnewswire.com/news-releases/berry-street-welcomes-myscribe-founder-dr-wasif-bokhari-to-its-ai-team-and-acquires-myscribe-302939778.html
+- 摘要：提供营养管理服务的 Berry Street 宣布，已收购临床助手 MyScribe 的技术和知识产权，创始人 Wasif Bokhari 加入并担任首席 AI 工程师。对已有用户，直接变化是原来的独立服务正在逐步停止。Berry Street 描述的新使用场景横跨两端：专业人员在诊疗中使用工具，患者在两次会面之间也可以使用应用。公告说清了技术和人员的去向，但没有列出旧账号、历史记录或现有订阅会自动迁移的安排。
 
 ## 能力与证据
 
@@ -60,6 +97,17 @@ description: "从格点相位和旋转位置编码，到 RAG 故障定位、地�
 <!-- /radar-visual:rope-shared-shift -->
 
 ## 构建与运行
+
+### Qwen Code 给托管会话临时开放本机目录，终端另用短期票据
+
+<a id="radar-qwen-managed-directory"></a>
+
+- 来源：Qwen Code
+- 来源渠道：GitHub
+- 证据性质：项目说明
+- 原始日期：2026-11-15
+- 链接：https://github.com/QwenLM/qwen-code/releases/tag/v0.27.4
+- 摘要：Qwen Code 0.27.4 让浏览器用户把本机选定目录临时授权给托管智能体。按发版说明，这条目录授权路径不持久保存凭据和路径；新加入的交互式网页终端则用短期票据建立连接，连接期间运行环境会保持活跃。授予某个文件夹、打开终端、允许读取内容，是检查协作会话时要分开的几件事。尤其不能把“不持久保存授权信息”理解成“任务执行期间文件内容绝不会离开本机”。
 
 ### RAG 排障：先判断是检索、上下文、同步还是索引
 

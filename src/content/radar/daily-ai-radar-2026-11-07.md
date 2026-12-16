@@ -5,22 +5,71 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
+tags: []
 coverImage: /images/radar/daily-ai-radar-2026-11-07-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-11-07.mp3
 audioDuration: 1374
 audioSize: 10994396
-audioNotice: 音频由 AI 生成，欢迎反馈内容问题。
+audioNotice: "封面与 AI 播客保留首发版的 6 条选题。正文另补 4 条，共 10 条。"
 draft: false
-tags: []
+plainSummary: "谷歌接手数据中心用地。Alexa 让部分美国用户用消息购物，Muse 演示持续可用的活动看板。Google ADK 支持同题多次评测。"
 ---
 
-本期窗口为 2026 年 11 月 6 日 12:00 至 11 月 7 日 12:00（日本时间）。延伸阅读保留原始发表日期。
+覆盖窗口：2026-11-06 12:00 至 2026-11-07 12:00（日本时间，起点不含、终点含）。
 
 ## 本期重点
 
-- [ToyBlocks：用可控的积木世界分开测试机器人规划与动作执行](#radar-toyblocks)
-- [MoE 路由：别只看每个 token 选了几个专家，还要看通信与负载](#radar-moe-routing)
-- [OpenAI 与 Hacktron：把第三方服务交互纳入联合安全测试](#radar-hacktron)
+- [谷歌取得怀俄明项目用地，审批进度与可用算力要分开看](#radar-crusoe-wyoming-site)
+- [Alexa 在美国邀请部分用户，用消息从找商品走到下单](#radar-alexa-shopping-invite)
+- [Google ADK 让同题多次运行，订单号和自由文本可以用不同规则评分](#radar-adk-eval-repeat)
+
+## 产业与治理
+
+### 谷歌收购怀俄明州数据中心项目用地，接手的是施工前准备成果
+
+<a id="radar-crusoe-wyoming-site"></a>
+
+- 来源：Crusoe
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-11-06
+- 链接：https://www.crusoe.ai/resources/newsroom/crusoe-wyoming-data-center-campus-update
+- 摘要：Crusoe 确认，谷歌收购了它位于美国怀俄明州东南部的数据中心用地。Crusoe 已完成选址、政府审批等前期工作，并与 Tallgrass Energy 制定了混合供电方案。电力系统设计、场地开发和潜在大客户的需求必须提前协调，买方因此可以接续一个已走过部分审批和设计环节的项目。对追踪 AI 算力供给的人，土地易手、机房施工、接电和可租用服务器上线是四个不同时间点。这次公告能确认的是第一步。
+
+### OpenAI 与 Hacktron：联合测试第三方服务交互
+
+<a id="radar-hacktron"></a>
+
+- 来源：OpenAI
+- 来源渠道：官方
+- 证据性质：官方宣称
+- 原始日期：2026-11-06
+- 链接：https://openai.com/index/partnering-with-hacktron/
+- 摘要：OpenAI 宣布与安全团队 Hacktron 合作，由双方共同选出高优先级测试面，重点检查 OpenAI 系统与第三方服务如何交互，并通过 Daybreak Red 扩大 Hacktron 对前沿模型的访问。此次新增的是特定研究团队和测试重点，不是面向所有客户开放。公告也没有公布本次合作发现或修复了多少漏洞。对安全团队而言，值得区分的是应用、云基础设施与身份系统的交互风险，而不只是模型对单个输入的反应。
+
+## 产品与真实采用
+
+### 亚马逊邀请部分美国用户用消息和照片向 Alexa 购物
+
+<a id="radar-alexa-shopping-invite"></a>
+
+- 来源：TechCrunch / Amazon
+- 来源渠道：新闻报道
+- 证据性质：记者调查
+- 原始日期：2026-11-06
+- 链接：https://techcrunch.com/2026/11/06/after-blocking-muse-amazon-now-lets-users-text-alexa-to-help-them-shop/
+- 摘要：据 TechCrunch 报道，亚马逊开始向部分美国用户发出邀请，允许他们在手机消息对话里让 Alexa 查找商品、加入购物车和购买，未受邀者可以加入等候名单。用户也能发一张穿搭照片，寻找类似商品，或者在下单后继续查配送状态。把几步放进一段对话，最需要分清的是图片找到的相似款、购物车里的具体尺码和最终订单究竟是不是同一件东西。发布当时仍是分批开放，并非所有账号都已可用。
+
+### Muse Spaces 把活动追踪表、家庭控制面板留在聊天之外
+
+<a id="radar-muse-spaces-demo"></a>
+
+- 来源：Mark Zuckerberg / Meta
+- 来源渠道：X
+- 证据性质：作者说明
+- 原始日期：2026-11-06
+- 链接：https://x.com/finkd/status/2118765774034579808
+- 摘要：Meta 的 Mark Zuckerberg 展示了自己用 Muse Spaces 做出的活动追踪工具、家庭控制面板和小游戏。与问一次“下一个活动是什么”不同，反复查看的东西可以保留为有专门界面的工具。按 [同期产品报道](https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/)，接入应用后，演出日期和价格等信息还能在后台更新。对使用者，判断页面能否长期依赖，要看数据从哪里来、最后一次更新是什么时候，以及连接失效时会不会明示。
 
 ## 能力与证据
 
@@ -54,6 +103,17 @@ tags: []
 
 ## 构建与运行
 
+### Google ADK 让同一道题多跑几次，还能单独规定参数怎样才算匹配
+
+<a id="radar-adk-eval-repeat"></a>
+
+- 来源：Google / Agent Development Kit
+- 来源渠道：GitHub
+- 证据性质：项目说明
+- 原始日期：2026-11-07
+- 链接：https://github.com/google/adk-python/releases/tag/v2.14.0
+- 摘要：Google 在 Python 版 Agent Development Kit 2.14.0 中加入多次运行评测。同一个用例可以并发执行多次，再汇总分数或通过率。工具参数可按精确值、忽略大小写、数值容差或模型判断的语义来比较。举例说，查订单时编号差一位就可能查到另一笔订单，备注中的同义表达却可能无关紧要。先分别约定这两类字段的评分规则，再看同题多次运行有几次正确，才能区分不稳定的执行和过严的比对方式。
+
 ### MoE 路由：固定每个 token 的专家数，不等于固定每个专家的负载
 
 <a id="radar-moe-routing"></a>
@@ -70,19 +130,6 @@ tags: []
 
 *沿箭头看：选择专家后还要搬运 token，并由各专家处理自己的批次。分发的通信和小批次计算都可能成为瓶颈；图是诊断示意，并未比较七种方案的实测延迟。 图片来源：[Daily Dose of Data Science](https://blog.dailydoseofds.com/p/7-moe-routing-strategies-in-production)。点击图片查看原尺寸。*
 <!-- /radar-visual:moe-expert-dispatch -->
-
-## 产业与治理
-
-### OpenAI 与 Hacktron：联合测试第三方服务交互
-
-<a id="radar-hacktron"></a>
-
-- 来源：OpenAI
-- 来源渠道：官方
-- 证据性质：官方宣称
-- 原始日期：2026-11-06
-- 链接：https://openai.com/index/partnering-with-hacktron/
-- 摘要：OpenAI 宣布与安全团队 Hacktron 合作，由双方共同选出高优先级测试面，重点检查 OpenAI 系统与第三方服务如何交互，并通过 Daybreak Red 扩大 Hacktron 对前沿模型的访问。此次新增的是特定研究团队和测试重点，不是面向所有客户开放。公告也没有公布本次合作发现或修复了多少漏洞。对安全团队而言，值得区分的是应用、云基础设施与身份系统的交互风险，而不只是模型对单个输入的反应。
 
 ## 延伸阅读
 

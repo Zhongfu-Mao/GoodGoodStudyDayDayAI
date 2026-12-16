@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "date": "2026-11-19",
+  "visuals": [
+    {
+      "id": "neon-pricing",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "originalImageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__comparison-graphi.width-1200.format-webp.webp",
+      "asset": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__comparison-graphi.width-1200.format-webp.webp",
+      "credit": "Google",
+      "review": "accepted",
+      "zh": {
+        "heading": "Gemini 4 Neon：百万上下文和缓存折扣说的是两件事",
+        "alt": "Gemini 4 三款模型的对照表，蓝框标出 Neon",
+        "caption": "中间蓝框的 Price 一行按每百万 token 分列输入和输出，Neon 分别是 3 美元和 15 美元。不能把这两个数当成缓存命中前后的价格。"
+      },
+      "ja": {
+        "heading": "Gemini 4 Neon：100万トークンの文脈とキャッシュ料金の違い",
+        "alt": "Gemini 4 の3モデルを比較し、中央の Neon を青枠で示した表",
+        "caption": "中央の青枠の Price 欄は100万トークン当たり入力3ドル、出力15ドルを示す。キャッシュが効く前と後の料金を並べたものではない。"
+      }
+    },
+    {
+      "id": "tuning-importance",
+      "sourceUrl": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+      "originalImageUrl": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/MHyGZSFJZ6HXmwAUCTAnF.png",
+      "asset": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/MHyGZSFJZ6HXmwAUCTAnF.png",
+      "credit": "Dharma-AI",
+      "review": "accepted",
+      "zh": {
+        "heading": "微调耗时：评测和保存开销，不能只用 FLOPs 估计",
+        "alt": "微调耗时预测中各项特征的重要性排名",
+        "caption": "最上面两条分别是评测样本数和可训练参数量。横轴表示各轮交叉验证的平均特征重要性，不能用条形长度推算评测占了多少训练时间。"
+      },
+      "ja": {
+        "heading": "微調整の所要時間：評価や保存の負荷は FLOPs だけでは見積もれない",
+        "alt": "微調整の所要時間を予測する特徴量の重要度ランキング",
+        "caption": "上位二つは評価データ数と学習対象のパラメーター数。横軸は交差検証での特徴量の平均重要度で、評価が総時間の何割を占めるかは読み取れない。"
+      }
+    },
+    {
+      "id": "streamhouse-time",
+      "sourceUrl": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
+      "originalImageUrl": "https://cdn-uploads.huggingface.co/production/uploads/64e8143f6de557454220921e/Rcda03VYTPUiq9sh5zW1B.webp",
+      "asset": "https://cdn-uploads.huggingface.co/production/uploads/64e8143f6de557454220921e/Rcda03VYTPUiq9sh5zW1B.webp",
+      "credit": "IBM Research / Confluent",
+      "review": "accepted",
+      "zh": {
+        "heading": "IBM 时间序列模型：通过 Flink SQL，把预测接到实时数据",
+        "alt": "同一笔支付事件经过流式预测和批量评分的两条路径",
+        "caption": "上方蓝色路径把支付事件和最新客户记录合并，随即用 Flink 和 Granite 预测；下方灰色路径要等数据复制、特征加工和批次运行。图中的时间差用于说明等待发生在哪里，不是延迟承诺。"
+      },
+      "ja": {
+        "heading": "IBM の時系列モデル：Flink SQL で予測をリアルタイムデータへ接続",
+        "alt": "決済イベントをストリーム予測とバッチ処理で判定する二つの経路",
+        "caption": "上の青い経路では決済と最新の顧客履歴を結合し、Flink と Granite で予測する。下の灰色の経路ではデータの複製、特徴量の作成、バッチ実行を待つため、図の時間差は待ちが生じる箇所を示す例であり、性能保証ではない。"
+      }
+    }
+  ]
+}
