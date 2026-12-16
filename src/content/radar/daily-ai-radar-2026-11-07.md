@@ -10,7 +10,7 @@ coverImage: /images/radar/daily-ai-radar-2026-11-07-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-11-07.mp3
 audioDuration: 1374
 audioSize: 10994396
-audioNotice: "封面与 AI 播客保留首发版的 6 条选题。正文另补 4 条，共 10 条。"
+audioNotice: "AI 播客保留首发版的 6 条选题。正文另补 4 条，共 10 条。"
 draft: false
 plainSummary: "谷歌接手数据中心用地。Alexa 让部分美国用户用消息购物，Muse 演示持续可用的活动看板。Google ADK 支持同题多次评测。"
 ---

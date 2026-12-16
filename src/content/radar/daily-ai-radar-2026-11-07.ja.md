@@ -10,7 +10,7 @@ coverImage: /images/radar/daily-ai-radar-2026-11-07.ja-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-11-07.ja.mp3
 audioDuration: 819
 audioSize: 6550863
-audioNotice: "表紙とAI音声は初版（6件）のものです。本文は4件を追加し、全10件に更新しました。"
+audioNotice: "AI音声は初版（6件）のものです。本文は4件を追加し、全10件に更新しました。"
 draft: false
 plainSummary: "Googleがデータセンター用地を取得。Alexaは米国の一部でメッセージによる買い物に対応し、Museは管理画面を披露。ADKで同じ課題を複数回評価できる。"
 ---

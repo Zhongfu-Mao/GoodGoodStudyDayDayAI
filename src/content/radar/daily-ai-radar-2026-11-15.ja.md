@@ -10,7 +10,7 @@ coverImage: /images/radar/daily-ai-radar-2026-11-15.ja-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-11-15.ja.mp3
 audioDuration: 843
 audioSize: 6741190
-audioNotice: "表紙とAI音声は初版（6件）のものです。本文は4件を追加し、全10件に更新しました。"
+audioNotice: "AI音声は初版（6件）のものです。本文は4件を追加し、全10件に更新しました。"
 draft: false
 plainSummary: "Cybercabの月額料金をめぐる発言と正式な契約条件を区別する。把持シミュレーションの時間刻み、ブラウザ操作のつまずき、文書の参照先も確認する。"
 ---

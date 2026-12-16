@@ -10,7 +10,7 @@ coverImage: /images/radar/daily-ai-radar-2026-11-06.ja-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-11-06.ja.mp3
 audioDuration: 1289
 audioSize: 10313749
-audioNotice: "表紙とAI音声は初版（8件）のものです。本文は5件を追加し、全13件に更新しました。"
+audioNotice: "AI音声は初版（8件）のものです。本文は5件を追加し、全13件に更新しました。"
 draft: false
 plainSummary: "DropboxがTigrisの買収条件を開示。米国でClaudeが家計分析を試験提供し、Museは音声対話を拡大。GoogleのPython SDKはAPIの既定を変更した。"
 ---

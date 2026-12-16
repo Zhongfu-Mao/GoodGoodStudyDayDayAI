@@ -7,6 +7,7 @@ radarFormat: 2
 lang: zh
 draft: false
 tags: []
+coverImage: /images/radar/daily-ai-radar-2026-11-26-infographic.webp
 ---
 
 

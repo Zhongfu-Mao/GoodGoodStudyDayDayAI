@@ -10,7 +10,7 @@ audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-
 audioDuration: 865
 audioSize: 6920757
 coverImage: /images/radar/daily-ai-radar-2026-11-01.ja-infographic.webp
-audioNotice: "表紙とAI音声は初版（8件）のものです。本文は3件を追加し、全11件に更新しました。"
+audioNotice: "AI音声は初版（8件）のものです。本文は3件を追加し、全11件に更新しました。"
 draft: false
 plainSummary: "Naviuが訪日客をARで案内。ニューヨークの選挙前討論からデータセンターの立地を考え、複数アカウントのブラウザ検証を追う。"
 ---

@@ -10,7 +10,7 @@ coverImage: /images/radar/daily-ai-radar-2026-11-06-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-11-06.mp3
 audioDuration: 1117
 audioSize: 8936156
-audioNotice: "封面与 AI 播客保留首发版的 8 条选题。正文另补 5 条，共 13 条。"
+audioNotice: "AI 播客保留首发版的 8 条选题。正文另补 5 条，共 13 条。"
 draft: false
 plainSummary: "Dropbox 披露拟收购 Tigris 的现金对价。Claude 在美国测试只读财务分析，Muse 扩大语音覆盖，谷歌的 Python SDK 更换默认 API 版本。"
 ---

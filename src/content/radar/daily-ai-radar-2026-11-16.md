@@ -10,7 +10,7 @@ coverImage: /images/radar/daily-ai-radar-2026-11-16-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-11-16.mp3
 audioDuration: 1385
 audioSize: 11077517
-audioNotice: "封面与 AI 播客保留首发版的 6 条选题。正文另补 4 条，共 10 条。"
+audioNotice: "AI 播客保留首发版的 6 条选题。正文另补 4 条，共 10 条。"
 draft: false
 plainSummary: "苹果为健康研究单独推出应用，MyScribe 的独立服务正逐步结束。机器人交付和模拟测试、云端临时授权和凭据保存也要分开看。"
 ---

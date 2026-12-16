@@ -7,6 +7,7 @@ radarFormat: 2
 lang: zh
 draft: false
 tags: []
+coverImage: /images/radar/daily-ai-radar-2026-11-30-infographic.webp
 ---
 
 覆盖窗口：2026-11-29 12:00 至 2026-11-30 12:00（日本时间，起点不含、终点含）。MeMo 的本期材料是新教程，原论文发表于 2026 年 5 月。

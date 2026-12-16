@@ -10,7 +10,7 @@ audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-
 audioDuration: 910
 audioSize: 7283127
 coverImage: /images/radar/daily-ai-radar-2026-11-01-infographic.webp
-audioNotice: "封面与 AI 播客保留首发版的 8 条选题。正文另补 3 条，共 11 条。"
+audioNotice: "AI 播客保留首发版的 8 条选题。正文另补 3 条，共 11 条。"
 draft: false
 plainSummary: "Naviu 为访日游客显示 AR 路线；纽约选前现场讨论数据中心选址。多账号浏览器测试如何避免切错身份？"
 ---

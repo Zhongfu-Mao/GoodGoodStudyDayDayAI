@@ -7,6 +7,7 @@ radarFormat: 2
 lang: ja
 draft: false
 tags: []
+coverImage: /images/radar/daily-ai-radar-2026-11-22.ja-infographic.webp
 ---
 
 対象期間：2026年11月21日12:00から11月22日12:00まで（日本時間）。

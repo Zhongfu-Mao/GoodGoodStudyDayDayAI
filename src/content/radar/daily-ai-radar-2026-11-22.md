@@ -7,6 +7,7 @@ radarFormat: 2
 lang: zh
 draft: false
 tags: []
+coverImage: /images/radar/daily-ai-radar-2026-11-22-infographic.webp
 ---
 
 覆盖窗口：2026 年 11 月 21 日 12:00 至 11 月 22 日 12:00（日本时间）。

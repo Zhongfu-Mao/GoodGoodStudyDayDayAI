@@ -7,6 +7,7 @@ radarFormat: 2
 lang: ja
 draft: false
 tags: []
+coverImage: /images/radar/daily-ai-radar-2026-11-28.ja-infographic.webp
 ---
 
 対象期間：2026-11-27 12:00から2026-11-28 12:00まで（日本時間、開始を含まず終了を含む）。末尾の二本は初出日を残した深掘りであり、今回の新しい出来事には数えません。

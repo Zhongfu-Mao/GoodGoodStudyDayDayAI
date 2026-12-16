@@ -10,7 +10,7 @@ audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-
 audioDuration: 844
 audioSize: 6756028
 coverImage: /images/radar/daily-ai-radar-2026-11-23-infographic.webp
-audioNotice: "封面与 AI 播客保留首发版的 4 条选题。正文另补 7 条，共 11 条。"
+audioNotice: "AI 播客保留首发版的 4 条选题。正文另补 7 条，共 11 条。"
 draft: false
 plainSummary: "联合国 AI 科学小组把本地评测放在能力建设的前列。再看船舶试用、企业采用和智能体交付，哪些证据能说明系统确实可用？"
 ---

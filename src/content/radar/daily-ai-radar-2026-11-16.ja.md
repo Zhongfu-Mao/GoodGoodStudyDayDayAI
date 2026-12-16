@@ -10,7 +10,7 @@ coverImage: /images/radar/daily-ai-radar-2026-11-16.ja-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-11-16.ja.mp3
 audioDuration: 1188
 audioSize: 9502438
-audioNotice: "表紙とAI音声は初版（6件）のものです。本文は4件を追加し、全10件に更新しました。"
+audioNotice: "AI音声は初版（6件）のものです。本文は4件を追加し、全10件に更新しました。"
 draft: false
 plainSummary: "Appleが健康研究向けに専用アプリを公開し、MyScribeは単独サービスを終了へ。ロボットの納入とシミュレーション、クラウドの一時許可と認証情報の保存を区別する。"
 ---
