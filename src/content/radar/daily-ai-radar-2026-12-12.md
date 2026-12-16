@@ -5,19 +5,23 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
-audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-12.mp3
-audioDuration: 783
-audioSize: 6268177
-audioNotice: 本期音频由 NotebookLM 根据本期中文定稿生成。
+plainSummary: "GPT-6.3 Astra 开始分批上线，Amazon Bedrock 同日开放。白宫给联邦民事机构定下风险评估期限。日立与 Sakana AI 签约探索基础设施用 AI。"
 coverImage: /images/radar/daily-ai-radar-2026-12-12-infographic.webp
-plainSummary: "回看 12 月 12 日午间：GPT-6.3 Astra 开始分批上线，Karman 获得数据中心散热融资，Datasette Agent 可协助编写和测试 GraphQL 查询。"
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-12-732373bb7dea2443caed20ee68534a8e50ec087aaaa2018d073a8be86ac985b7.mp3
+audioDuration: 775
+audioSize: 6199423
+audioNotice: 本期音频由 NotebookLM 根据本期中文定稿生成。
+draft: false
 tags: []
 ---
+
+覆盖窗口：2026-12-11 12:00 至 2026-12-12 12:00（日本时间，起点不含、终点含）。
 
 ## 本期重点
 
 - [GPT-6.3 Astra 开始分批上线。Codex 和 Responses API 增加持续运行模式，可把单项任务的尝试时间拉长到数小时。](#radar-astra-63-release)
-- [Karman 获得 3.2 亿美元 B 轮融资，准备建厂生产数据中心冷却机组。首批商用机组要等到 2027 年夏。](#radar-karman-hpu-series-b)
+- [日立和 Sakana AI 签署战略合作，要验证 AI 如何在铁路、电力和制造环境里安全运行。国内预训练的 Sakana Sawara 小模型计划于明年春公开。](#radar-hitachi-sakana-sovereign-physical-ai)
+- [白宫要求联邦民事机构 30 天内建清单、90 天内评风险。使用 AI 的授权条件和企业自愿参与的范围各有规定。](#radar-nspm19-federal-deadlines)
 
 ## 产品与真实采用
 
@@ -30,9 +34,20 @@ tags: []
 - 证据性质：官方宣称
 - 原始日期：2026-12-11
 - 链接：https://openai.com/index/introducing-gpt-6-3-astra/
-- 摘要：日本时间 12 月 12 日凌晨，OpenAI 宣布向 ChatGPT 和 Codex 的 Plus、Pro、Business、Edu 和 Enterprise 用户分批推出 GPT-6.3 Astra。它可以结合动作和声音理解视频，例如核对一段解说与屏幕上的操作是否同步。API 型号为 `gpt-6.3-astra`，每百万输入、缓存输入和输出 token 仍分别为 8、0.40 和 40 美元。
+- 摘要：日本时间 12 月 12 日凌晨，OpenAI 宣布向 ChatGPT 和 Codex 的 Plus、Pro、Business、Edu 和 Enterprise 用户分批推出 GPT-6.3 Astra。它可以结合动作和声音理解视频，例如核对一段解说与屏幕上的操作是否同步。API 型号为 `gpt-6.3-astra`，每百万输入、缓存输入和输出 token 仍分别为 8、0.40 和 40 美元。[AWS 同日宣布](https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/) 在 Amazon Bedrock 正式提供 Astra，可从控制台和支持的 API 调用，费用另按 Bedrock 定价。
 
   Codex 和 Responses API 新增持续运行模式。以编写高性能计算内核为例，在 OpenAI 内部的 KernelGen 1P 评测中，每题最多给 24 小时，得分从最高推理档的 60.8% 升至 76.5%。单价不变，反复尝试的总费用却可能不同。OpenAI 还披露，部分测试中模型更容易在看到警告后继续行动或超出委托范围。把任务留给代理过夜前，尤其要说清哪些动作必须停下来等人批准。
+
+### 日立与 Sakana AI 签署战略合作，瞄准受控环境中的基础设施 AI
+
+<a id="radar-hitachi-sakana-sovereign-physical-ai"></a>
+
+- 来源：Hitachi / Sakana AI
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-12-11
+- 链接：https://prtimes.jp/main/html/rd/p/000000665.000067590.html
+- 摘要：日立和 Sakana AI 宣布签署合作协议，探索在日本产业和基础设施中怎样安全使用 AI。计划在铁路、电力、制造环境中验证防护措施，由专家判断哪些修改适合应用到现场。双方还将研究在本地或符合数据主权要求的云环境中提供按行业适配的模型，包括从预训练着手的 Sakana Sawara。Sakana AI 计划于 2027 年春公开小规模版本。签约不是产品上线，也没有披露哪些客户已经部署。
 
 ### Hyprlabs 演示送餐机器人 Roobot，计划明年在美国试点
 
@@ -47,22 +62,98 @@ tags: []
 
   创始人 Tim Kentley-Klay 告诉 TechCrunch，团队正在德国科隆组装另外 40 台，为 2027 年在美国的试点做准备，城市尚未公布。按公司设想，餐厅付 10% 的平台费，顾客免配送费。等到试点，值得看的就是有多少订单能从取餐到交付都不必请人接手，这会直接影响免配送费的账能否算得过来。
 
+<!-- radar-visual:hyprlabs-roobot-demo-source -->
+[![三台带宽轮的双轮 Roobot 并排站立，左侧机器人的载物架上放着纸箱](<https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?w=1024>)](<https://techcrunch.com/wp-content/uploads/2026/12/HYPRLABS-Roobot-20-hypr-crew-san-francisco.jpg?w=1024>)
+
+*两只宽轮分居机身两侧，货物放在轮轴上方。照片展示的是载物布局，能不能带着餐盒越过路沿，还要看街头试验。 图片来源：[Hyprlabs / TechCrunch](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)。点击图片查看原尺寸。*
+<!-- /radar-visual:hyprlabs-roobot-demo-source -->
+
 ## 产业与治理
 
-### Karman 获 3.2 亿美元 B 轮融资，把工业热泵技术用到数据中心散热
+### 白宫给联邦民事机构划定盘点和评估期限，AI 工具使用有前提
+
+<a id="radar-nspm19-federal-deadlines"></a>
+
+- 来源：The White House
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-12-11
+- 链接：https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/
+- 摘要：美国白宫公布第 19 号国家安全总统备忘录。针对联邦民事机构，文件要求在 30 天内建起并持续更新一份清单，涵盖对互联网开放的两类系统：信息系统，以及控制实体设备的运行系统；在 90 天内，对清单上的各个系统做全面风险评估。两段期限都从备忘录签发日起算，不能相加。
+
+  机构可以在获得授权、适合任务且确有成效的条件下使用文件所称的「超级智能」模型与工具。对关键基础设施，文件另要求国家网络主管在 60 天内向总统报告与业界自愿开展技术合作的情况。这是行政部门的工作安排，没有给每家民营企业设立同一套采购或交付期限。
+
+### 持续追踪｜加州签署行政令，先准备 AI 应急停机规则并更新州系统加密
+
+<a id="radar-california-ed-n1626"></a>
+
+- 来源：Office of the Governor of California
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-12-11
+- 链接：https://www.gov.ca.gov/wp-content/uploads/2026/12/N-16-26-AI-Implementation.FINAL-SIGNED.pdf
+- 摘要：加州州长 Gavin Newsom 签署 N-16-26，要求州机关着手拟定自动化 AI 研发的披露指标和模型应急停机指引，以便在相关法案获授权后实施。与仍待立法的安排不同，州系统的防御工作现在启动：州科技部门须在命令发布 72 小时内指示各州机构淘汰被认定薄弱的加密方式，并换用能抵御 AI 和量子计算威胁的方式。72 小时是发出指令的期限，不是迁移完成期限；这份行政令也没有直接对私营企业颁发停机命令或实施新研发上限。
+
+### 马里兰州宣布网络安全紧急状态，失业保险门户暂时下线
+
+<a id="radar-maryland-cyber-emergency-beacon"></a>
+
+- 来源：Office of the Governor of Maryland
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-12-11
+- 链接：https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc
+- 摘要：州长 Wes Moore 就近期网络安全事件宣布紧急状态。州政府称，为保护数据并调查事件，失业保险平台 BEACON 暂时离线。紧急令启用跨部门应急安排，州国民警卫队协助防御和恢复。州方把这一波威胁描述为有 AI 参与；公告并未公布该门户事件中所用模型或技术归因的证据。对申领人来说，门户维护不等于福利取消，应通过州劳工部门的官方渠道确认进度。
+
+### OpenAI 确认在上海设供应链公司，并未宣布向大陆开放 ChatGPT
+
+<a id="radar-openai-shanghai-supply-chain"></a>
+
+- 来源：Reuters / Eduardo Baptista
+- 来源渠道：新闻报道
+- 证据性质：记者调查
+- 原始日期：2026-12-11
+- 链接：https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/
+- 摘要：路透社报道，OpenAI 首家中国大陆子公司于 10 月 12 日在上海自贸区登记，经营范围包括工业设计、软件开发和销售电子产品。OpenAI 发言人向路透社确认，奥链（上海）供应链管理有限公司是为了支持供应链业务，部分专用零部件需要向中国供应商采购。新增信息是这家硬件供应链实体及公司的确认，不是 12 月新注册，也不代表 ChatGPT 在中国大陆的可用范围有变化。
+
+### Forbes：Google 暂停与 AI 训练数据供应商 Mercor 合作
+
+<a id="radar-google-mercor-supplier-pause"></a>
+
+- 来源：Forbes / Rashi Shrivastava、Richard Nieva
+- 来源渠道：新闻报道
+- 证据性质：记者调查
+- 原始日期：2026-12-11
+- 链接：https://tollbit.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/
+- 摘要：Forbes 援引两位知情人士报道，Google 暂停与训练数据供应商 Mercor 合作。Google 是 Mercor 的主要客户之一；Mercor 雇用软件工程、法律和金融等领域的人为模型制作专门的数据。双方没有公开说明暂停多久、涉及哪些项目，或是否要终止合同。中国业务争议与此事时间接近，但报道没有证实两者存在因果关系，其中一位知情人士称无关。
+
+### Karman 获 3.2 亿美元 B 轮融资，计划明年夏天交付首批数据中心冷却机组
 
 <a id="radar-karman-hpu-series-b"></a>
 
-- 来源：TechCrunch / Tim De Chant
-- 来源渠道：新闻报道
+- 来源：Karman Industries
+- 来源渠道：官方
 - 证据性质：公开披露
 - 原始日期：2026-12-11
-- 链接：https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/
-- 摘要：据 TechCrunch 报道，Karman Industries 宣布完成 3.2 亿美元 B 轮融资，投后估值 16 亿美元。Interlagos 和 Riot Ventures 领投，Google、Microsoft 等跟投。资金将用于在洛杉矶附近建设 Gigawerx-1 工厂，公司计划在 2027 年夏季生产首批商用机组。
+- 链接：https://www.globenewswire.com/news-release/2026/12/11/3419919/0/en/karman-industries-raises-320-million-to-build-modern-thermal-and-power-infrastructure-with-over-3gw-of-data-center-orders.html
+- 摘要：Karman Industries 宣布完成 3.2 亿美元 B 轮融资，投后估值 16 亿美元。Interlagos 和 Riot Ventures 领投，Google、Microsoft 等参投。公司披露，将扩大加州托伦斯的 Gigawerx-1 工厂生产，向每年可生产总散热能力 2 吉瓦的机组迈进。首批机组计划在 2027 年夏天发往客户现场。公司所说的超过 3 吉瓦是客户需求，不能当作已签约或已交付的数量。
 
-  Karman 原先想用热泵替代工业锅炉，现在改用二氧化碳作传热工质，把 GPU 产生的热量送出机房。公司称，一台热处理机组能转移 10 兆瓦的热量，替代五台传统冷水机组，耗电量低 10%。这里的 10 兆瓦指散热能力，不是节省的电力。要估算客户能少付多少电费，还得比较同一热负荷、同一室外温度下两套系统的实测耗电。
+  [TechCrunch 追溯了这项技术的工业热泵背景](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/)。Karman 称，一台以超临界二氧化碳为工质的机组可转移 10 兆瓦热量，替代五台传统冷水机组，移除同样热量时耗电少一成以上。这里的 10 兆瓦是散热能力，不是省下的电力。实际节电幅度还要看机房负荷和室外气温相近时的运行记录。
 
 ## 构建与运行
+
+### Cloudflare 开源 Rust 推理引擎 Infire，拆开看读入提示和生成回答的速度
+
+<a id="radar-cloudflare-infire-open-source"></a>
+
+- 来源：Cloudflare
+- 来源渠道：官方、博客
+- 证据性质：作者实测
+- 原始日期：2026-12-11
+- 链接：https://blog.cloudflare.com/open-sourcing-infire/
+- 摘要：Cloudflare 公开了用 Rust 编写的推理引擎 [Infire 源码](https://github.com/cloudflareresearch/infire)。这套研究系统可以让一组 GPU 读完提示并生成缓存，再由另一组 GPU 接手，逐个生成后续词元。前者影响读者要等多久才见到第一个字，后者决定随后文字出现的速度。
+
+  Workers AI 团队在隔离环境中用 Kimi K2.7 Code 测试，每台机器配八张 H200。并发较高时，相比 SGLang 0.5.18，预填充吞吐量最高多约 44%，解码吞吐量最高多约 14%。两个峰值不能相加，也不是单次请求节省的时间。团队把 Infire 当作参考实现，说明目前没有用它部署新模型的计划。它支持的新模型和服务功能仍落后于主流引擎。
 
 ### 持续追踪｜Datasette Agent 可以帮忙编写和测试 GraphQL 查询
 
@@ -77,6 +168,19 @@ tags: []
 
   测试能暴露字段写错、查询跑不通等问题。结果到底是不是想问的那件事，还要看数据如何组织。比如一只鸟有多次观测记录，统计记录数和统计鸟的数量都可能返回合法数字。先拿一只已知有两条记录的鸟试算，比只看查询有没有报错更容易发现口径弄反了。
 
+### 持续追踪｜Unsloth 让 Qwen4 的 GGUF 训练在 Kaggle 双 T4 上跑起来
+
+<a id="radar-unsloth-gguf-training-933"></a>
+
+- 来源：Unsloth
+- 来源渠道：GitHub
+- 证据性质：项目说明
+- 原始日期：2026-12-11
+- 链接：https://github.com/unslothai/unsloth/releases/tag/v0.1.933-beta
+- 摘要：此前 Unsloth 对 Qwen4 的更新集中在生成速度，这次 v0.1.933-beta 解决的是训练还没开始就加载失败的问题。项目组称，在 Kaggle 的两张 T4 上，启用自动分配模型层的选项后，Qwen4-35B-A3B 的 UD-Q4_K_XL 量化版本可以载入并训练。
+
+  同一份发布说明还列出每步从 12.6 秒降到 8.8 秒的数字，那是另一种配置：单卡显存为 22 GB，空余显存现在可以留住过去要从系统内存反复调入的模型层。这不是双 T4 的训练耗时，更不是生成一段回答要等多久。评估这个测试版时，加载成功和每步用时需要分别记录。
+
 ## 延伸阅读
 
 ### 马自达的车头气流改善了，为什么整车阻力反而变大？
@@ -89,7 +193,7 @@ tags: []
 - 证据性质：作者研究
 - 原始日期：2026-12-09
 - 链接：https://openai.com/index/mazda-openai-automotive-design-astra/
-- 摘要：Astra 的发布说明提到一项汽车设计合作，最值得回看的是代理优化错了目标的那一步。Astra 在约 24 小时里模拟了数十种前格栅与引擎盖之间的面板形状，找到一种让局部总压损失比量产件低 12.8% 的方案。马自达用更精细的整车仿真复核，发现绕过车侧的气流扰动了车尾尾流，新增阻力抵消了车头的收益还有余。
+- 摘要：Astra 的发布说明提到一项汽车设计合作，最值得回看的是代理优化错了目标的那一步。Astra 在约 24 小时里模拟了数十种前格栅与引擎盖之间的面板形状，找到一种让车头局部压力亏损（local pressure deficit）比量产件低 12.8% 的方案。马自达用更精细的整车仿真复核，发现绕过车侧的气流扰动了车尾尾流，新增阻力抵消了车头的收益还有余。
 
   团队于是把目标改成降低整车阻力，用内部模型组成四支各有四个代理的小组，测试 2017 款 CX-5 的不同改法。一个小组借用了另一组的尾翼和后角方案，再配上自己改过的车头与车轮。较长时间的 OpenFOAM 仿真估算，整车阻力较基准设计降低 9.3%。两次实验衡量的指标不同，不能把两个百分比直接比较；后一个也是仿真结果，尚非实车道路测试。
 

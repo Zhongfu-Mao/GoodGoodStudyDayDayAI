@@ -5,22 +5,47 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
-audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-11.ja.mp3
-audioDuration: 1406
-audioSize: 11250251
-audioNotice: 本号の音声は、確定した日本語原稿をもとにNotebookLMで生成しました。
+plainSummary: "AnthropicはAIによる研究開発自動化のリスク評価を「不確実」に変更。英国は任意の安全実務案を3本公表。Claude Duetは待機リストを廃止し、日本の対象アカウントにも提供。"
 coverImage: /images/radar/daily-ai-radar-2026-12-11.ja-infographic.webp
-plainSummary: "米報道によると、NVIDIAはクラウド向け機器の所有権を保持する案を提示。Metaは豪州の小規模事業者向けにMuseを提供。GoogleはSynthIDを更新し、画像検証APIは引き続き申請制。"
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-11.ja-56e9e2ac5d2083081d630d0490be384f3b4436a7b300e3e8b60554aa038a7214.mp3
+audioDuration: 1251
+audioSize: 10011838
+audioNotice: 音声は本号の日本語本文をもとにNotebookLMが生成しました。
+draft: false
 tags: []
 ---
 
+対象期間：2026-12-10 12:00〜2026-12-11 12:00（日本時間。開始時刻は含まず、終了時刻は含む）。
+
 ## 今日の重要な変化
 
-- [NVIDIAはクラウド事業者に供給するシステムの所有権を保持し、最終利用者の開示を求め、納入後も利用状況を確認する計画だとTechCrunchが報じた。](#radar-nvidia-compliance-plan)
-- [Metaが豪州の小規模事業者向けにMuseを提供し、Xeroなどと連携。投稿・送信・支出には引き続き利用者の承認が要る。](#radar-meta-muse-business-australia)
-- [SynthID Detectorが透かしと来歴情報を一度に確認。クラウドの検証APIは承認されたプロジェクト向けで、画像に限られる。](#radar-google-synthid-verify)
+- [Claude Duetが待機リストを廃止。日本で契約料を支払うPro、Max、Ultraと、管理者が有効にしたTeamが対象だ。](#radar-claude-duet-waitlist-ended)
+- [Anthropicは、モデルの挙動が意図から外れる破局的リスクを引き続き「低い」とし、研究開発の自動化リスクを「不確実」に変更した。](#radar-anthropic-risk-report-updates)
+- [英国が任意の実務案を3本公表。監視、研究開発の進捗開示、独立審査を訓練や社内利用の段階にも取り入れる案だ。](#radar-aisi-voluntary-frontier-practices)
 
 ## 産業とガバナンス
+
+### Anthropic、内部モデルのリスク評価2項目を更新。次の最先端モデルの事前学習は引き続き1月へ
+
+<a id="radar-anthropic-risk-report-updates"></a>
+
+- 出典：Anthropic
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-12-10
+- リンク：https://www.anthropic.com/news/risk-report-updates
+- 要約：Anthropicは社内モデルModel 7の評価を踏まえ、破局的リスクの評価を2項目で見直した。モデルの挙動が意図から外れるリスクは引き続き「低い」が、8月より上がったという。AIによる研究開発の自動化リスクは「低い」から「不確実」に変更した。「中」や「高」と判定したわけではない。最も高性能なモデルの重みを十分に保護できるという確信が持てないことが理由の一つで、AIだけで次世代モデルの開発全体を完遂できたわけでもない。既報の通り、重みの保護とアラインメント対策の強化のため、次の最先端モデルの事前学習は2027年1月に延期する。Model 7の公開日ではなく、小規模実験や既存の基盤モデルの事後学習は続ける。
+
+### 英AI安全保障研究所が任意の実務案3本、訓練や社内利用にも事前審査を提案
+
+<a id="radar-aisi-voluntary-frontier-practices"></a>
+
+- 出典：UK AI Security Institute
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-12-10
+- リンク：https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices
+- 要約：英国AI安全保障研究所（AISI）は任意の実務指針案を3本公表した。高リスクな社内利用で異常を発見して止められるかを検証すること、研究開発をAIでどこまで自動化しているか比較できる指標で報告すること、大規模な訓練や新たな社内導入の前にリスクを文書化し、独立した確認を経て承認責任者を明記することだ。外部の確認を、公表直前のモデル評価に限らないのがポイントだ。[英国政府](https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice)の説明では、議論のための案に新たな法的義務はなく、守っても安全性の認証にはならない。
 
 ### 続報｜NVIDIA、クラウド向けシステムの所有権を保持し最終利用者を確認する方針
 
@@ -35,6 +60,17 @@ tags: []
 
   [委員長の声明](https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/)は非公開公聴会の開催と未解明の点が残ることを確認しているが、計画の詳細は確認していない。実施時期や対象契約は報道で示されておらず、全面導入済みという話でも、新しい輸出規則や対中輸出許可でもない。
 
+### DeepSeek、約2,500億ドルの想定評価額で上海上場を検討とロイター
+
+<a id="radar-deepseek-ipo-exploration"></a>
+
+- 出典：Reuters
+- 情報経路：報道
+- エビデンス区分：取材調査
+- 初出日：2026-12-10
+- リンク：https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/
+- 要約：ロイターは関係者2人の話として、DeepSeekがIPO時の企業価値を約2,500億ドルとする目標を社内で話し合い、2027年2月6日までに上海の科創板へ上場申請書類を出すことを目指していると報じた。これは調達額ではない。評価額も日程も未確定で、会社は取材に回答していない。次に確認すべきは企業の開示か取引所の受理記録であり、申請済み、承認済み、調達済みとはいえない。
+
 ### Conductが1億ドルを調達、企業の既存システムの変更分析に注力
 
 <a id="radar-conduct-series-b"></a>
@@ -47,6 +83,17 @@ tags: []
 - 要約：ConductはシリーズBで1億ドルを調達した。調達後の評価額は13億5,000万ドル。ICONIQが主導し、既存投資家のIndex VenturesとCreandumも参加した。同社が狙うのは、ERPやCRMの変更でコードを書く前に必要な工程だ。コードや業務プロセスから既存の処理と変更の影響範囲を調べ、手作業での調査を減らした上で、担当チームが設計・テスト・承認を進める。Rio TintoやContinentalの活用例は同社による紹介で、同じ効果が他社でも出るとは限らない。調達額も評価額も売上高ではない。
 
 ## プロダクトと実際の導入
+
+### Claude Duet、待機リストを廃止。日本で課金している対象アカウントでも利用可能に
+
+<a id="radar-claude-duet-waitlist-ended"></a>
+
+- 出典：Anthropic / Claude
+- 情報経路：公式
+- エビデンス区分：公式発表
+- 初出日：2026-12-10
+- リンク：https://claude.com/changelog/claude-duet-out-of-research-preview
+- 要約：Anthropicは先回りして作業を進めるClaude Duetの研究プレビューを終了し、150以上の国と地域でPro、Max、Ultra、Teamに待機リストなしで提供する。[公式サポート](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)によれば、判定は契約の請求先の国・地域に基づき、日本は対象に含まれる。英国、欧州経済領域、スイスは対象外だ。Teamは12月17日に既定で有効となり、管理者は前倒しで有効にしたり無効のままにしたりできる。許可されたメールやカレンダーを使って作業に取り掛かれるが、承認がすべて不要になるわけではない。同社はメール送信や支払いなど重要な操作の前に確認する設計で、予定済みの作業はバックグラウンドで実行できると説明する。
 
 ### Meta、豪州の小規模事業者向けにMuseを提供し連携先を拡大
 
@@ -102,6 +149,19 @@ tags: []
 - リンク：https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/
 - 要約：Googleは既存のSearch Liveに、音声での会話に合わせて画面の情報を更新する機能をGemini 4 Liveで追加した。手順や選択肢の比較を見ながら会話でき、関連ページも開ける。Googleが案内する手順は、AndroidまたはiOSのGoogleアプリでLiveアイコンを押して動画を有効にするもの。同社は世界で利用できると説明しているが、地域・言語・アカウント別の条件までは示していない。
 
+### Geminiの文字起こし、リアルタイム用と長時間録音用で異なる話者識別の条件
+
+<a id="radar-gemini-transcribe-split"></a>
+
+- 出典：Google
+- 情報経路：公式
+- エビデンス区分：公式発表
+- 初出日：2026-12-10
+- リンク：https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/
+- 要約：Googleは開発者向けに2種類の音声認識モデルをGoogle AI StudioとGemini APIで公開した。会話をその場で文字にするGemini Transcribe Live 1は88言語に対応し、雑音の混じる8kHzの電話音声に力を入れた。録音用のGemini Transcribe 1は93言語に対応し、最長8時間の音声に単語ごとの時刻を付けられる。どちらにも1回に最大1,000語の専門用語を指定できる。
+
+  2時間の座談会なら、発言を聞き直す際に単語ごとの時刻が役立つ。ただし、誰の発言かは別に確認がいる。Googleが最大8人を聞き分けられるとしているのは、録音用モデルで15分未満の音声を処理する場合だ。会議全体で同じ精度が出るとは限らない。
+
 ## 能力とエビデンス
 
 ### Ai2が次期Olmoの初期結果を公開、TPUでの事前学習と専門家の選び方を説明
@@ -129,6 +189,17 @@ tags: []
 - 要約：OpenAIとLigo Biosciencesが発表したCryoAnalysisBenchは、クライオ電子顕微鏡の生データから密度マップを再構成する課題や、与えられたマップとタンパク質配列から原子モデルを作る課題など、計100課題を収録する。研究チームは外部ネットワークから隔離したCodex環境でGPT-6.2 Astraを評価し、RELIONやCootなどの専用ソフトウェアを利用できる条件とできない条件を比較した。専用ソフトなしでも、計算ツール全般を使わない実験ではない。
 
   専門家が作成した構造に近づいたのは主に比較的容易な複合体で、初期の判断ミスが後工程に響く例もあったと著者は報告する。ベンチマーク上での初期結果であり、100課題すべてをクリアしたわけでも、臨床で検証されたわけでも、専門家を代替できるという結果でもない。
+
+### Qwen-SVGの研究デモ、映像・字幕・音声を編集可能な一つのSVGで表現
+
+<a id="radar-qwen-svg-media-as-code"></a>
+
+- 出典：Qwen / Qwen-Image Team
+- 情報経路：公式
+- エビデンス区分：著者の研究
+- 初出日：2026-12-10
+- リンク：https://github.com/QwenLM/Qwen-SVG
+- 要約：QwenチームはQwen-SVGの技術報告とサンプルを公開した。描画、動き、字幕、音声を一つのSVGにまとめ、描画・編集できるようにする研究だ。音声は圧縮した係数を埋め込み、ブラウザー側のスクリプトで復元する。字幕や描画対象、動き出す時刻は、動画全体を生成し直さずにソースを書き換えられる。公開されたのは内容を確認できるサンプルと研究の説明で、初回公開のリポジトリには自分で生成を実行するためのモデル重みや推論コードはない。汎用動画生成APIの提供開始とは異なる。
 
 ### QVAC、端末で動く欧州言語向け音声認識モデルを2種類公開
 

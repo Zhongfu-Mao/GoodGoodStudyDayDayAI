@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "date": "2026-12-02",
+  "visuals": [
+    {
+      "id": "dr-anything-environment",
+      "sourceUrl": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "originalImageUrl": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/yxcwV102u-L9aGm0FXy6G.png",
+      "asset": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/yxcwV102u-L9aGm0FXy6G.png",
+      "credit": "Ai2 / DR Tulu 2",
+      "review": "accepted",
+      "zh": {
+        "heading": "DR Tulu 2 用模拟检索环境训练研究助手",
+        "alt": "DR-Anything从水豚问题种子出发，经搜集事实、编写问题和评分项、扩展网页集，组成三部分本地训练环境",
+        "caption": "顺着四步箭头看：先搜集证据，再写问题和评分项，最后加入可能分散注意力的检索页；底部的文档集、BM25检索器、题目与验证器共同构成训练环境。35次搜索、20个评分项等数字只属于这一个水豚示例，不是所有任务的固定配置。"
+      },
+      "ja": {
+        "heading": "DR Tulu 2は模擬検索環境で調査エージェントを訓練",
+        "alt": "カピバラの問いを種に、事実収集、設問と採点項目の作成、ページ拡張を経て三要素のローカル学習環境を作るDR-Anything",
+        "caption": "四段階の矢印をたどると、証拠収集、設問と採点項目の作成、紛らわしい検索ページの追加へ進みます。下段の文書群、BM25検索器、設問と検証器が学習環境を構成します。35回の検索や20項目の採点基準は、このカピバラの例だけの数値です。"
+      }
+    },
+    {
+      "id": "llm-filename-layers",
+      "sourceUrl": "https://blog.dailydoseofds.com/p/how-to-actually-read-an-llms-name",
+      "originalImageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/e524de5c-d5e7-48ed-a426-f25050f44fc1_1500x760.png",
+      "asset": "https://substack-post-media.s3.amazonaws.com/public/images/e524de5c-d5e7-48ed-a426-f25050f44fc1_1500x760.png",
+      "credit": "Daily Dose of Data Science",
+      "review": "accepted",
+      "zh": {
+        "heading": "模型文件名里的总参数、激活参数和量化精度，分别管什么？",
+        "alt": "Qwen示例文件名以蓝色标出模型、紫色标出UD-Q4_K_M权重编码、棕色标出GGUF文件格式",
+        "caption": "三条括号分别回答“哪个模型”“权重怎样存储”“哪个文件格式”。同一模型可以有多种文件体积；GGUF不是量化精度，Q4也不等于所有权重恰好四比特，更不能仅凭文件体积估计运行所需总内存。"
+      },
+      "ja": {
+        "heading": "モデル名にある総パラメータ数、使用数、量子化形式は何を表すか",
+        "alt": "Qwenの例でモデルを青、UD-Q4_K_Mの重み表現を紫、GGUF形式を茶色で区切ったファイル名の図",
+        "caption": "三つの括弧は「どのモデルか」「重みをどう保存するか」「どのファイル形式か」を分けています。同じモデルにも複数のファイル容量があります。GGUFは量子化精度ではなく、Q4も全重みが厳密に4ビットという意味ではありません。ファイル容量だけでは実行時の総メモリを見積もれません。"
+      }
+    },
+    {
+      "id": "pinterest-online-student",
+      "sourceUrl": "https://blog.bytebytego.com/p/how-pinterest-built-llm-powered-search",
+      "originalImageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/e65844f3-bf2a-495b-b2db-80971c5b0728_2662x1408.png",
+      "asset": "https://substack-post-media.s3.amazonaws.com/public/images/e65844f3-bf2a-495b-b2db-80971c5b0728_2662x1408.png",
+      "credit": "ByteByteGo / Pinterest",
+      "review": "accepted",
+      "zh": {
+        "heading": "Pinterest 怎样把大模型的判断交给低延迟的搜索服务",
+        "alt": "Pin特征、查询特征和文本匹配统计进入嵌入层与MLP，输出五级相关性，并与离线LLM教师预测计算损失",
+        "caption": "从下往上看，在线学生把Pin、查询和二者匹配特征合成五级相关性分；右侧教师提供训练目标，交叉熵连接的是训练中的两组分布。它不表示每次在线搜索都调用大模型，也不是2026年新上线系统的测量图。"
+      },
+      "ja": {
+        "heading": "Pinterestは大きなモデルの判断を検索の応答にどう生かしたか",
+        "alt": "Pin、検索語、テキスト一致の特徴を埋め込み層とMLPへ入れ、五段階の関連度を教師LLMの予測に合わせる図",
+        "caption": "下から上へ、オンラインの生徒モデルがPin、検索語、両者の一致特徴から五段階の関連度を出します。右の教師は学習目標を提供し、交差エントロピーは学習時の二つの分布を結びます。検索のたびにLLMを呼ぶ図でも、2026年に新規導入したシステムの測定図でもありません。"
+      }
+    }
+  ]
+}

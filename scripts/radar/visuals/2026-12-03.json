@@ -1,8 +1,25 @@
 {
   "version": 1,
   "date": "2026-12-03",
-  "exception": "正文采用两张研究原图，分别展示日语客服把 Q 写成 9 的工单和 MolmoWeb 2 在各训练阶段的拒绝率。政策、财报与产品新闻直接链接原始公告。",
   "visuals": [
+    {
+      "id": "gemini-4-live-first-audio-benchmark",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "originalImageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__AA.height-605.format-webp.webp",
+      "asset": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__AA.height-605.format-webp.webp",
+      "credit": "Google / The Keyword",
+      "review": "accepted",
+      "zh": {
+        "heading": "Gemini 4 Live 会先回应再办事，实时翻译支持 70 多种语言",
+        "alt": "在 Big Bench Audio 上测到首段声音所用时间。Gemini 4 Live（高）为 0.39 秒，Gemini 3.8 Live 为 1.18 秒。",
+        "caption": "先比较两根蓝柱：图上量的是模型多久开始发出第一段声音，不是它多久说完，也不是打开业务应用后的端到端延迟。"
+      },
+      "ja": {
+        "heading": "Gemini 4 Live、処理の完了を待たずに応答。音声翻訳は70以上の言語に対応",
+        "alt": "Big Bench Audio における最初の音声までの時間。Gemini 4 Live（高）は0.39秒、Gemini 3.8 Live は1.18秒。",
+        "caption": "青い棒を比べると、モデルが最初の音声を返すまでの違いが分かります。発話全体にかかる時間や、実際の業務アプリの総遅延を示すものではありません。"
+      }
+    },
     {
       "id": "molmoweb2-refusal-stages",
       "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",

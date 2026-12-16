@@ -5,11 +5,11 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
+plainSummary: "NVIDIAが四半期報告書の提出を延期し、SpaceXがGPU機器のリース条件を開示。TSMCはアリゾナ州で先端半導体の第5工場を起工した。YouTubeが音楽の収益分配を見直した。AmazonはロボットへのFAR-1の導入状況を、OpenAIは4次元球面に関する原稿6本を公表した。"
 coverImage: /images/radar/daily-ai-radar-2026-12-05.ja-infographic.webp
-audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-05.ja.mp3
-audioDuration: 1334
-audioSize: 10675139
-plainSummary: "NVIDIAが四半期報告書の提出延期と財務報告の内部統制の重大な不備を公表し、SpaceXはGPU機器の購入上限とリースの支払い条件を開示した。TSMCはアリゾナ州で第5工場を起工し、米国への総投資計画は2,650億ドルを維持した。"
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-05.ja-8c6f5ebbb5cf2d93a4290bf2933dd80da34f7d28bfbec142db7b7ec6e8c6983c.mp3
+audioDuration: 999
+audioSize: 7992259
 audioNotice: 音声は本号の日本語本文をもとにNotebookLMが生成しました。
 draft: false
 tags: []
@@ -21,7 +21,7 @@ tags: []
 
 - [NVIDIAが四半期報告書の提出を延期。利益相反に関わる情報が財務報告の担当者に適時に届かず、一部の内部通報の処理結果も該当する責任者に報告されていなかった。](#radar-nvidia-nt-10q)
 - [SpaceXがGPU機器のリース契約を開示。貸し手が段階的に購入する機器の総額は最大約513億ドルで、SpaceXは各回に応じて賃料を支払う。](#radar-spacex-gpu-lease)
-- [TSMCがアリゾナ州で先端半導体の第5工場を起工。米国への総投資計画は2,650億ドルを維持する。](#radar-tsmc-arizona)
+- [YouTubeが全てをAIで生成した曲を音楽サブスクの収益分配から順次外す。歌声の模倣を検出する仕組みに参加した歌手は、削除を申請するかどうかを自分で決める。](#radar-youtube-music-ai-payouts)
 
 ## 産業とガバナンス
 
@@ -45,7 +45,7 @@ tags: []
 - エビデンス区分：公表資料
 - 初出日：2026-12-04
 - リンク：https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm
-- 要約：SpaceXは12月4日のSEC提出書類で、12月1日にデータセンター向けGPUと関連機器のリース基本契約を結んだと明らかにした。Apollo Global Managementの関連会社が管理する事業体が機器を順次取得し、SpaceXに貸し出す。機器の購入総額は最大約513億ドル。SpaceXは各回の取得前に機器代の15%を初回賃料として支払い、その後は各回とも約5年のリース期間にわたり、元本と利息を四半期ごとに支払う。全量取得した場合、融資元本相当額は約436億ドルとなる見込みだ。提出書類に最低購入額や引き渡し済みの数量の記載はない。
+- 要約：SpaceXは12月4日のSEC提出書類で、12月1日にデータセンター向けGPUと関連機器のリース基本契約を結んだと明らかにした。10月26日時点で公表していたのは、契約を締結するという確約だった。Apollo Global Managementの関連会社が管理する事業体が機器を順次取得し、SpaceXに貸し出す。機器の購入総額は最大約513億ドル。SpaceXは各回の取得前に機器代の15%を初回賃料として支払い、その後は各回とも約5年のリース期間にわたり、元本と利息を四半期ごとに支払う。全量取得した場合、融資元本相当額は約436億ドルとなる見込みで、別に利息がかかる。契約期間中の加重平均金利は約8.28%だ。提出書類に最低購入額や引き渡し済みの数量の記載はない。
 
 ### TSMC、アリゾナ州で先端半導体の第5工場を起工、フェニックス南キャンパスの計画を公表
 
@@ -64,6 +64,19 @@ tags: []
 
 *ホワイトハウスが当日に公開した動画のプレビューでは、トランプ大統領と魏哲家会長がシャベルを手にしています。TSMCがアリゾナ州で建設する5棟目の先端半導体工場の起工式で、奥には作業員と建設機械が写っています。 画像出典：[The White House / 2026-12-04 video still](https://www.whitehouse.gov/videos/president-trump-participates-in-a-groundbreaking-ceremony-at-tsmc-in-phoenix-az/)。画像をクリックすると原寸で表示します。*
 <!-- /radar-visual:tsmc-arizona-fab-five-groundbreaking -->
+
+### YouTube、全てをAIで生成した楽曲を音楽サブスクの収益分配から順次除外
+
+<a id="radar-youtube-music-ai-payouts"></a>
+
+- 出典：YouTube
+- 情報経路：公式
+- エビデンス区分：公式発表
+- 初出日：2026-12-04
+- リンク：https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/
+- 要約：YouTubeは楽曲の収益分配と表示に異なる基準を設けた。全てをAIで生成した曲は、音楽サブスクリプションの収益分配から順次外す。一方、制作にAIが大きく関わった曲にはYouTubeとYouTube Musicでラベルを付ける。ラベルだけでは、分配の対象外かどうかは分からない。
+
+アーティストや代理人は、歌声の模倣を検出する仕組みにも参加できる。本人の声に似せたAIコンテンツが見つかっても、自動的に削除されるわけではない。削除を申請するかどうかはアーティストが決める。
 
 ### 米教育省、学校でのAIによる差別を防ぐための2024年の指針を撤回
 
@@ -120,7 +133,31 @@ tags: []
 - リンク：https://www.prnewswire.com/news-releases/cheetah-mobile-announces-third-quarter-2026-unaudited-consolidated-financial-results-302957598.html
 - 要約：Cheetah Mobileが発表した未監査の第3四半期決算では、「ロボティクスその他」の売上高は前年同期比48.3%増の6,220万人民元、調整後営業損失は縮小して2,390万人民元だった。同社によると、ロボットの販売台数が伸びたほか、前年同期比の増収には軽量ロボットアームメーカーUFACTORYの買収による寄与も含まれる。AI単体の売上高でも、既存事業だけによる増収でもない。グループの株主帰属純利益は6,340万人民元だったが、利益改善の主因は投資先の株式売却益で、ロボット部門の黒字化を示すものではない。
 
+## プロダクトと実際の導入
+
+### AmazonがFAR-1の導入状況を公表、約500台のロボットが現場で使用
+
+<a id="radar-amazon-far-one-production"></a>
+
+- 出典：Amazon Frontier AI & Robotics
+- 情報経路：ブログ
+- エビデンス区分：公式発表
+- 初出日：2026-12-04
+- リンク：https://far.amazon/blog/far-1-base/
+- 要約：Amazonのロボット研究チームは、620億パラメーターの基盤モデルFAR-1を紹介した。物が積み重なった場所から一つを取り出すには、対象を見分け、周りの物との距離も把握する必要がある。FAR-1は画像、物体ごとに領域を分けたデータ、深度マップ、ロボットの動作を扱える。チームによると、Amazon Roboticsと協力し、現場で稼働する約500台に導入した。物が密集した難しい場面などを学習データに加えている。台数からは、作業のどれだけを自力で完了できたかは分からない。
+
 ## 能力とエビデンス
+
+### OpenAIが4次元球面に関する原稿6本を公開、存在命題にLeanの形式証明を添付
+
+<a id="radar-openai-math-four-spheres"></a>
+
+- 出典：OpenAI
+- 情報経路：GitHub
+- エビデンス区分：著者の研究
+- 初出日：2026-12-04
+- リンク：https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/history.md
+- 要約：滑らかな4次元多様体と標準的な4次元球面との間に、両向きに連続な一対一の対応があるとき、両向きに滑らかな対応も選べるのか。OpenAIは12月4日、この問いに否定的な答えを与える証明案を公表した。原稿6本は二通りの構成法と関連する結果を扱う。チームによると、付属のLeanによる形式証明が扱うのは、標準的な4次元球面と同相だが微分同相ではない滑らかな4次元多様体が存在するという命題だ。[リポジトリの説明](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/README.md)では、名称を明かしていない社内モデルが生成した原稿を研究の一次資料と位置づけている。一つの命題に形式証明が付いたことは、6本すべての論証が独立に検証されたことを意味しない。
 
 ### AnthropicがClaudeの事前学習損失を公表、近い損失でも総合能力のスコアには差
 
@@ -131,7 +168,7 @@ tags: []
 - エビデンス区分：著者の研究
 - 初出日：2026-12-04
 - リンク：https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
-- 要約：Anthropicの主任科学者Jared Kaplan氏が、一部の社内モデルを含むClaudeの事前学習損失の推移を公表した。損失は、モデルがテキストをどれだけうまく予測できるかを表す。Claude 3.5、3.6、3.7 Sonnetの事前学習損失はほぼ同じだったが、同社の総合能力指数（AECI）のスコアは順に130、133、140だった。Kaplan氏は、強化学習で変化する能力も捉えるため、能力試験、実運用の監視、独立評価を組み合わせるよう提案した。各社のデータと尺度は異なるため、図は各社内の傾向を読むためのものだ。
+- 要約：Anthropicは12月4日の発表で、主任科学者のJared Kaplan氏が公開したClaudeの事前学習損失の推移を紹介した。対象には一部の社内モデルも含まれる。損失は、モデルがテキストをどれだけうまく予測できるかを表す。Claude 3.5、3.6、3.7 Sonnetの事前学習損失はほぼ同じだったが、同社の総合能力指数（AECI）のスコアは順に130、133、140だった。事前学習損失だけでは、強化学習による能力の変化を捉えにくい。Kaplan氏は複数の指標を組み合わせ、独立した評価者にも独自の試験を実施してもらうよう提案した。図のAnthropicとOpenAIのデータセットや単位は異なるため、各社の推移を別々に見る必要がある。
 
 <!-- radar-visual:anthropic-openai-pretraining-loss -->
 [![AnthropicとOpenAIの事前学習損失を時系列で示した2枚のグラフ。どちらも長期的に低下している](<https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png>)](<https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png>)
@@ -155,6 +192,43 @@ tags: []
 
 *左の2組を見ると、物体の位置を変えた条件では成功率が元のモデルの27%から39%に、環境を変えた条件では56%から67%になりました。LIBERO-PROでのシミュレーション結果で、チームは最終チェックポイントの選定にもこのベンチマークを使っています。 画像出典：[Multiverse Computing / Ash, Figure 3](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)。画像をクリックすると原寸で表示します。*
 <!-- /radar-visual:ash-libero-pro-scene-changes -->
+
+## 構築と運用
+
+### Chronos-3、切り替え計画を文章で伝えて負荷を予測
+
+<a id="radar-amazon-chronos-three"></a>
+
+- 出典：Amazon Science
+- 情報経路：ブログ、GitHub
+- エビデンス区分：著者の実測
+- 初出日：2026-12-04
+- リンク：https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language
+- 要約：新モデルが受け取るのは、現在のリクエストの約5%を複製したものだけだ。ところが今後24時間で本番の全トラフィックを引き継ぐ。過去の負荷だけを見ると新サービスに必要な容量を過小評価しやすい。Amazonのチームは公開されたクラウドの負荷記録でこの切り替えを模擬した。移行計画を文章で加えると、Chronos-3は旧サービスのCPU需要が徐々にゼロに近づき、新サービスの需要が増えると予測した。実運用の実績ではなく、模擬実験での結果だ。
+
+[プロジェクトのv3.0.0](https://github.com/amazon-science/chronos-forecasting/releases/tag/v3.0.0)では5つのサイズを用意した。テキストによる補足は任意で、数値の時系列だけでも確率予測ができる。
+
+### PaddleOCR-VL-1.8の毎秒4.34ページは、どのような負荷で出た数字か
+
+<a id="radar-paddleocr-vl-eighteen-throughput"></a>
+
+- 出典：PaddleOCR
+- 情報経路：ブログ
+- エビデンス区分：著者の実測
+- 初出日：2026-12-04
+- リンク：https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b
+- 要約：PaddleOCRのチームは、[前日に提供開始を知らせた](https://github.com/PaddlePaddle/PaddleOCR)文書解析モデルについて、同時実行数を変えた測定結果を12月4日の技術記事で公表した。NVIDIA A100（80 GB）1枚を使い、OmniDocBench v1.6のレンダリング済みの1,651ページを処理した。プレフィックスとマルチモーダル前処理のキャッシュを無効にした状態で、同時実行数を16から160に増やすと、全体の処理量は毎秒3.22ページから4.34ページに増えた。大量の文書を処理する際の目安にはなるが、1ページを送った人が何秒待つかは分からない。
+
+### MiniMax、ツールの応答時刻を予測して学習用の計算資源を再配分
+
+<a id="radar-minimax-forge-predictive-rollout"></a>
+
+- 出典：MiniMax
+- 情報経路：ブログ
+- エビデンス区分：著者の実測
+- 初出日：2026-12-04
+- リンク：https://huggingface.co/blog/MiniMaxAI/forge-v2
+- 要約：エージェントがツールの結果を待つ間は、モデルはいったん文章の生成を休む。結果が一斉に返ると、大量の入力を読み込む処理が集中する。MiniMaxは、[M4](../daily-ai-radar-2026-12-04/#radar-minimax-m4)の学習に使ったForge 2.0で、この変動にどう対応したかを説明した。ツールが応答するまでの時間と出力量の予測を5秒ごとに更新し、入力の読み込みと回答生成の間で計算資源を振り分け直すべきかを判断する。チームの測定では、単位時間に完了した一連の試行の数は、配分を固定した場合より51%、負荷が変化してから調整した場合より13%増えた。学習時の処理量の比較で、実際の利用者の待ち時間を測ったものではない。
 
 ## 深掘り
 

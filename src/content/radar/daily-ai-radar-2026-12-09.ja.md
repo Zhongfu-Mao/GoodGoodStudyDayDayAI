@@ -5,13 +5,14 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
-audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-09.ja.mp3
-audioDuration: 1325
-audioSize: 10600533
-audioNotice: 本号の音声は、確定した日本語原稿をもとにNotebookLMで生成しました。
-coverImage: /images/radar/daily-ai-radar-2026-12-09.ja-infographic.webp
-plainSummary: "EUがAWSとAzureを対象に、クラウド初のゲートキーパーを指定した。米国のサーバー対中迂回輸出事件では被告が1人加わった。Googleは部分編集とレイヤー分けができるNano Banana 3を発表した。"
+plainSummary: "EUがAWSとAzureを対象にクラウド初のゲートキーパーを指定。サムスン電子は冷却機器のModexusを約145億ドルで買収する契約を締結。Googleは部分編集とレイヤー分けができるNano Banana 3の提供を始めた。"
 tags: []
+coverImage: /images/radar/daily-ai-radar-2026-12-09.ja-infographic.webp
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-09.ja-473d5ca4e606d18b87c469cc4e12659b907cb2d47b8999099f3a27396afee408.mp3
+audioDuration: 1259
+audioSize: 10070770
+audioNotice: 音声は本号の日本語本文をもとにNotebookLMが生成しました。
+draft: false
 ---
 
 対象期間：2026-12-08 12:00から2026-12-09 12:00まで（日本時間、開始を含まず終了を含む）。
@@ -19,7 +20,7 @@ tags: []
 ## 今日の重要な変化
 
 - [EUがクラウドで初のゲートキーパーを指定。AmazonとMicrosoftは、AWSとAzureを6カ月以内に適用義務に対応させる必要がある。](#radar-dma-cloud)
-- [サーバーの中国向け迂回輸出をめぐり、米検察が追起訴状を公開。新たな被告は1人で、有罪が確定したわけではない。NVIDIAは被告ではない。](#radar-megaspeed-indictment)
+- [サムスン電子がデータセンター冷却機器のModexusを約145億ドルで買収する契約を締結。完了には株主や規制当局の承認が必要だ。](#radar-samsung-modexus-cooling)
 - [Nano Banana 3の提供が始まった。画像の中から変更したい対象を選んだり、平面画像を個別に編集できるレイヤーに分けたりできる。](#radar-nano-banana-3)
 
 ## 産業とガバナンス
@@ -34,6 +35,17 @@ tags: []
 - 初出日：2026-12-08
 - リンク：https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act
 - 要約：欧州委員会はデジタル市場法（DMA）に基づき、クラウド分野で初めてAmazonとMicrosoftをゲートキーパーに正式指定した。対象サービスはそれぞれAWSとAzure。今年6月に示された暫定見解を正式決定に進めたもので、両社には適用される義務を果たすまで6カ月の猶予がある。欧州委は独自技術が他社クラウドへの切り替えを難しくしていると指摘した。調達・運用担当者にとって注目点は今後の具体的な対応で、指定によって料金が下がったり、移行が容易になったりしたわけではない。現行のDMA上の義務がクラウド市場の競争上の問題に対応できるかを調べる別件の調査も続いている。
+
+### サムスン電子、データセンター冷却のModexusを約145億ドルで買収する契約を締結
+
+<a id="radar-samsung-modexus-cooling"></a>
+
+- 出典：Samsung Electronics
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-12-09
+- リンク：https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth
+- 要約：サムスン電子はModexus Solutionsの全株式を取得する契約を結んだ。株式価値は約145億ドル。Modexusは北米の大手クラウド事業者やデータセンターに空冷・液冷機器や冷水装置を供給する。ラックの消費電力が上がると、チップから熱を奪うだけでなく、建物の外へ逃がす設備も重要になる。サムスンは既存の欧州事業と製品群を組み合わせる考えだ。両社の取締役会は承認済みだが、完了には議決権のある発行済み普通株式の3分の2以上を保有するModexus株主の賛成や規制当局の承認などが必要だ。完了は2027年半ばを見込む。
 
 ### 続報｜米検察、サーバーの中国向け迂回輸出事件で追起訴状を公開、被告1人を追加
 
@@ -57,6 +69,39 @@ tags: []
 - リンク：https://claude.com/changelog/cyber-safeguards-cryptanalysis
 - 要約：AnthropicはClaudeの利用ポリシーを改定し、実際のシステムで広く使われる暗号を破る手法の開発・改良や、その安全性を支える数学問題の解決に使うことを禁止した。Opus 5.5、Fable 5.2、Mythos 5.2では対策がすでに稼働し、サイバーセキュリティ用途の利用審査を通ったユーザーにも適用する。これは提供会社の利用ルールで、アプリへの暗号化の追加や暗号実装の不具合調査は引き続き認められる。暗号に近い分野の正当な数学研究まで誤って止める可能性はあるという。
 
+### 英国、単独で動く生成AIに違法コンテンツ対策を求める案で意見募集
+
+<a id="radar-uk-chatbots-consultation"></a>
+
+- 出典：UK Department for Digital, Culture, Media and Sport
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-12-08
+- リンク：https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties
+- 要約：リアルタイムでウェブを検索せず、利用者同士が投稿を共有する機能もないチャットボットは、英国のオンライン安全法の対象から外れる場合がある。政府は該当する生成AIに違法コンテンツ対策を義務付ける案について、技術面の意見募集を始めた。[協議文書](https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties)は文章だけでなく画像、音声、コードの生成も扱う。利用者の代わりに行動するエージェントの扱いを問い、用途を限定した顧客対応ツールには例外を設けることも検討する。締め切りは英国時間2027年1月26日23時59分。対象範囲も義務の内容もまだ確定していない。
+
+### MicrosoftのBrad Smith氏、最もリスクの高い最先端モデルに政府の安全評価を提案
+
+<a id="radar-microsoft-frontier-safety-proposal"></a>
+
+- 出典：Microsoft / Brad Smith
+- 情報経路：公式、ブログ
+- エビデンス区分：見解・推論
+- 初出日：2026-12-08
+- リンク：https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/
+- 要約：Microsoft社長のBrad Smith氏は、最もリスクの高いモデルの評価を開発企業だけに任せず、政府による安全評価を導入すべきだと提案した。クラウドで提供する高リスク機能や最先端の計算資源には、リスクに応じた顧客確認を求める。政府と企業の事案情報の共有や国際連携も呼びかけた。大手クラウド事業者が一部のモデルと利用方法への規制を支持したのであって、米国で法制化されたわけではない。すべてのモデルや開発者、通常のAPI利用を審査する提案でもない。
+
+### New York TimesがGrok運営会社を提訴、学習用の複製と応答時の引用を別々に主張
+
+<a id="radar-nyt-spacexsi-grok-complaint"></a>
+
+- 出典：Reuters / U.S. District Court, N.D. Cal.
+- 情報経路：報道
+- エビデンス区分：取材調査
+- 初出日：2026-12-08
+- リンク：https://www.reuters.com/world/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-2026-12-08/
+- 要約：New York Timesは12月7日、米カリフォルニア北部地区連邦地裁にSpaceX Super Intelligenceを提訴した。ロイターがその後報じた。[訴状](https://chatgptiseatingtheworld.com/wp-content/uploads/2026/12/COMPLAINT-Dec-7-2026-New_York_Times_Company_v_Space.pdf)によれば、モデルの学習用に記事を無断で複製したほか、Grokが回答する際に有料記事を取得し、内容を再現したと主張している。学習データをどう入手したかと、回答のために何を取得・表示したかは別の事実関係だ。原告の主張であり、裁判所の侵害認定でも、別件の和解の結果でもない。
+
 ### SEMI、世界の半導体製造装置販売を2028年に2,790億ドルと予測
 
 <a id="radar-semi-equipment-forecast"></a>
@@ -77,7 +122,7 @@ tags: []
 - エビデンス区分：取材調査
 - 初出日：2026-12-08
 - リンク：https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/
-- 要約：TechCrunchは共同創業者への取材をもとに、Inco AIがB Capital、E14、Tectonicの主導するシードラウンドで4,500万ドルを調達したと報じた。Incoは顧客の推論処理を自社で引き受ける。同社によると、投機的デコーディングなどを土台に、エージェントが実際のトラフィックからボトルネックを見つけ、GPUカーネルから推論サービスまで調整する。売るのは顧客の処理に合わせて調整した計算資源で、導入を検討するなら一社の高速化事例より、自分たちのタスクとハードウェア条件での比較が重要になる。
+- 要約：Inco AIは[シードラウンドで4,500万ドルを調達したと発表した](https://inco.ai/blog/introducing-inco-ai/)。TechCrunchの共同創業者への取材によると、B Capital、E14、Tectonicが主導した。Incoは顧客の推論処理を自社で引き受ける。同社によると、投機的デコーディングなどを土台に、エージェントが実際のトラフィックからボトルネックを見つけ、GPUカーネルから推論サービスまで調整する。売るのは顧客の処理に合わせて調整した計算資源で、導入を検討するなら一社の高速化事例より、自分たちのタスクとハードウェア条件での比較が重要になる。
 
 ## プロダクトと実際の導入
 
@@ -98,6 +143,28 @@ tags: []
 *左下の切手のギザギザや下段中央の星のくぼみまで、市松模様が見えます。背景の透過を示す例で、隠れていた元の絵を復元できたかどうかは分かりません。 画像出典：[Google / Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)。画像をクリックすると原寸で表示します。*
 <!-- /radar-visual:nano-banana-3-transparent-stickers -->
 
+### QuickBooksをClaudeに統合、帳簿への反映は利用者の承認後
+
+<a id="radar-quickbooks-claude-ledger"></a>
+
+- 出典：Intuit / Anthropic
+- 情報経路：公式
+- エビデンス区分：公式発表
+- 初出日：2026-12-08
+- リンク：https://investors.intuit.com/news-events/press-releases/detail/1336/intuit-and-anthropic-announce-quickbooks-in-claude-frontier-ai-meets-the-trusted-financial-platform-behind-millions-of-businesses
+- 要約：Intuitは米国でQuickBooksプラグインの正式提供を開始し、会計事務所向けのAccountant Suiteは米国でベータ提供を始めた。4月のコネクタは分析やレポートが中心だったが、今回はClaudeが取引分類や突き合わせの変更案を作り、Intuitが検証し、利用者が承認して初めてQuickBooksへ記帳する。追跡用IDでモデルの提案、Intuitの確認、利用者の承認を結び付ける。領収書や明細は専用の拡張機能からQuickBooksに渡り、モデルを経由しない。機能は契約プランにより異なり、一部の支払い機能には別途アカウントが要る。日本での提供は発表されていない。
+
+### ChatGPTのdotに専用メールアドレス、受信箱を連携せずに個別の用件を頼める
+
+<a id="radar-chatgpt-dotmail"></a>
+
+- 出典：OpenAI / ChatGPT
+- 情報経路：X
+- エビデンス区分：公式発表
+- 初出日：2026-12-08
+- リンク：https://x.com/ChatGPT/status/2130424188087533570
+- 要約：ChatGPTはProとBusiness向けにdotmailの提供を始めた。Enterpriseはプレビューで、Plusにも後日提供する予定だ。自分のdotに専用アドレスを設け、仕事を直接依頼したり、メールを転送したり、CCに入れたりできる。返信にはdot自身のアドレスを使う。[公式の例](https://x.com/ChatGPT/status/2130424190591533396)では、会議の日程を相談中のメールでdotをCCに入れ、全員の都合が合う時間を探してもらう。個人の受信箱をChatGPTに連携しなくても使える。ただし、転送した本文には過去のやり取りも含まれ得るので、用件と関係ない部分は送る前に外しておきたい。
+
 ### CanvaがCoraを提供開始、一つのエージェントで複数形式の制作を進める
 
 <a id="radar-canva-cora"></a>
@@ -105,9 +172,9 @@ tags: []
 - 出典：Canva
 - 情報経路：公式
 - エビデンス区分：公式発表
-- 初出日：2026-12-09
+- 初出日：2026-12-08
 - リンク：https://www.canva.com/newsroom/news/cora-ai-creative-partner/
-- 要約：Canvaは世界のFreeとProユーザーにCoraの提供を始めた。以前は作業ごとに別のエージェントが担当していたが、Coraでは一つのエージェントが同じ企画のプレゼン資料やポスターなど、形式をまたいで制作を進められる。成果物はCanvaのネイティブ形式なので、一枚の画像として固定されず、チームで文章やレイアウトを直せる。処理能力はStandard、Premium、Ultraの3段階から、作業の難しさに合わせて選ぶ仕組みだ。
+- 要約：CanvaはCoraの世界提供を始めた。発表本文ではFreeとProを対象とし、概要ではBusinessも挙げている。Businessの管理者は自社アカウントで利用できるか確認したい。以前は作業ごとに別のエージェントが担当していたが、Coraでは一つのエージェントが同じ企画のプレゼン資料やポスターなど、形式をまたいで制作を進められる。成果物はCanvaのネイティブ形式なので、一枚の画像として固定されず、チームで文章やレイアウトを直せる。処理能力はStandard、Premium、Ultraの3段階から、作業の難しさに合わせて選ぶ仕組みだ。 Ultraは有料プランのみで利用できる。
 
 ### Roblox Build、条件を満たす米国のプレイヤーに順次提供
 
@@ -139,6 +206,17 @@ tags: []
 
 ## 能力とエビデンス
 
+### OpenRouterの利用統計、トークン平均単価は84%低下、総支出は8.4倍
+
+<a id="radar-openrouter-inference-usage-study"></a>
+
+- 出典：OpenRouter / Peter Walker
+- 情報経路：公式
+- エビデンス区分：著者の研究
+- 初出日：2026-12-08
+- リンク：https://openrouter.ai/state-of-ai/2026/
+- 要約：OpenRouterは2025年12月から2026年11月までに自社基盤を流れた3,130兆トークンと2,090億件のリクエストを分析した。1月初めから11月末にかけて、有料トークン量は52倍、トークン平均単価は84%下がった一方、支出総額は8.4倍になった。11月のトークンの79%は、同社がエージェント用に分類したAPIキーからのものだった。エージェントの予算を立てるなら、単価だけでなく、業務一件あたりのリクエスト数や長い入力をキャッシュから何度再利用できるかも見る。一つの仲介基盤の集計と分類であり、業界全体の利用比率や全モデルの値下げ幅ではない。
+
 ### Ai2がSPECTER3を公開、論文のタイトルや要旨だけでなく長い本文も検索に活用
 
 <a id="radar-specter3"></a>
@@ -158,6 +236,28 @@ tags: []
 
 ## 構築と運用
 
+### vLLM 0.35.0、公式イメージの標準をPython 3.14に変更しCUDAとROCmも更新
+
+<a id="radar-vllm-035-runtime"></a>
+
+- 出典：vLLM Project
+- 情報経路：GitHub
+- エビデンス区分：プロジェクト説明
+- 初出日：2026-12-08
+- リンク：https://github.com/vllm-project/vllm/releases/tag/v0.35.0
+- 要約：推論サービスのコンテナタグをvLLM 0.35.0に替えると、モデルの配信部分だけでなく実行環境も変わる。CUDA、ROCm、XPU、CPUの公式配布イメージは既定のPythonを3.12から3.14に変更した。標準のCUDAビルドは13.0から13.2.1へ、ROCmの配布イメージとパッケージは10.1へ移った。以前の環境に追加したバイナリ拡張が新環境で読み込めるとは限らない。同じモデルで拡張の読み込み、重みのロード、最初のリクエストを確かめてから性能を比べたい。イメージの既定値の変更であり、すべての導入方法でPython 3.14が必須になったという意味ではない。
+
+### Codex CLI、クラウド実行をexecに統合し旧コマンド二つを削除
+
+<a id="radar-codex-exec-cloud"></a>
+
+- 出典：OpenAI / Codex
+- 情報経路：GitHub
+- エビデンス区分：プロジェクト説明
+- 初出日：2026-12-09
+- リンク：https://github.com/openai/codex/releases/tag/rust-v0.175.0
+- 要約：Codex CLI 0.175.0では、スクリプトから `codex exec --cloud` でクラウドのタスクを始められる。既存のクラウドスレッドを再開し、結果をJSONのストリームで受け取ることもできる。一方、従来の `codex cloud` と `codex apply` は削除された。定期実行で依頼し、変更をローカルに反映していた場合は、コマンド名の置換だけで済ませず、依頼と反映の手順を別々に確かめたい。対話画面の `/diff` も、サブディレクトリから開いても作業ツリー全体のステージ済み、未ステージ、未追跡の変更を表示するようになった。
+
 ### OpenAIがNemesIISの対応事例を公表、共通部品でも影響範囲は異なる
 
 <a id="radar-openai-coordinated-vulnerability-response"></a>
@@ -169,16 +269,16 @@ tags: []
 - リンク：https://openai.com/index/vulnerability-response-with-ai/
 - 要約：OpenAIはSearchlight Cyberと連携したNemesIISへの対応を公表した。Windows上の.NETの問題がどの製品に及ぶかの調査にCodexを使い、チームが所有する管理下の環境で確認した。テストしたExchange ServerとSharePoint Serverは関連部品を共有していたものの、影響を受ける条件が違ったため、部品一覧だけでは修正の優先度は決められない。チームはMicrosoftに報告し、米サイバーセキュリティ・インフラ安全保障庁（CISA）にも通知した。修正パッチの開発中には暫定対策を検証した。共同対応の事例であり、すべてのバージョンや設定に同じ結果が当てはまるわけではない。
 
-### 続報｜第三者のEarshot、スマホのブラウザーでCohere Nanoを使って文字起こし
+### 続報｜Simon Willison氏、iPhoneのSafariでEarshotのリアルタイム文字起こしを確認
 
 <a id="radar-earshot"></a>
 
-- 出典：Robert Wittams
+- 出典：Simon Willison
 - 情報経路：ブログ
 - エビデンス区分：著者の実測
 - 初出日：2026-12-08
-- リンク：https://robert.wittams.com/posts/earshot/
-- 要約：Robert WittamsはCohereのTranscribe 2 Nanoを約290 MBの4ビットONNXモデルに移植し、ブラウザー内で音声を処理するEarshotを作った。WebGPUでデコードを高速化し、読み込み方法を変えてWebAssemblyでのメモリー負荷を抑えた。[Simon Willisonは自身のiPhoneのSafariでリアルタイム文字起こしに成功した](https://simonwillison.net/2026/Dec/8/earshot/)。端末内で動かす選択肢が増えたのであって、Cohereがネイティブのストリーミング機能を加えたわけではない。初回のダウンロードや動作速度は端末とブラウザーの対応状況に左右される。
+- リンク：https://simonwillison.net/2026/Dec/8/earshot/
+- 要約：Simon Willison氏は自身のiPhoneのSafariでEarshotのデモを開き、ブラウザー内でリアルタイムに文字を起こせることを確認した。前日はMacでCohereのTranscribe 2 Nanoを動かしていたが、今回はスマホのブラウザーでも端末内で音声を処理できた。[開発者のRobert Wittams氏によると](https://robert.wittams.com/posts/earshot/)、ONNXモデルを4ビット量子化で約290 MBに抑え、WebGPUでデコードを高速化し、読み込み方法を変えてWebAssemblyのメモリー負荷を減らした。1台での試用結果で、どの端末でも快適に動くわけではない。Cohereが元のモデルにストリーミング機能を追加したという話でもない。
 
 ### 続報｜Unsloth 0.1.931-beta、Qwen4の投機的デコーディングを更新
 
@@ -205,7 +305,7 @@ tags: []
 - リンク：https://miro.com/articles/engineering/how-miro-got-rid-of-angular-in-thirty-working-days/
 - 要約：Miroのエンジニアが、7月1日から9月2日まで進めたAngularJS移行の仕上げを振り返った。まず構文木を解析して古い参照を数え、CIで参照数の増加を止めたうえで依存関係に沿って取り除いた。別のエージェント群に反例を探させると、「安全に削除できる」とした19件のうち10件が覆った。上級エンジニア1人が指揮して全変更を確認し、50人以上がPRのレビューに参加した。約30営業日というのは仕上げの期間で、数年にわたる移行全体の工期ではない。
 
-  ほかの移行にも生かせるのは、古い経路を消す前の検証だ。Miroでは挙動が変わる箇所を機能フラグで切り替え、段階的に展開し、新経路を全ユーザーに開いたまま一定期間運用してから旧経路を削除した。E2Eテストは既定でフラグを切っていたため、一時は旧実装しか検証していなかった。そこで本番コードには取り込まない検証用PRを作り、フラグを強制的にオンにして全テストを回した。古い依存が再び増えていないかと、テストがユーザーの使う新経路を通るかは、別々に確認する必要がある。
+  ほかの移行にも生かせるのは、古い経路を消す前の検証だ。Miroでは挙動が変わる箇所を機能フラグで切り替え、段階的に展開し、新経路を全ユーザーに開いたまま一定期間運用してから旧経路を削除した。E2Eテストは既定でフラグを切っていたため、一時は旧実装しか検証していなかった。そこで本番コードには取り込まない検証用PRを作り、フラグを強制的にオンにしてE2Eテスト一式を実行した。古い依存が再び増えていないかと、テストがユーザーの使う新経路を通るかは、別々に確認する必要がある。
 
 ### 予測モデルに答えを見せない：過去のウェブを使った学習と再現評価
 

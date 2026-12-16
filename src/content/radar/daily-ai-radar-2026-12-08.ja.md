@@ -5,13 +5,14 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
-audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-08.ja.mp3
-audioDuration: 1177
-audioSize: 9416873
-audioNotice: 本号の音声は、確定した日本語原稿をもとにNotebookLMで生成しました。
-coverImage: /images/radar/daily-ai-radar-2026-12-08.ja-infographic.webp
-plainSummary: "MetaがEUの成人にMuseを提供開始。CBSはNVIDIAのMellanox買収時の約束と中国での高速通信網の利用を取材した。DoorDashの漏えいでは、約2億7400万件のメールアドレスが第三者のデータベースに登録された。"
+plainSummary: "MetaがEUの成人にMuseを提供開始。カリフォルニア州議会に最先端AIの提供前審査と計算資源の監督をめぐる法案が提出された。CBSはNVIDIAによるMellanox買収時の約束を取材した。"
 tags: []
+coverImage: /images/radar/daily-ai-radar-2026-12-08.ja-infographic.webp
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-08.ja-cf1ae8cf6f1825824d0a0c39ca5ac03d790ac172510abaa7ce082199029e2023.mp3
+audioDuration: 1388
+audioSize: 11104383
+audioNotice: 音声は本号の日本語本文をもとにNotebookLMが生成しました。
+draft: false
 ---
 
 対象期間：2026-12-07 12:00から2026-12-08 12:00まで（日本時間、始点を含まず、終点を含む）。
@@ -20,7 +21,7 @@ tags: []
 
 - [MetaがEUの成人にMuseを提供開始。旅行の手配などを任せられるが、メール送信や支払いには本人の承認が要る。](#radar-meta-muse-eu)
 - [CBSがNVIDIAのMellanox買収時の約束を取材。輸出規制の影響を考えるには、チップだけでなく、それをつなぐネットワークにも目を向ける必要がある。](#radar-nvidia-mellanox-cbs)
-- [DoorDashの情報漏えいで、第三者のデータベースに約2億7400万件の異なるメールアドレスが登録された。新たな漏えいが起きたわけではない。](#radar-doordash-breach-disclosure)
+- [カリフォルニア州議会にAIの提供前審査と大手開発企業の計算資源の配分開示を求める法案が提出された。いずれも未成立だ。](#radar-california-frontier-ab1-sb27)
 
 ## プロダクトと実際の導入
 
@@ -63,7 +64,29 @@ tags: []
 - リンク：https://x.com/noahrshinn/status/2130037682730590613
 - 要約：InstinctのCEO、Noah Shinn氏は、DoorDashへの注文機能を同日から全Instinctユーザーに提供したと発表した。DoorDashのアカウントを連携し、メッセージで頼むと、飲食店やスーパー、小売店の商品をカートに入れられる。例えば買い物リストのスクリーンショットも使えるという。同氏によると、発注前には注文内容、合計額、配達先を利用者に確認する。「全ユーザー」はInstinct側の対象を指し、DoorDashの対応地域は発表で示していない。
 
+### Suno、楽曲制作に人がどれだけ関わったかを配信代行会社に示せる機能を予告
+
+<a id="radar-suno-liner-notes"></a>
+
+- 出典：Suno / Mikey Shulman
+- 情報経路：公式
+- エビデンス区分：公式発表
+- 初出日：2026-12-07
+- リンク：https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem
+- 要約：生成ツールを使った曲で、人がどれほど手をかけたかを配信代行会社は確かめられるのか。SunoのMikey Shulman CEOは、今後数週間でLiner Notesを導入すると予告した。制作者は希望すれば非公開の閲覧専用リンクを作り、人が制作に関わった度合いを配信代行会社や共同制作者、配信サービスに示せる。一定以上の創作への関与を確認できる楽曲には、人の手による作品だと示すバッジも任意で付けられる。基準の具体的な数値は公表していない。制作過程を説明する資料であり、収益化の可否や著作権の帰属を決めるものではない。
+
 ## 産業とガバナンス
+
+### カリフォルニア州議会にAI安全法案、提供前の審査と開発用計算資源の監督を提案
+
+<a id="radar-california-frontier-ab1-sb27"></a>
+
+- 出典：California Department of Justice
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-12-07
+- リンク：https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks
+- 要約：カリフォルニア州司法長官が支持する一連の法案のうち、二つは規制の対象が異なる。[AB 1](https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform)は開発者に提供前の重大リスクの評価と対処、提供後の継続的な監視を求め、大手の最先端モデル開発企業には独立した評価者を置くよう義務付ける案だ。[SB 27](https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure)はこうした企業に、研究開発、顧客向けサービス、リスク対策への計算資源の配分を毎月公表し、第三者の検証を受けるよう求める。能力向上にリスク対策が追いつかない場合、一定の条件で州の緊急事態対策当局が開発用の計算資源を制限できる。いずれも法案で、訓練の停止が決まったわけではない。
 
 ### 続報｜CBS、NVIDIAのMellanox買収時の約束と高速ネットワークの供給を取材
 
@@ -74,7 +97,7 @@ tags: []
 - エビデンス区分：取材調査
 - 初出日：2026-12-07
 - リンク：https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/
-- 要約：CBSは中国の企業・政府の文書を調べ、NVIDIAの法務責任者Tim Teter氏が米議会の聴取で述べた内容を引用した。報道によると、NVIDIAは2020年にMellanox買収の承認を得る際、関連する重要技術を米国へ移さないと約束した。CBSが挙げた過去の中国企業の事例には、Mellanoxの高速ネットワークでH800をつないだ計算設備がある。設備全体の能力にはチップだけでなく、接続の速さも関わる。公開文書では米国の規制発効前と発効後のどちらにチップが中国向けに売られたのかは特定できない。NVIDIAは輸出規制を守ってきたと説明している。新たに出たのは当時の約束と機器の利用実態に関する報道で、違反の認定ではない。
+- 要約：CBSは中国の企業・政府の文書を調べ、NVIDIAの法務責任者Tim Teter氏の議会での説明を引用した。米下院は[12月2日の宣誓聴取の記録](https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview)を公開している。報道によると、NVIDIAは2020年にMellanox買収の承認を得る際、関連する重要技術を米国へ移さないと約束した。CBSが挙げた過去の中国企業の事例には、Mellanoxの高速ネットワークでH800をつないだ計算設備がある。設備全体の能力にはチップだけでなく、接続の速さも関わる。公開文書では米国の規制発効前と発効後のどちらにチップが中国向けに売られたのかは特定できない。NVIDIAは輸出規制を守ってきたと説明している。新たに出たのは当時の約束と機器の利用実態に関する報道で、違反の認定ではない。
 
 ### DoorDashの情報漏えい、第三者がメールアドレス約2億7400万件を登録
 
@@ -98,6 +121,39 @@ tags: []
 - リンク：https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm
 - 要約：Teslaは米証券取引委員会に提出した8-Kで、両社の特別委員会が企業価値の評価額を含む条件で合意できず、経営統合の協議を打ち切ったと明らかにした。Teslaは自社の特別委員会を解散し、同委員会のアドバイザーとの契約も終了した。交渉中の案件についての開示であり、締結済みの契約を撤回したわけではない。ほかの協業案件の変更について、この書類は明らかにしていない。
 
+### 英政府、推論用ハードウェアの調達詳細を公表。英企業3社と計1億4,680万ポンド
+
+<a id="radar-uk-ai-chip-early-procurement"></a>
+
+- 出典：UK Government
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-12-07
+- リンク：https://www.gov.uk/government/news/british-ai-hardware-pioneers-backed-with-over-140-million-in-further-support-for-industries-of-the-future
+- 要約：英国政府は12月7日、英国内のFractile、OLIX、Lumaiが競争調達で計1億4,680万ポンドの契約を得たと公表した。国のAI基盤向けに推論ハードウェアを開発・納入する。発表文は当初の発表日を12月6日としており、[12月7日付の議会への書面報告](https://questions-statements.parliament.uk/written-statements/detail/2026-12-07/HLWS548)で調達結果が確認できる。政府は初期顧客になって、メーカーが製品化と大規模運用を検証する機会を作る。契約額は支払済みの金額ではなく、納入の完了や各社がうたう性能の実証でもない。
+
+### Bloomsbury、Anthropicとの著作権和解で初回分を受領
+
+<a id="radar-copyright-payment"></a>
+
+- 出典：Bloomsbury Publishing
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-12-07
+- リンク：https://www.bloomsbury-ir.co.uk/media/press_releases/2026/071226.asp
+- 要約：英国の出版社Bloomsburyは、集団訴訟Bartz v. Anthropicの和解で、同社への初回支払い720万ポンド（930万ドル）を受け取ったと発表した。和解の対象は、社内の書籍ライブラリを構築するために海賊版をダウンロードした行為。[和解事務局](https://www.anthropiccopyrightsettlement.com/faq)は条件を満たす申告作品に応じて配分する。同社は次回分の手続きを進めており、最終的な受取額や著者への配分は公表していない。申告した権利者の一社への支払いを確認できたのであり、新たな判決でも、AI学習一般の適法性を決めるものでもない。
+
+### 続報｜MiniMax、M4の通常APIと利用先を絞る研究機能を分ける
+
+<a id="radar-minimax-m4-safety-access"></a>
+
+- 出典：South China Morning Post / Minxiao Chang
+- 情報経路：報道
+- エビデンス区分：取材調査
+- 初出日：2026-12-07
+- リンク：https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head
+- 要約：South China Morning Postによると、MiniMaxの新しいAI安全責任者Atum Li氏は、M4の一部の高リスクな研究機能の利用を、条件を満たす研究者や機関に絞り始めたと述べた。通常のAPIは12月3日に提供を始めている。今回は制限機能を使える相手が示されたのであり、API全体の停止や自社環境に配備できる重みの公開ではない。重みの公開前には社内と第三者の安全評価を行う方針で、報道では公開日は確認されていない。
+
 ### DatologyAIがシリーズBで1億ドル、学習データを選別する事業を拡大へ
 
 <a id="radar-datologyai-series-b"></a>
@@ -109,7 +165,40 @@ tags: []
 - リンク：https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html
 - 要約：DatologyAIはシリーズBで1億ドルを調達し、評価額が10億ドルになったと発表した。Bain Capital VenturesとNew Enterprise Associatesが共同で主導した。調達資金で研究、開発、営業などの体制を拡充し、世界で顧客への導入を進める計画だ。同社が手がけるのは汎用モデルのAPIではなく、企業の自社データや許諾を得た資料、公開資料から、特定の仕事に使う学習データを選別するサービスだ。重複を除き、用途に合う資料を選ぶことなどが含まれる。出資したHudson River Tradingは既存顧客でもあるという。データ選別がどの程度有効かは、資金調達の発表だけでは分からない。
 
+### Cerebras、ブラジル初の推論設備を配備する契約を発表
+
+<a id="radar-cerebras-brazil-inference"></a>
+
+- 出典：Cerebras / Scala Data Centers
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-12-07
+- リンク：https://www.cerebras.ai/press-release/scala-data-centers-to-host-cerebras-first-ai-inference-deployment-in-brazil
+- 要約：Cerebras と Scala Data Centers は、大サンパウロ圏の Tamboré キャンパスに Cerebras としてブラジル初の推論設備を配備する契約を発表した。初期設備のクリティカル容量は、両社によると32.5メガワット。これは公表された設備容量で、稼働済みの計算能力や実測の消費電力ではない。顧客への提供開始日は示されていない。
+
 ## 構築と運用
+
+### Claude Code、会話の再開時にアカウントや組織の違いを通知し作業ツリーの誤削除も修正
+
+<a id="radar-claude-code-account-prompt"></a>
+
+- 出典：Anthropic / Claude Code
+- 情報経路：GitHub
+- エビデンス区分：プロジェクト説明
+- 初出日：2026-12-07
+- リンク：https://github.com/anthropics/claude-code/releases/tag/v2.1.339
+- 要約：職場のアカウントで始めた会話を、自宅で個人アカウントに切り替えた後で開いたらどうなるか。Claude Code 2.1.339は、会話を始めたときとアカウントや組織が異なる場合、終了するか、ログイン先を変えるか、コピーで続けるかを端末で尋ねる。通知は無効にもできるので、組織のアクセス制御の代わりにはならない。また、変更を保存した直後や、ワークフローが動作中の場合、その作業ツリーからセッションを起動した場合に、作業ツリーが誤って削除される問題も修正した。会話の所属とローカルの変更が残るかは別々に確かめたい。
+
+### OpenAI、Notion、Microsoft、NVIDIAが公開書簡、エージェント間で技能や資料を再利用する構想
+
+<a id="radar-interoperable-agent-context-letter"></a>
+
+- 出典：Interoperable Context / OpenAI, Notion, Microsoft, NVIDIA
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-12-07
+- リンク：https://interoperable-context.org/letter
+- 要約：4社は公開書簡「Interoperable Context」で、MCP、AGENTS.md、Agent Skills、Agent Pluginsなど既存の仕様を採用・拡張し、エージェントを乗り換えるたびに業務の指示やスキル、知識ベースを作り直さなくて済むようにする方針を示した。例えば、同じチームの作業ルールを複数のコーディングエージェントで読めるようにする。対話履歴やメモリー、個人設定まですべて共有すべきとはしていない。協力方針の発表であり、新規格の確定や製品間でインポートできる時期の発表ではない。
 
 ### 続報｜datasette-llm 0.3a0、用途別のモデルを管理者が設定可能に
 

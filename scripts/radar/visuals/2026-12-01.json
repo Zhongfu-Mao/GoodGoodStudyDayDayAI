@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "date": "2026-12-01",
+  "visuals": [
+    {
+      "id": "olmicro-hybrid-layers",
+      "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
+      "originalImageUrl": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/hjImMsKNQkcLVN_zENYsY.png",
+      "asset": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/hjImMsKNQkcLVN_zENYsY.png",
+      "credit": "Ai2 / Olmicro",
+      "review": "accepted",
+      "zh": {
+        "heading": "Ai2 开放五档 Olmicro 小模型和 1,707 个训练检查点",
+        "alt": "Olmicro 重复单元由四个深绿色 Gated DeltaNet 层和一个粉色全注意力层组成",
+        "caption": "四个循环层维护固定大小的状态，最后一个全注意力层的 KV 缓存随上下文增长。4∶1 是层的数量比例，不是总内存、速度或准确率的提升倍数；模型权重和运行时开销还要另计。"
+      },
+      "ja": {
+        "heading": "Ai2、Olmicroの小型モデル5種と学習途中のチェックポイント1,707件を公開",
+        "alt": "深緑のGated DeltaNet四層とピンクの全注意一層からなるOlmicroの反復単位",
+        "caption": "四つの循環層は固定サイズの状態を保ち、最後の全注意層だけKVキャッシュが文脈とともに増えます。4対1は層数の比で、総メモリ、速度、精度の改善倍率ではありません。重みや実行時の費用は別に数えます。"
+      }
+    },
+    {
+      "id": "autofa-two-lenses",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/autofa",
+      "originalImageUrl": "https://cdn-uploads.huggingface.co/production/uploads/69aab74c580c07b8490490b2/tw3ZkPLi9QMIIUu8ldBM_.png",
+      "asset": "https://cdn-uploads.huggingface.co/production/uploads/69aab74c580c07b8490490b2/tw3ZkPLi9QMIIUu8ldBM_.png",
+      "credit": "NVIDIA / AutoFA",
+      "review": "accepted",
+      "zh": {
+        "heading": "AutoFA 从失败记录里追查：模型错了，还是题目有问题？",
+        "alt": "AutoFA 从评测轨迹进入可选预检，再分别做已知类别分类与未知失败发现，输出带证据的报告",
+        "caption": "左路把失败放入已有分类，右路从轨迹提出新机制并写成可复用检测器，二者共享原始轨迹与裁判证据。底部报告是调查入口；检测器命中和模型复核仍需核对，不能直接当成原因已被独立证明。"
+      },
+      "ja": {
+        "heading": "AutoFAで失敗の原因を探る。間違ったのはモデルか、設問か",
+        "alt": "評価軌跡から任意の事前検査、既知分類と未知失敗の探索を経て証拠付きレポートへ進むAutoFAの図",
+        "caption": "左は既存分類への整理、右は軌跡から新しい機構を仮説化し再利用可能な検出器を書く経路です。両方が元の軌跡と採点証拠を使います。下のレポートは調査の入口で、検出やモデルの再確認だけでは原因の独立証明になりません。"
+      }
+    },
+    {
+      "id": "canva-brush-editing",
+      "sourceUrl": "https://latent.space/p/canva/",
+      "originalImageUrl": "https://media.beehiiv.com/uploads/asset/file/3ecf278c-3441-4925-b7a4-11f0e95e41ff/image.png",
+      "asset": "https://media.beehiiv.com/uploads/asset/file/3ecf278c-3441-4925-b7a4-11f0e95e41ff/image.png",
+      "credit": "Latent Space / Canva",
+      "review": "accepted",
+      "zh": {
+        "heading": "Canva 为什么把生成海报和改海报分成两步",
+        "alt": "Canva AI 编辑器选中 Brush Beta，并显示让运动海报背景更有动感的修改请求",
+        "caption": "注意左下已选中的 Brush Beta，以及旁边针对背景的自然语言修改请求：模型被放进已有海报的编辑过程，而不是只输出一张独立图片。该图是原文的产品演示界面，不是编辑成功率或各模型排名的对照实验。"
+      },
+      "ja": {
+        "heading": "Canvaはなぜポスターの生成と編集を分けるのか",
+        "alt": "Canva AIでBrush Betaを選び、スポーツポスターの背景に動きを加える修正を依頼する画面",
+        "caption": "左下のBrush Betaの選択と、背景に動きを加える自然言語の依頼に注目してください。独立した一枚を出すだけでなく、既存ポスターの編集へモデルを組み込む例です。元記事の製品デモ画面であり、編集成功率やモデル順位の比較実験ではありません。"
+      }
+    }
+  ]
+}

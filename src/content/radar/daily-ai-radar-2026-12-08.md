@@ -5,13 +5,14 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
-audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-08.mp3
-audioDuration: 1087
-audioSize: 8696938
-audioNotice: 本期音频由 NotebookLM 根据本期中文定稿生成。
-coverImage: /images/radar/daily-ai-radar-2026-12-08-infographic.webp
-plainSummary: "Meta 向欧盟成年人开放 Muse。CBS 调查 NVIDIA 的并购承诺和高速网络在中国的用途。泄露查询服务新录入 DoorDash 旧泄露事件约 2.74 亿个邮箱地址，地址数不等于人数。"
+plainSummary: "Meta 向欧盟成年人开放 Muse。加州议员提议对前沿 AI 设置部署前评估和研发算力监督。CBS 追查 NVIDIA 收购 Mellanox 时的承诺和高速网络在中国的用途。"
 tags: []
+coverImage: /images/radar/daily-ai-radar-2026-12-08-infographic.webp
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-08-f60dca95f0c888f638ff70891390fa89fd4c653de38b26ec2dce78e056af1c64.mp3
+audioDuration: 847
+audioSize: 6776416
+audioNotice: 本期音频由 NotebookLM 根据本期中文定稿生成。
+draft: false
 ---
 
 覆盖窗口：2026-12-07 12:00 至 2026-12-08 12:00（日本时间，起点不含、终点含）。
@@ -20,7 +21,7 @@ tags: []
 
 - [Meta 向欧盟成年人开放 Muse：可以把订行程之类的任务交给它，发邮件和付款仍由用户点头。](#radar-meta-muse-eu)
 - [CBS 追查 NVIDIA 当年收购 Mellanox 时作出的承诺：评估出口管制的实际影响，不只要看芯片，也要看连接芯片的网络。](#radar-nvidia-mellanox-cbs)
-- [DoorDash 泄露有了第三方统计：数据库新录入约 2.74 亿个不同的邮箱地址。这不是又发生了一次泄露。](#radar-doordash-breach-disclosure)
+- [加州议员提出两项 AI 安全法案，一项要求部署前评估风险，另一项要求大型前沿模型开发商公开算力分配。两案尚未生效。](#radar-california-frontier-ab1-sb27)
 
 ## 产品与真实采用
 
@@ -63,7 +64,29 @@ tags: []
 - 链接：https://x.com/noahrshinn/status/2130037682730590613
 - 摘要：Instinct 首席执行官 Noah Shinn 宣布，DoorDash 下单功能当天已向所有 Instinct 用户开放。连接 DoorDash 账户后，用户可以发消息，让代理从餐厅、超市或零售店备好购物车，例如把一张购物清单截图转成待购商品。按 Shinn 的说明，代理发出订单前会请用户确认订单内容、总价和送达地址。开放对象是 Instinct 用户，公告没有给出 DoorDash 的地区覆盖清单。
 
+### Suno 计划让创作者用只读链接向发行方展示人工创作投入
+
+<a id="radar-suno-liner-notes"></a>
+
+- 来源：Suno / Mikey Shulman
+- 来源渠道：官方
+- 证据性质：官方宣称
+- 原始日期：2026-12-07
+- 链接：https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem
+- 摘要：一首歌用了生成工具，发行方还能看到人做了哪些工作吗？Suno 首席执行官 Mikey Shulman 预告，未来几周将推出 Liner Notes。创作者可自行决定是否生成私密的只读链接，向发行商、合作伙伴或平台展示创作中的人工投入。达到最低可核验门槛的歌曲，还可由创作者选择加上人工创作标记。Suno 没有在公告中给出门槛的具体数值。这套工具提供的是向平台解释创作过程的材料，不能替平台决定能否分成，也不能判定版权归属。
+
 ## 产业与治理
+
+### 加州议员提出两道 AI 安全关口：部署前评估，研发算力接受监督
+
+<a id="radar-california-frontier-ab1-sb27"></a>
+
+- 来源：California Department of Justice
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-12-07
+- 链接：https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks
+- 摘要：加州司法部长支持的一组法案里，两项提案瞄准了不同环节。[AB 1](https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform) 要求开发商在部署前评估和处理严重风险，上线后持续监测，并要求大型前沿模型开发商引入独立评估人员。[SB 27](https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure) 则要求这类开发商按月公开研发、服务客户和降低风险各用了多少算力，接受独立核验。如果能力增长快到危及风险控制，州应急部门还可按法定条件限制部分研发算力。两案都处在提案阶段，加州并未据此叫停训练。
 
 ### 持续追踪｜CBS 调查 NVIDIA 收购 Mellanox 的承诺与高速网络去向
 
@@ -74,7 +97,7 @@ tags: []
 - 证据性质：记者调查
 - 原始日期：2026-12-07
 - 链接：https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/
-- 摘要：CBS 查阅中国企业与政府文件，并引述 NVIDIA 法务主管 Tim Teter 接受美国国会问询的材料，报道 NVIDIA 为取得 2020 年收购 Mellanox 的批准，曾承诺不把相关关键技术迁往美国。报道把这个并购条件与过去中国企业的集群实例放在一起：一些集群用 Mellanox 高速网络把 H800 加速卡连起来，说明网络互联和芯片型号都关系到集群的实际能力。公开文件未能确定这些芯片是在美国限制生效前还是生效后售入中国；NVIDIA 表示一直遵守出口规定。新增的是对历史承诺和设备用途的调查，并没有新的违规裁定。
+- 摘要：CBS 查阅中国企业与政府文件，并引述 NVIDIA 法务主管 Tim Teter 接受美国国会问询的材料（[众议院公开的 12 月 2 日宣誓访谈记录](https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview)），报道 NVIDIA 为取得 2020 年收购 Mellanox 的批准，曾承诺不把相关关键技术迁往美国。报道把这个并购条件与过去中国企业的集群实例放在一起：一些集群用 Mellanox 高速网络把 H800 加速卡连起来，说明网络互联和芯片型号都关系到集群的实际能力。公开文件未能确定这些芯片是在美国限制生效前还是生效后售入中国；NVIDIA 表示一直遵守出口规定。新增的是对历史承诺和设备用途的调查，并没有新的违规裁定。
 
 ### DoorDash 泄露新增规模披露：约 2.74 亿个邮箱地址
 
@@ -98,6 +121,39 @@ tags: []
 - 链接：https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm
 - 摘要：Tesla 在提交美国证交会的 8-K 文件中披露，双方特别委员会未能就潜在业务合并的条件达成一致，分歧包括估值，因此两家公司终止了合并谈判。Tesla 同时解散自己的特别委员会，并结束对该委员会顾问的委聘。文件说的是尚未谈成的合并，不是撤销已签协议，也没有披露其他合作项目有何变化。
 
+### 英国公开推理硬件采购细节：三家本土企业合同合计 1.468 亿英镑
+
+<a id="radar-uk-ai-chip-early-procurement"></a>
+
+- 来源：UK Government
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-12-07
+- 链接：https://www.gov.uk/government/news/british-ai-hardware-pioneers-backed-with-over-140-million-in-further-support-for-industries-of-the-future
+- 摘要：英国政府 12 月 7 日发布采购细节，Fractile、OLIX 和 Lumai 通过竞争性采购获合计 1.468 亿英镑合同，为英国国家 AI 基础设施开发和交付推理硬件。公告正文把最初公布日期写为 12 月 6 日；[12 月 7 日提交议会的书面说明](https://questions-statements.parliament.uk/written-statements/detail/2026-12-07/HLWS548)确认了采购结果。政府扮演的是早期客户，给企业把设备做出来并验证规模运行的机会。合同总额不代表已经付款、交付或验证了厂商的性能指标。
+
+### Bloomsbury 确认收到 Anthropic 版权和解首笔款项
+
+<a id="radar-copyright-payment"></a>
+
+- 来源：Bloomsbury Publishing
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-12-07
+- 链接：https://www.bloomsbury-ir.co.uk/media/press_releases/2026/071226.asp
+- 摘要：英国出版商 Bloomsbury 披露，已收到 Bartz v. Anthropic 集体诉讼和解向该公司支付的首笔款项，为 720 万英镑（930 万美元）。和解涉及下载盗版书籍建立内部资料库；[和解管理方](https://www.anthropiccopyrightsettlement.com/faq)将款项按合格申报作品分配。Bloomsbury 正继续办理后续款项，未披露最终所得或作者如何分账。这是和解资金已付到一个申报方的证据，不是新判决，也不能据此判断所有模型训练的合法性。
+
+### 持续追踪｜MiniMax 区分 M4 常规 API 与受限研究能力
+
+<a id="radar-minimax-m4-safety-access"></a>
+
+- 来源：South China Morning Post / Minxiao Chang
+- 来源渠道：新闻报道
+- 证据性质：记者调查
+- 原始日期：2026-12-07
+- 链接：https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head
+- 摘要：据《南华早报》报道，MiniMax 新任 AI 安全负责人 Atum Li 表示，公司开始将 M4 的部分高风险研究能力限制在符合条件的研究人员和机构范围内。12 月 3 日已经开放普通 API；这次明确的是谁能使用受限能力，不是整个 API 都被关闭，也不是发布了可自行部署的权重。权重仍要经过内部和第三方安全评估，报道没有确认公开日期。
+
 ### DatologyAI 获 1 亿美元 B 轮融资，用于扩大训练数据筛选业务
 
 <a id="radar-datologyai-series-b"></a>
@@ -109,7 +165,40 @@ tags: []
 - 链接：https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html
 - 摘要：DatologyAI 公布完成 1 亿美元 B 轮融资，估值达 10 亿美元，由 Bain Capital Ventures 和 New Enterprise Associates 共同领投。公司计划用这笔资金扩大研究、工程和商业团队，并推进在全球的客户部署。它卖的不是通用模型 API，而是帮企业把自有、授权或公开资料筛成面向特定任务的训练数据，例如剔除重复内容、挑出相关材料。公告提到，参与本轮投资的 Hudson River Trading 也是既有客户；单凭融资公告还不能判断这些做法有多大成效。
 
+### Cerebras 签约在巴西部署首批推理设备
+
+<a id="radar-cerebras-brazil-inference"></a>
+
+- 来源：Cerebras / Scala Data Centers
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-12-07
+- 链接：https://www.cerebras.ai/press-release/scala-data-centers-to-host-cerebras-first-ai-inference-deployment-in-brazil
+- 摘要：Cerebras 与 Scala Data Centers 宣布达成协议，准备在大圣保罗地区的 Tamboré 园区部署 Cerebras 在巴西的首批推理设备。双方称，初期部署的关键容量为 32.5 兆瓦。这个数字是项目公布的容量，不是已经上线的算力或实际耗电；公告未给出客户开始使用的日期。
+
 ## 构建与运行
+
+### Claude Code 恢复会话前核对账号和组织，修复误删工作树的问题
+
+<a id="radar-claude-code-account-prompt"></a>
+
+- 来源：Anthropic / Claude Code
+- 来源渠道：GitHub
+- 证据性质：项目说明
+- 原始日期：2026-12-07
+- 链接：https://github.com/anthropics/claude-code/releases/tag/v2.1.339
+- 摘要：在公司账号里开了一个会话，回家后切到个人账号再继续，终端应该接着用哪份上下文？Claude Code 2.1.339 遇到账号或所属组织与会话开始时不同时，会先让用户选择退出、切换登录，或在副本里继续。这个提示可以关闭，不能代替组织的权限管控。同一版还修复了工作树被过早清理的问题：刚保存过工作、仍有流程在运行，或会话本身从该工作树启动时，都曾可能被误删。升级后要分别验证会话归属和本地改动是否保留。
+
+### OpenAI、Notion、微软和 NVIDIA 联名倡议，让代理的技能和资料可迁移
+
+<a id="radar-interoperable-agent-context-letter"></a>
+
+- 来源：Interoperable Context / OpenAI, Notion, Microsoft, NVIDIA
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-12-07
+- 链接：https://interoperable-context.org/letter
+- 摘要：四家公司在《Interoperable Context》公开信中提出沿用和扩展 MCP、AGENTS.md、Agent Skills、Agent Plugins 等已有规范，减少在更换代理工具时重写项目指令、技能和知识库的成本。比如同一份团队约定应能由多个编码代理读取，而不是每换一个产品就重录一遍。公开信也承认聊天记录、记忆和个性化设置不一定要跨平台共享。发布的是合作方向，不是新标准已经定稿，也没有给出各产品可互相导入的时间表。
 
 ### 持续追踪｜datasette-llm 0.3a0 给管理员增加按用途选模型的入口
 

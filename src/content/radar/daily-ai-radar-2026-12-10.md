@@ -5,14 +5,17 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
-audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-10.mp3
-audioDuration: 1388
-audioSize: 11100830
-audioNotice: 本期音频由 NotebookLM 根据本期中文定稿生成。
-coverImage: /images/radar/daily-ai-radar-2026-12-10-infographic.webp
 plainSummary: "博通季度 AI 半导体营收达 223 亿美元。谷歌为部分 Workspace 新客户开放 Gemini 代理。NVIDIA 补交季报，披露云伙伴融资与履约风险。"
 tags: []
+coverImage: /images/radar/daily-ai-radar-2026-12-10-infographic.webp
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-10-89014d87d7fe2d856b3709cec3cdba4b2ed8e280be7a8490700d895d25adc807.mp3
+audioDuration: 1036
+audioSize: 8289428
+audioNotice: 本期音频由 NotebookLM 根据本期中文定稿生成。
+draft: false
 ---
+
+覆盖窗口：2026-12-09 12:00 至 2026-12-10 12:00（日本时间，起点不含、终点含）。
 
 ## 本期重点
 
@@ -45,6 +48,28 @@ tags: []
 - 摘要：NVIDIA 向美国证交会补交截至 2026 年 10 月 25 日的 2027 财年第三财季 10-Q。公司披露，一些 GPU 云合作伙伴已遇到融资延期或计划变动，以及取得土地、电力或按期完工的困难。部分合同要等伙伴融到资、算力投用并经 NVIDIA 验收才生效；届时，未卖给第三方的约定算力可能要由 NVIDIA 承购。另有一项单独披露的数字：各类担保的最高总风险敞口为 1,180 亿美元，涵盖 SB Energy 的信用支持等安排。该金额不是已计提损失，公司称尚未因这些担保付款。
 
   NVIDIA 还在复核与一名客户有关、涉及台湾的部分受管制产品交付。公司认为潜在罚款有合理可能发生，金额也可能重大，但目前无法估算，亦无违规裁定。公司确认，先前有关财报内控及披露控制有效性的部分结论已不能依赖；按本次申报，这些缺陷没有造成以前或本季度财报错报。
+
+### Nscale 因融资将暂缓西弗吉尼亚州 AI 园区施工
+
+<a id="radar-nscale-monarch-financing-pause"></a>
+
+- 来源：Reuters / Nscale
+- 来源渠道：新闻报道
+- 证据性质：记者调查
+- 原始日期：2026-12-10
+- 链接：https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/
+- 摘要：Nscale 向路透社表示，西弗吉尼亚州 Monarch Compute Campus 已开始有序压减施工，预计会在处理融资期间暂时停工。该项目计划为 Anthropic 提供算力；客户有算力需求，和项目已经筹足建设资金是两回事。公司没有给出复工日期，这也不是取消园区或终止客户合同的公告。同一期 NVIDIA 季报披露了云商融资的一类风险，但没有在该段把 Nscale 列为个案，不能将两者直接等同。
+
+### 英国竞争部门调查 Meta 是否限制其他 AI 代理接入 WhatsApp
+
+<a id="radar-uk-cma-whatsapp"></a>
+
+- 来源：UK Competition and Markets Authority
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-12-09
+- 链接：https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp
+- 摘要：英国竞争与市场管理局（CMA）依据《1998 年竞争法》对 Meta 展开调查。11 月 23 日，Meta 在英国推出自家代理 Muse，并在 WhatsApp 提供醒目入口。监管方关注的是另一面：一些其他公司的代理原本可以通过 WhatsApp 联系用户，之后却被撤回或限制了接入。对依赖聊天应用触达客户的开发者来说，分发渠道的变化可能比模型升级更快影响业务。CMA 已告知 Meta，正考虑采取临时措施保障调查期间的接入。英国尚未作出违法认定，也没有在本次公告中正式下达临时命令。
 
 ### 美国参议员提议暂停 AI 数据中心新建和升级一年
 
@@ -80,6 +105,17 @@ tags: []
 - 原始日期：2026-12-09
 - 链接：https://exa.ai/blog/announcing-series-d
 - 摘要：Exa 宣布完成 5 亿美元 D 轮融资，由 Menlo Ventures 领投，本轮估值为 70 亿美元。公司同时说明代理搜索正从网页扩展到专门的数据源，例如通过 Search API 查询计划航班与实时状态，或搜索金融文档；也提到公共交通时刻、天气和赛事比分。对开发者，变化在于部分任务不必只从网页摘取信息；覆盖范围是 Exa 的披露，不代表结果完整无误，也不会让代理自动获得访问客户私有资料的权限。
+
+### Rapidus 在北海道晶圆厂搭建数字孪生，用产线数据验证设计改动
+
+<a id="radar-rapidus-dream-fab"></a>
+
+- 来源：Rapidus
+- 来源渠道：官方
+- 证据性质：官方宣称
+- 原始日期：2026-12-09
+- 链接：https://www.rapidus.inc/en/news_topics/information/20261209-2/
+- 摘要：日本芯片代工企业 Rapidus [发布 DREAM 平台](https://www.prnewswire.com/news-releases/rapidus-unveils-digital-twin-integration-platform-302961028.html)，把客户的芯片设计和晶圆厂的生产条件放进同一个虚拟环境。设计参数变了，可以先在数字模型里模拟制程与工厂运行，再决定哪些调整值得上产线验证。公司正在北海道千岁市的 IIM-1 工厂建立反馈机制，让现场数据持续更新 AI 和数字孪生模型。这里要区分两个进度：建模和反馈机制已经在做，缩短开发周期仍是目标。公告没有给出量产良率或交付时间的实测改善，也未宣布工厂已能自主运行。
 
 ## 产品与真实采用
 
@@ -146,6 +182,50 @@ tags: []
 - 摘要：OpenAI 与专注线上安全和暴力预防的机构 Moonshot 合作，为 ChatGPT 分批加入会话内警告和终止对话等干预。措施针对持续出现、令人担忧的风险行为；讨论暴力新闻本身不是关闭对话的理由。如果风险在多次对话中持续，账号可能被暂停访问 24 小时；被关闭的相关对话仍无法访问，严重违反使用政策的账号还可能被另行停用。若关联的青少年账号因严重暴力风险被关闭对话或暂停访问，已绑定的监护人可能收到通知。OpenAI 的初步比较衡量的是潜在风险消息，并没有测量现实中的暴力事件是否减少。
 
 ## 构建与运行
+
+### OpenAI Agents Python SDK 新测试版移除默认十次模型调用上限
+
+<a id="radar-agents-sdk-alpha6-turns"></a>
+
+- 来源：OpenAI / Agents SDK for Python
+- 来源渠道：GitHub
+- 证据性质：项目说明
+- 原始日期：2026-12-09
+- 链接：https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6
+- 摘要：从 1.0.0-alpha.5 升到 alpha.6，OpenAI 的 Python 代理 SDK 把 `max_turns` 默认值从 10 改成了 `None`。如果代理反复调用工具或互相转交任务，运行时间和费用可能随之增加。要保留旧限制，调用 `run()` 或 `stream()` 时应显式传入 `max_turns=10`。这里计的是模型调用次数：一次回复要求用三个工具仍只算一次；转交任务共享计数，原生子代理不计入，下一轮重新计算。它不是金额上限。仍用 Classic 版本的开发者，默认值仍是 10。
+
+### Claude 工具调用可以先回报「运行中」，不必阻塞其他工作
+
+<a id="radar-claude-async-tools"></a>
+
+- 来源：Anthropic / Claude
+- 来源渠道：官方
+- 证据性质：官方宣称
+- 原始日期：2026-12-09
+- 链接：https://claude.com/changelog/async-tools-keep-claude-working
+- 摘要：Anthropic 为 Claude Messages API 正式提供异步工具结果，Managed Agents 则开放公开测试。应用可以先告诉模型某个工具仍在运行，待结果就绪后再交回；没有其他工作可做时，模型也可以选择等待。这和增加默认调用次数上限是两回事。适用范围是 Opus 4.8 及更新的受支持模型；不支持批处理请求，部分组织或运行平台不适用。应用仍须把结果与原来的调用关联，不能把「运行中」当成功，也不能据此认为后续工作会自动重试。
+
+### 持续追踪｜Claude Code 修复定时任务跨会话重复执行和重启后漏跑
+
+<a id="radar-claude-code-task-restart"></a>
+
+- 来源：Anthropic / Claude Code
+- 来源渠道：GitHub
+- 证据性质：项目说明
+- 原始日期：2026-12-09
+- 链接：https://github.com/anthropics/claude-code/releases/tag/v2.1.341
+- 摘要：继[上次处理会话归属与工作树清理](../daily-ai-radar-2026-12-08/#radar-claude-code-account-prompt)之后，Claude Code 2.1.341 修复了另一组跨会话问题：同一项定时任务有时会在几个会话里同时执行，重启过的后台会话有时又不会执行。另一个修复针对后台会话重启后重复发送第一条提示或重复调用工具。对每天定时生成日报的流程，检查任务有没有启动还不够，最好同时按日期检查最终文件和发送记录。客户端修复了已知路径，不能保证外部写入永远只发生一次。
+
+### LangChain 新增流式响应结束检查，避免把半截回答当成成功
+
+<a id="radar-langchain-incomplete-stream"></a>
+
+- 来源：LangChain / langchain-core
+- 来源渠道：GitHub
+- 证据性质：项目说明
+- 原始日期：2026-12-09
+- 链接：https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3
+- 摘要：模型还在生成，连接却先结束了。调用方如果只看有没有收到错误，就可能把半截文字当成最终回答。langchain-core 1.9.3 引入[可选的结束信号检查](https://github.com/langchain-ai/langchain/pull/42321)。启用 `require_finish_signal=True` 后，如果整段响应都没有服务端的结束标记，框架会抛出可重试的 `IncompleteStreamError`，并保留收到的部分消息。接入时应先核实服务商是否保证发送这种标记，否则正常返回也可能被误判。收到结束标记同样不能证明答案本身完整或正确。
 
 ### 持续追踪｜Datasette 的新插件可在本机启动模型，供 Agent 使用
 

@@ -5,11 +5,11 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
+plainSummary: "NVIDIA 推迟提交季报，SpaceX 披露 GPU 设备租赁条款，台积电为亚利桑那第五座先进晶圆厂奠基。YouTube 调整音乐订阅分账规则。Amazon 披露 FAR-1 在机器人上的使用情况，OpenAI 公开六篇四维球面研究手稿。"
 coverImage: /images/radar/daily-ai-radar-2026-12-05-infographic.webp
-audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-05.mp3
-audioDuration: 1286
-audioSize: 10290826
-plainSummary: "NVIDIA 延迟提交季报并披露财报内控缺陷，SpaceX 公布 GPU 租赁合同的购置上限和付款条件。台积电为亚利桑那第五座先进晶圆厂奠基，确认美国总投资计划维持在 2,650 亿美元。"
+audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-12-05-74eb19293229372615ec84ef731dccab58bba4a6cfe7d8c9f9bfb9db8db9002b.mp3
+audioDuration: 1633
+audioSize: 13064194
 audioNotice: 本期音频由 NotebookLM 根据本期中文定稿生成。
 draft: false
 tags: []
@@ -21,7 +21,7 @@ tags: []
 
 - [NVIDIA 推迟提交季报。利益冲突相关信息未及时传给财报人员，部分内部举报的处理结果也未报给应知人员。](#radar-nvidia-nt-10q)
 - [SpaceX 披露 GPU 设备租赁总协议。出租方可分批购置最高约 513 亿美元的设备，SpaceX 按批次支付租金。](#radar-spacex-gpu-lease)
-- [台积电为亚利桑那州第五座先进晶圆厂奠基，公司确认美国投资计划总额维持在 2,650 亿美元。](#radar-tsmc-arizona)
+- [YouTube 调整两项音乐规则：完全由 AI 生成的歌曲将逐步退出订阅分账，选择参加歌声检测的歌手可决定是否申请移除模仿其歌声的内容。](#radar-youtube-music-ai-payouts)
 
 ## 产业与治理
 
@@ -45,7 +45,7 @@ tags: []
 - 证据性质：公开披露
 - 原始日期：2026-12-04
 - 链接：https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm
-- 摘要：SpaceX 在 12 月 4 日的 SEC 文件中披露，已于 12 月 1 日签署设备租赁总协议。由 Apollo Global Management 关联方管理的一家实体将分批购入 GPU 设备及配套设施，再租给 SpaceX 用于数据中心。设备购置总价最高约 513 亿美元。每批设备购入前，SpaceX 先付该批设备款的 15% 作为首期租金，此后每批各按约五年的租期，按季支付本金和利息。若全部购齐，预计融资本金约为 436 亿美元，利息另计。申报文件没有列出最低采购额或已经交付的数量。
+- 摘要：SpaceX 在 12 月 4 日的 SEC 文件中披露，已于 12 月 1 日签署正式的设备租赁总协议。10 月 26 日公布的还是签约承诺。由 Apollo Global Management 关联方管理的一家实体将分批购入 GPU 设备及配套设施，再租给 SpaceX 用于数据中心。设备购置总价最高约 513 亿美元。每批设备购入前，SpaceX 先付该批设备款的 15% 作为首期租金，此后每批各按约五年的租期，按季支付本金和利息。若全部购齐，预计融资本金约为 436 亿美元，利息另计。合同期内的加权平均利率约为 8.28%。申报文件没有列出最低采购额或已经交付的数量。
 
 ### 台积电为亚利桑那第五座先进晶圆厂奠基，公布凤凰城南园区规划
 
@@ -64,6 +64,19 @@ tags: []
 
 *白宫当天视频的预览画面显示，特朗普与魏哲家手持铁铲参加凤凰城的奠基仪式。这场仪式对应台积电在亚利桑那的第五座先进晶圆厂，后方可见工人与工程设备。 图片来源：[The White House / 2026-12-04 video still](https://www.whitehouse.gov/videos/president-trump-participates-in-a-groundbreaking-ceremony-at-tsmc-in-phoenix-az/)。点击图片查看原尺寸。*
 <!-- /radar-visual:tsmc-arizona-fab-five-groundbreaking -->
+
+### YouTube 开始把完全由 AI 生成的歌曲排除在音乐订阅分账之外
+
+<a id="radar-youtube-music-ai-payouts"></a>
+
+- 来源：YouTube
+- 来源渠道：官方
+- 证据性质：官方宣称
+- 原始日期：2026-12-04
+- 链接：https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/
+- 摘要：YouTube 把分账和标注分开处理。平台正逐步把完全由 AI 生成的歌曲排除在音乐订阅收入分配之外；AI 在创作中起重要作用的歌曲，则会在 YouTube 和 YouTube Music 上标注。看到标签，不能就此断定这首歌失去了订阅分账资格。
+
+歌手及其代表也可以选择参加歌声检测。平台找到疑似模仿歌手声音的 AI 内容后，由歌手决定是否申请移除，不会一命中就自动下架。
 
 ### 美国教育部撤回 2024 年学校 AI 反歧视指南
 
@@ -120,7 +133,31 @@ tags: []
 - 链接：https://www.prnewswire.com/news-releases/cheetah-mobile-announces-third-quarter-2026-unaudited-consolidated-financial-results-302957598.html
 - 摘要：猎豹移动披露未经审计的第三季度业绩：「机器人及其他」收入同比增长 48.3%，至人民币 6,220 万元，调整后经营亏损收窄至 2,390 万元。公司称机器人销量增长带动了收入，同比增幅也包含收购轻型机械臂供应商 UFACTORY 带来的贡献，不能当作纯 AI 收入或完全的内生增长。集团归属股东净利润为人民币 6,340 万元，净利润改善主要来自出售股权投资的收益，并不意味着机器人板块已经盈利。
 
+## 产品与真实采用
+
+### Amazon 公开 FAR-1 的部署情况：已有约 500 台机器人在生产中使用
+
+<a id="radar-amazon-far-one-production"></a>
+
+- 来源：Amazon Frontier AI & Robotics
+- 来源渠道：博客
+- 证据性质：官方宣称
+- 原始日期：2026-12-04
+- 链接：https://far.amazon/blog/far-1-base/
+- 摘要：Amazon 的机器人团队介绍了拥有 620 亿参数的基础模型 FAR-1。让机器人从一堆杂物中取出一件物品，需要认出目标，还要判断它与周围物品的距离。FAR-1 可以处理图像、物体分割结果、深度图和机器人动作。团队称，已与 Amazon Robotics 合作，把模型用于约 500 台实际作业的机器人。团队也把现场发现的物品密集杂乱等难例加入训练数据。这里统计的是使用模型的机器人数量，未说明这些机器人能独立完成多大比例的任务。
+
 ## 能力与证据
+
+### OpenAI 公布六篇四维球面手稿，附上一项 Lean 形式化证明
+
+<a id="radar-openai-math-four-spheres"></a>
+
+- 来源：OpenAI
+- 来源渠道：GitHub
+- 证据性质：作者研究
+- 原始日期：2026-12-04
+- 链接：https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/history.md
+- 摘要：如果一个光滑的四维空间和标准四维球面之间存在一一对应，正反两个方向的映射都连续，能否进一步找到双向都光滑的对应？OpenAI 在 12 月 4 日的更新中给出了否定答案的候选证明。六篇手稿围绕两条构造路线及相关结果展开。团队称，随附的 Lean 证明对应一个存在性命题：有一种光滑四维流形，与标准四维球面同胚，却不微分同胚。[仓库说明](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/README.md)将这些由未具名内部模型生成的手稿定位为原始研究材料。一项命题附有形式化证明，不等于六篇手稿的所有论证都经过了独立复核。
 
 ### Anthropic 公布 Claude 的预训练损失曲线，相近的损失对应不同的能力表现
 
@@ -131,7 +168,7 @@ tags: []
 - 证据性质：作者研究
 - 原始日期：2026-12-04
 - 链接：https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
-- 摘要：Anthropic 首席科学家 Jared Kaplan 公布了 Claude 系列随时间变化的预训练损失，包括部分内部模型。损失反映模型预测文本的表现。Claude 3.5、3.6 和 3.7 Sonnet 的预训练损失几乎相同，在 Anthropic 自己的综合能力指数（AECI）上的得分却分别为 130、133 和 140。Kaplan 用这个例子说明，仅看预训练损失难以捕捉强化学习带来的变化，并建议把能力测试、实际监测和独立评估一起纳入判断。两家实验室各用自己的数据和量尺，图里可以看各自的趋势。
+- 摘要：Anthropic 在 12 月 4 日的公告中介绍了首席科学家 Jared Kaplan 公开的 Claude 系列随时间变化的预训练损失，包括部分内部模型。损失反映模型预测文本的表现。Claude 3.5、3.6 和 3.7 Sonnet 的预训练损失几乎相同，在 Anthropic 自己的综合能力指数（AECI）上的得分却分别为 130、133 和 140。仅看预训练损失，难以捕捉强化学习带来的能力变化。Kaplan 建议结合多项指标，并让独立评估人员自行测试模型。图中 Anthropic 与 OpenAI 使用不同的数据集和计量单位，适合分别看各自的走势。
 
 <!-- radar-visual:anthropic-openai-pretraining-loss -->
 [![Anthropic 与 OpenAI 各自的预训练损失曲线并列显示，两边的损失都随时间总体走低](<https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png>)](<https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png>)
@@ -155,6 +192,43 @@ tags: []
 
 *看最左两组，物体位置变化时，成功率从原版的 27% 升至 Ash-Libero 的 39%，环境变化时由 56% 到 67%。这张图采用 LIBERO-PRO 仿真数据，团队也用该基准选择最终检查点。 图片来源：[Multiverse Computing / Ash, Figure 3](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)。点击图片查看原尺寸。*
 <!-- /radar-visual:ash-libero-pro-scene-changes -->
+
+## 构建与运行
+
+### Chronos-3 能把上线计划写进负载预测
+
+<a id="radar-amazon-chronos-three"></a>
+
+- 来源：Amazon Science
+- 来源渠道：博客、GitHub
+- 证据性质：作者实测
+- 原始日期：2026-12-04
+- 链接：https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language
+- 摘要：新模型只接收约 5% 的镜像请求，接下来 24 小时却要接管全部线上流量。只看历史曲线，容量规划很容易低估新服务的需求。Amazon 团队用公开的云负载记录模拟这次切换：加入迁移说明后，Chronos-3 预测旧服务的 CPU 需求逐步降到零，新服务的需求随之上升。这里的切换是模拟场景，不是一次真实上线的成绩。
+
+[项目 v3.0.0](https://github.com/amazon-science/chronos-forecasting/releases/tag/v3.0.0) 提供五档模型。文字说明是可选输入，也可以只用数值序列做概率预测。
+
+### PaddleOCR-VL-1.8 每秒处理 4.34 页，测的是怎样的负载？
+
+<a id="radar-paddleocr-vl-eighteen-throughput"></a>
+
+- 来源：PaddleOCR
+- 来源渠道：博客
+- 证据性质：作者实测
+- 原始日期：2026-12-04
+- 链接：https://huggingface.co/blog/PaddlePaddle/paddleocr-vl-18-higher-accuracy-faster-inference-b
+- 摘要：PaddleOCR 团队在 12 月 4 日的技术文章中，披露了[前一天已宣布可用](https://github.com/PaddlePaddle/PaddleOCR)的文档解析模型在不同并发量下的表现。团队用一张 80 GB 的 NVIDIA A100，处理 OmniDocBench v1.6 里 1,651 张预先渲染的页面，关闭了前缀缓存和多模态预处理缓存。并发数从 16 提到 160，整体吞吐量从每秒 3.22 页升到 4.34 页。这个数字能帮助估算批量归档的处理能力，却不能回答用户上传一页文件要等多久。
+
+### MiniMax 预判工具何时返回，再调整训练集群的算力分配
+
+<a id="radar-minimax-forge-predictive-rollout"></a>
+
+- 来源：MiniMax
+- 来源渠道：博客
+- 证据性质：作者实测
+- 原始日期：2026-12-04
+- 链接：https://huggingface.co/blog/MiniMaxAI/forge-v2
+- 摘要：智能体调用工具时，模型暂时不用生成文字。等一批工具结果同时回来，系统又要集中读入大段内容。MiniMax 介绍了训练 [M4](../daily-ai-radar-2026-12-04/#radar-minimax-m4) 的 Forge 2.0 如何应对这种变化：每隔 5 秒更新一次预测，估算工具还要运行多久、会返回多少内容，再判断读入上下文和生成回答两类工作是否值得重新分配算力。团队自测，按单位时间跑完的训练轨迹数计算，这种方式比固定分配高 51%，比负载变化后再调整高 13%。这里比较的是训练时的吞吐量，不能据此估算线上用户要等多久。
 
 ## 延伸阅读
 
