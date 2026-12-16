@@ -10,7 +10,7 @@ coverImage: /images/radar/daily-ai-radar-2026-11-15-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-11-15.mp3
 audioDuration: 996
 audioSize: 7968527
-audioNotice: "封面与 AI 播客保留首发版的 6 条选题。正文另补 4 条，共 10 条。"
+audioNotice: "AI 播客保留首发版的 6 条选题。正文另补 4 条，共 10 条。"
 draft: false
 plainSummary: "Cybercab 月费回应和正式价格有何区别？再看抓取仿真的时间步长、浏览器任务里的阻碍和文档引用的实际落点。"
 ---

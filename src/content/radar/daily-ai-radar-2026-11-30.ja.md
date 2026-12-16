@@ -7,6 +7,7 @@ radarFormat: 2
 lang: ja
 draft: false
 tags: []
+coverImage: /images/radar/daily-ai-radar-2026-11-30.ja-infographic.webp
 ---
 
 対象期間：2026-11-29 12:00から2026-11-30 12:00まで（日本時間、開始を含まず終了を含む）。MeMoの紹介記事は今回の公開ですが、元論文は2026年5月です。

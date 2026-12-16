@@ -10,7 +10,7 @@ coverImage: /images/radar/daily-ai-radar-2026-11-13-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-11-13.mp3
 audioDuration: 1398
 audioSize: 11187231
-audioNotice: "封面与 AI 播客保留首发版的 8 条选题。正文另补 5 条，共 13 条。"
+audioNotice: "AI 播客保留首发版的 8 条选题。正文另补 5 条，共 13 条。"
 draft: false
 plainSummary: "英伟达高管交接，百度区分文心 API 与权重开放日。Mirendil 披露融资，Muse 代打电话，Expo 把应用验证搬到云端。"
 ---

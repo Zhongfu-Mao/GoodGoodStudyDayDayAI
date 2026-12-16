@@ -8,6 +8,7 @@ lang: zh
 draft: false
 tags: []
 description: "远程使用受控算力的新规、macOS 的授权变化，以及 Ask Maps 各地区可用的功能。"
+coverImage: /images/radar/daily-ai-radar-2026-11-17-infographic.webp
 ---
 
 回溯补编｜本期覆盖 2026 年 11 月 16 日 12:00 至 17 日 12:00（日本时间）。延伸阅读单列，不计入当日新事件。

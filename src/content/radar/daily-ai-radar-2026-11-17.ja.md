@@ -8,6 +8,7 @@ lang: ja
 draft: false
 tags: []
 description: "先端半導体の遠隔利用を巡る米国の規則、macOSの権限変更、Ask Mapsの地域別提供範囲。"
+coverImage: /images/radar/daily-ai-radar-2026-11-17.ja-infographic.webp
 ---
 
 補遺｜対象期間は日本時間の2026年11月16日12時から17日12時まで。深掘りは当日の新規ニュースと区別した。

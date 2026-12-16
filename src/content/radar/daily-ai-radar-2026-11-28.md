@@ -7,6 +7,7 @@ radarFormat: 2
 lang: zh
 draft: false
 tags: []
+coverImage: /images/radar/daily-ai-radar-2026-11-28-infographic.webp
 ---
 
 覆盖窗口：2026-11-27 12:00 至 2026-11-28 12:00（日本时间，起点不含、终点含）。末尾两篇为延伸阅读，保留原始日期，不计作本期新事件。

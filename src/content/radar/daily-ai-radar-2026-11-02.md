@@ -10,7 +10,7 @@ audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-
 audioDuration: 826
 audioSize: 6605198
 coverImage: /images/radar/daily-ai-radar-2026-11-02-infographic.webp
-audioNotice: "封面与 AI 播客保留首发版的 6 条选题。正文另补 4 条，共 10 条。"
+audioNotice: "AI 播客保留首发版的 6 条选题。正文另补 4 条，共 10 条。"
 draft: false
 plainSummary: "巴林拟设 AI 批发银行，Context Labs 把工业数据与出处一同交给模型。再看交互卡片怎样传值、工具为何拒收某些参数。"
 ---

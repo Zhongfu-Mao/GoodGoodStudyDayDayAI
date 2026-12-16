@@ -10,7 +10,7 @@ audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-
 audioDuration: 776
 audioSize: 6208763
 coverImage: /images/radar/daily-ai-radar-2026-11-02.ja-infographic.webp
-audioNotice: "表紙とAI音声は初版（6件）のものです。本文は4件を追加し、全10件に更新しました。"
+audioNotice: "AI音声は初版（6件）のものです。本文は4件を追加し、全10件に更新しました。"
 draft: false
 plainSummary: "バーレーンでAI活用を前提とした銀行を計画。工場の記録を出典付きで渡す仕組みや、対話カードとツールの引数を確認する。"
 ---

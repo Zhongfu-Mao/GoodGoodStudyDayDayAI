@@ -10,7 +10,7 @@ coverImage: /images/radar/daily-ai-radar-2026-11-13.ja-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-11-13.ja.mp3
 audioDuration: 1305
 audioSize: 10440129
-audioNotice: "表紙とAI音声は初版（8件）のものです。本文は5件を追加し、全13件に更新しました。"
+audioNotice: "AI音声は初版（8件）のものです。本文は5件を追加し、全13件に更新しました。"
 draft: false
 plainSummary: "NVIDIAの経営交代、百度のAPIと重みの公開日程、Mirendilの資金調達を確認。Museの電話代行とExpoのクラウド検証も取り上げる。"
 ---
