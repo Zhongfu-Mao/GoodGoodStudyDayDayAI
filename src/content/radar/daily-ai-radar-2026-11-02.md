@@ -5,23 +5,73 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
+tags: []
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-11-02.mp3
 audioDuration: 826
 audioSize: 6605198
-audioNotice: 音频由AI生成，欢迎反馈内容问题。
 coverImage: /images/radar/daily-ai-radar-2026-11-02-infographic.webp
+audioNotice: "封面与 AI 播客保留首发版的 6 条选题。正文另补 4 条，共 10 条。"
 draft: false
-tags: []
+plainSummary: "巴林拟设 AI 批发银行，Context Labs 把工业数据与出处一同交给模型。再看交互卡片怎样传值、工具为何拒收某些参数。"
 ---
 
-覆盖窗口：2026年11月1日12:00至11月2日12:00（日本时间）。项目观察另列确认日；延伸阅读保留原始日期，不视为今日发布。
+覆盖窗口：2026-11-01 12:00 至 2026-11-02 12:00（日本时间，起点不含、终点含）。没有明确首发日期的项目另标观察日。
 
 ## 本期重点
 
-- [ParticleDB验证：区分后续修复声明与受测版本的真实结果](#radar-jepsen)
-- [推理effort：拉满之前，先考虑如何验证任务真的失败](#radar-effort)
+- [巴林拟设面向机构的银行，央行原则性批准之后还差什么](#radar-bahrain-bank-approval)
+- [Context Labs 让不同模型一起用可追溯的工厂记录](#radar-context-labs-lineage)
+- [FastMCP 修正了把 true 判成数字 1 的接口错误](#radar-fastmcp-json-arguments)
+
+## 产业与治理
+
+### 巴林拟设面向机构的 AI 银行，央行只给了原则性批准
+
+<a id="radar-bahrain-bank-approval"></a>
+
+- 来源：Mumtalakat / ARP Group
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-11-01
+- 链接：https://www.prnewswire.com/news-releases/on-the-sidelines-of-gateway-gulf-2026-mumtalakat-and-arp-group-partner-to-establish-an-ai-native-wholesale-bank-in-bahrain-302925759.html
+- 摘要：巴林主权财富基金 Mumtalakat 与 ARP Group 宣布合作筹设批发银行，面向受监管金融机构、支付公司和有跨境业务的企业。设想是把多市场、多币种业务做成能直接接入客户系统的 API，在运营中使用 AI，同时保留人工监督和风险控制。双方披露，该项目已获巴林央行原则性批准，取得最终授权后才能开展受监管业务，具体服务也要分阶段推出。对准备接入的企业，先要核实的是哪项业务取得许可、何时能用，不能把筹建公告当成开户入口。
+
+## 产品与真实采用
+
+### Context Labs 把工厂记录和出处打包，换模型时带走同一份依据
+
+<a id="radar-context-labs-lineage"></a>
+
+- 来源：Context Labs
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-11-01
+- 链接：https://www.prnewswire.com/news-releases/context-labs-ai-distillery-lets-enterprises-run-sovereign-ai-on-data-they-own-302925650.html
+- 摘要：Context Labs 发布 AI Distillery，先把业务表格和非结构化记录里的设备、工序等概念对齐到行业词表，再将结果及其来源整理为企业自己持有的数据包。公司在能源行业的演示里，让回答中的数字可以追溯到工厂的原始记录。对需要更换模型的团队，这让测试可以从一个具体问题开始：用同一批工厂记录问两个模型，检查各自引用的是不是同一台设备、同一段时间。能追回一个数字来自哪张表，不保证原表没有错，也不保证不同模型会做出相同判断。
 
 ## 构建与运行
+
+### Qwen Code 默认打开交互卡片，发送前能看清下轮会带走什么
+
+<a id="radar-qwen-card-context"></a>
+
+- 来源：Qwen Code
+- 来源渠道：GitHub
+- 证据性质：项目说明
+- 原始日期：2026-11-01
+- 链接：https://github.com/QwenLM/qwen-code/releases/tag/v0.26.5
+- 摘要：Qwen Code 0.26.5 默认启用 Generated UI。用户在交互卡片里选择的值可以作为下一轮上下文出现在输入框上方，发送前还可以移除。比如先试选一个运行环境，后来改口只问设计，原来那次选择不必跟着问题一起送出。同一版本也收紧了本地验证拉取请求时的工作区复用条件：只有当前检出恰好是待验提交、工作树又干净时，/verify-pr 才复用它。一个变化让输入可见，另一个让验证对应到确切版本。
+
+### FastMCP 修正参数校验：数字 1 不再和布尔值 true 混用
+
+<a id="radar-fastmcp-json-arguments"></a>
+
+- 来源：FastMCP
+- 来源渠道：GitHub
+- 证据性质：项目说明
+- 原始日期：2026-11-01
+- 链接：https://github.com/PrefectHQ/fastmcp/releases/tag/v4.1.5
+- 摘要：Python 里布尔值 True 与整数 1 可以比较为相等，但 JSON 接口可能只允许其中一种。FastMCP 4.1.5 修正了 JSON Schema 中 const 和 enum 的比较，限定为数字 1 的字段不会再放过布尔值 true。开启严格输入校验的 OpenAPI 工具还会拒绝未声明参数；提取提示词时缺少必填项会返回参数无效。对调用方，下一次遇到错误先看是值的类型不对、字段多了，还是上游超时，比反复用同一份参数重试更有用。
 
 ### Python升级后的依赖排错：先分清本地旧锁定与应用锁文件
 

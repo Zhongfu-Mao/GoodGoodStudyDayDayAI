@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "date": "2026-11-21",
+  "visuals": [
+    {
+      "id": "fujitsu-causal",
+      "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000641.000093942.html",
+      "originalImageUrl": "https://prcdn.freetls.fastly.net/release_image/93942/641/93942-641-cf8cd9f2439347d747c70c05e9997523-3077x1093.jpg",
+      "asset": "https://prcdn.freetls.fastly.net/release_image/93942/641/93942-641-cf8cd9f2439347d747c70c05e9997523-3077x1093.jpg",
+      "credit": "富士通",
+      "review": "accepted",
+      "zh": {
+        "heading": "全家和富士通试验：顾客买下环保内衣，究竟受什么影响？",
+        "alt": "已有数据推导的关系图与语言模型补出的中间因素",
+        "caption": "右图从 a 到 d 的实线旁，多了一条经过 h 和 i 的紫色虚线。它表示模型提出的可能解释，是否真的影响购买还要另找证据。"
+      },
+      "ja": {
+        "heading": "ファミリーマートと富士通、環境配慮型インナーの購入を促す要因を検証",
+        "alt": "データから得た関係と、言語モデルが補った中間要因",
+        "caption": "右図では a から d へ向かう実線の横に、h と i を経由する紫の破線が加わる。これはモデルが挙げた仮説で、実際に購入に影響したかは別途確かめる必要がある。"
+      }
+    },
+    {
+      "id": "planning-ai-survey",
+      "sourceUrl": "https://corp.rakuten.co.jp/news/press/2026/1120_01.html",
+      "originalImageUrl": "https://corp.rakuten.co.jp/news/assets/img/press/2026_press_jp/1120_01/%E2%91%A0%E4%BC%81%E7%94%BB%E6%A5%AD%E5%8B%99%E3%81%AB%E3%81%91%E3%82%8BAI%E3%81%AE%E6%B4%BB%E7%94%A8%E7%8A%B6%E6%B3%81.jpg",
+      "asset": "https://corp.rakuten.co.jp/news/assets/img/press/2026_press_jp/1120_01/%E2%91%A0%E4%BC%81%E7%94%BB%E6%A5%AD%E5%8B%99%E3%81%AB%E3%81%91%E3%82%8BAI%E3%81%AE%E6%B4%BB%E7%94%A8%E7%8A%B6%E6%B3%81.jpg",
+      "credit": "楽天インサイト",
+      "review": "accepted",
+      "zh": {
+        "heading": "乐天调查：企划岗位的 AI 使用率，和使用者的感受要分开",
+        "alt": "994 名受访者在企划工作中使用 AI 的程度和年龄分布",
+        "caption": "首行的 63.1% 来自深蓝色的积极使用者（29.1%）与蓝色的部分使用者（34.0%）。仅仅试过的 12.4% 没有算进去，这一行也没有衡量效率提升。"
+      },
+      "ja": {
+        "heading": "楽天調査、企画職のAI利用率と経験者が感じた効果を区別",
+        "alt": "回答者994人の企画業務での AI 活用状況と年代別の内訳",
+        "caption": "全体の活用率63.1％は、積極的に活用する29.1％と一部で活用する34.0％の合計だ。試した程度の12.4％は含まず、この数字は効率の改善幅も表していない。"
+      }
+    },
+    {
+      "id": "adapter-difficulty",
+      "sourceUrl": "https://huggingface.co/blog/harness-adapters-at-scale",
+      "originalImageUrl": "https://huggingface.co/buckets/huggingface/harness-adapters-blog-assets/resolve/images/difficulty-check.png",
+      "asset": "https://huggingface.co/buckets/huggingface/harness-adapters-blog-assets/resolve/images/difficulty-check.png",
+      "credit": "Hugging Face",
+      "review": "accepted",
+      "zh": {
+        "heading": "Harness adapter 把强化学习放回真实 agent 运行环",
+        "alt": "每题尝试四次或八次时，按解出次数统计的任务分布",
+        "caption": "绿色柱表示有时能解出、有时会失败的题。左边四次尝试组筛出 113 道，右边八次组筛出 58 道；两组题目总数不同，不能据此判断多试几次会让表现变差。"
+      },
+      "ja": {
+        "heading": "Harness adapterは強化学習を実際のagent実行ループに戻す",
+        "alt": "各問を4回または8回試し、正解回数別に集計した課題数",
+        "caption": "緑の棒は成功と失敗の両方が観測された課題だ。左の4回試行群では113問、右の8回試行群では58問が該当するが、母数が異なるので試行を増やすと成績が落ちるとは言えない。"
+      }
+    }
+  ]
+}

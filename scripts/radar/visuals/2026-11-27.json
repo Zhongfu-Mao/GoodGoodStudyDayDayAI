@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "date": "2026-11-27",
+  "visuals": [
+    {
+      "id": "prefix-reuse-scope",
+      "sourceUrl": "https://blog.dailydoseofds.com/p/rethinking-kv-caching-for-production-e3a",
+      "originalImageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/9b4b874e-c487-4872-a9df-eb59252341ba_1200x900.png",
+      "asset": "https://substack-post-media.s3.amazonaws.com/public/images/9b4b874e-c487-4872-a9df-eb59252341ba_1200x900.png",
+      "credit": "Daily Dose of Data Science / Avi Chawla",
+      "review": "accepted",
+      "zh": {
+        "heading": "LMCache教程拆解独立KV缓存守护进程与非前缀复用",
+        "alt": "相同系统提示和文档前缀与变化的用户问题，对应可复用与新计算KV的教学图",
+        "caption": "橙色框是重复前缀，蓝色框是每次变化的问题；复用成立的前提是模型配置及此前上下文、位置相同。图中文字把文档 KV 简写成“每次相同”，不能推广到任意换序或拼接文档；CacheBlend 正是为跨文档依赖补做选择性计算。"
+      },
+      "ja": {
+        "heading": "LMCache解説、独立KVキャッシュデーモンと非プレフィックス再利用を整理",
+        "alt": "同じシステム指示・文書の接頭辞と変わる質問を、再利用KVと新規計算に分けた解説図",
+        "caption": "橙は繰り返す接頭辞、青は毎回変わる質問です。再利用にはモデル設定、先行文脈、位置の一致が必要です。図中の文書KVが「毎回同じ」という表現を、文書の並べ替えや任意の結合へ一般化できません。CacheBlendは文書間の依存を一部再計算で補います。"
+      }
+    },
+    {
+      "id": "parse-multipass-tradeoff",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+      "originalImageUrl": "https://huggingface.co/datasets/nvidia/Nemotron-Parse-Blog-Assets/resolve/main/images/figure-05-multipass.png",
+      "asset": "https://huggingface.co/datasets/nvidia/Nemotron-Parse-Blog-Assets/resolve/main/images/figure-05-multipass.png",
+      "credit": "NVIDIA / Nemotron Parse team",
+      "review": "accepted",
+      "zh": {
+        "heading": "NVIDIA为Nemotron Parse补齐开放数据、微调配方与DFlash2",
+        "alt": "单遍整页解析、双遍裁切重读，以及结合独立区域检测器的三遍文档解析示意",
+        "caption": "从上往下看：单遍直接输出整页结构；双遍重读解析器找到的表格与图表；三遍把额外检测器提出的区域也纳入重读，再合并回页面。更多局部视图有助于找回细节或漏区，但会增加请求与计算，不是三遍必然比单遍更快。"
+      },
+      "ja": {
+        "heading": "NVIDIA、Nemotron Parseに公開データ、適応レシピ、DFlash2を追加",
+        "alt": "全ページ一回、領域crop再読、独立領域検出器も使う三段階の文書解析を比較する図",
+        "caption": "上から、一回でページ構造を出す経路、parserが見つけた表や図を再読する経路、追加detectorの領域も合わせて再読・統合する経路です。細部や見落としの回復を狙いますが、リクエストと計算は増えます。三段階ほど常に速いという図ではありません。"
+      }
+    },
+    {
+      "id": "electra-boundary-window",
+      "sourceUrl": "https://huggingface.co/blog/knowledgator/modernelectra",
+      "originalImageUrl": "https://cdn-uploads.huggingface.co/production/uploads/6405f62ba577649430be5124/0li1bf6RMNdKS6nslW9mb.gif",
+      "asset": "https://cdn-uploads.huggingface.co/production/uploads/6405f62ba577649430be5124/0li1bf6RMNdKS6nslW9mb.gif",
+      "credit": "Knowledgator / ModernELECTRA",
+      "review": "accepted",
+      "zh": {
+        "heading": "ModernELECTRA用边界窗口重建兼顾小型编码器分类与嵌入",
+        "alt": "由窗口两侧隐藏状态加权混合，预测原始词cooked而非替换词ate的动图",
+        "caption": "动图先圈出包含目标词的窗口，再取两端状态，按与目标的距离加权混合，用来恢复原始词 cooked，而不是输入中的替换词 ate。目标词自己的状态不参与重建输入；这项辅助训练促使最终表示保留邻域信息，不代表未微调模型已是成品检索向量模型。"
+      },
+      "ja": {
+        "heading": "ModernELECTRA、境界ウィンドウ再構成で小型エンコーダの分類と埋め込みを両立",
+        "alt": "窓の両端の隠れ状態を重み付きで混ぜ、置換語ateではなく元のcookedを予測する動画",
+        "caption": "目標語を含む窓を取り、その両端の状態を目標までの距離で重み付けして混ぜ、入力のateではなく元のcookedを復元します。目標語自身の状態を再構成の入力には使いません。近傍情報を残すための補助学習で、未調整checkpointが完成済み検索embeddingモデルという意味ではありません。"
+      }
+    }
+  ]
+}

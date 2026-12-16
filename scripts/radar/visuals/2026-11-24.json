@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "date": "2026-11-24",
+  "visuals": [
+    {
+      "id": "robotrack-overview",
+      "sourceUrl": "https://huggingface.co/blog/allenai/robotrack",
+      "originalImageUrl": "https://www.datocms-assets.com/64837/1795407698-robotrack-blog-draft-google-docs-image-2.png",
+      "credit": "Ai2 / RoboTrack",
+      "zh": {
+        "heading": "RoboTrack：把点追踪放到杂乱、遮挡的机器人操作视频中测试",
+        "alt": "RoboTrack 模拟轨迹训练、真实视频基准与移液应用的三部分关系图",
+        "caption": "左上是用于训练的模拟点轨迹，右上是人工核验的真实视频评估，下方展示从示范到执行的移液任务。训练数据与测试视频是不同角色；箭头不表示模拟结果能无条件迁移到所有真实机器人。"
+      },
+      "ja": {
+        "heading": "RoboTrack：雑然とした環境や遮蔽を含むロボット操作動画で点追跡を評価",
+        "alt": "RoboTrackの模擬軌跡による訓練、実動画の評価、ピペット操作への応用の関係図",
+        "caption": "左上は訓練用の模擬点軌跡、右上は人手検証済み実動画による評価、下段は示範から実行へ進むピペット操作です。訓練データと評価動画は別の役割で、矢印はあらゆる実ロボットへの無条件な転移を意味しません。"
+      },
+      "asset": "https://www.datocms-assets.com/64837/1795407698-robotrack-blog-draft-google-docs-image-2.png",
+      "review": "accepted"
+    },
+    {
+      "id": "switch-shared-thread",
+      "sourceUrl": "https://blog.dailydoseofds.com/p/youre-using-coding-agents-at-half",
+      "originalImageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/02a95fad-d546-49e7-8319-eef58ab7a29d_2752x1536.jpeg",
+      "credit": "Daily Dose of Data Science / Avi Chawla",
+      "zh": {
+        "heading": "Switch AI 演示：把修复和独立工作目录中的评审放回同一 Slack 线程",
+        "alt": "左侧人工搬运终端 diff 和评审意见，右侧在同一 Slack 房间串联报错修复与评审",
+        "caption": "左侧的人在两个终端之间传递改动与意见，同事看不到完整过程；右侧把报错、分支修复和 Codex 评审放入同一线程。这里改善的是工作可见性，不表示图中的评审指令已经变成技术只读隔离。"
+      },
+      "ja": {
+        "heading": "Switch AIの実演：修正と別作業ディレクトリでのレビューを同じSlackスレッドへ",
+        "alt": "端末間でdiffと指摘を人が転送する左側と、同じSlackルームで報告・修正・レビューする右側",
+        "caption": "左では人が二つの端末間で変更と指摘を運び、同僚に全体が見えません。右では報告、ブランチ修正、Codexレビューを一つのスレッドへ集めます。改善するのは作業の可視性で、レビュー指示が技術的な読み取り専用隔離になったわけではありません。"
+      },
+      "asset": "https://substack-post-media.s3.amazonaws.com/public/images/02a95fad-d546-49e7-8319-eef58ab7a29d_2752x1536.jpeg",
+      "review": "accepted"
+    },
+    {
+      "id": "dispatch-parallel",
+      "sourceUrl": "https://blog.bytebytego.com/p/doordash-dispatch-building-a-lightning",
+      "originalImageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/901e9894-e76a-4af9-91d7-0e2a1badd0f5_4776x2152.png",
+      "credit": "ByteByteGo",
+      "zh": {
+        "heading": "DoorDash Dispatch：拆开协调与计算，保留跨分区的全局协调",
+        "alt": "单体串行派单与协调层分配多个计算节点再合并优化的架构对比",
+        "caption": "左侧把候选生成、路线评估和优化串在单节点，右侧先由协调层分工，再并行计算，最后做跨分区合并与全局优化。增加节点只解决部分问题，图中保留的全局协调正是避免局部选择互相冲突的关键。"
+      },
+      "ja": {
+        "heading": "DoorDash Dispatch：調整と計算を分けても、分割境界をまたぐ全体調整を残す",
+        "alt": "単体の逐次配送割当と、調整層が計算ノードへ分配して全体最適化する構成の比較",
+        "caption": "左は候補生成、経路評価、最適化を一つのノードで逐次実行し、右は調整層による分配、並列計算、分割境界をまたぐ統合と全体最適化へ進みます。ノード増加だけでは不十分で、局所判断の衝突を防ぐ全体調整が残されています。"
+      },
+      "asset": "https://substack-post-media.s3.amazonaws.com/public/images/901e9894-e76a-4af9-91d7-0e2a1badd0f5_4776x2152.png",
+      "review": "accepted"
+    }
+  ]
+}

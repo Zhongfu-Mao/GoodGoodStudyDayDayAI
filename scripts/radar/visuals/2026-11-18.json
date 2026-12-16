@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "date": "2026-11-18",
+  "visuals": [
+    {
+      "id": "gemini-channels",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+      "originalImageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_Gemini_Tasks_-_Text__Ema.width-1200.format-webp.webp",
+      "asset": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_Gemini_Tasks_-_Text__Ema.width-1200.format-webp.webp",
+      "credit": "Google",
+      "review": "accepted",
+      "zh": {
+        "heading": "Gemini 代办：分开看任务执行和操作授权",
+        "alt": "Gemini 设置中的 Channels 入口和短信、邮件选项",
+        "caption": "左图选中 Channels，右图展示从短信或邮件发起任务、接收进度的选项。能从哪里发起任务，和允许它代做哪些操作，是两件事。"
+      },
+      "ja": {
+        "heading": "Gemini のタスク代行：実行環境と操作権限を分けて見る",
+        "alt": "Gemini の設定で Channels を選ぶ画面とテキスト、メールの選択肢",
+        "caption": "左で Channels を選ぶと、右にタスクを開始して進捗を受け取る連絡手段が表示される。どこから依頼できるかと、どの操作まで任せるかは別の設定だ。"
+      }
+    },
+    {
+      "id": "sales-workflows",
+      "sourceUrl": "https://openai.com/index/introducing-chatgpt-for-sales/",
+      "originalImageUrl": "https://images.ctfassets.net/kftzwdyauwt9/48BvXASnmKpi0EzXrUaWyG/5dc54e82256fe60ad4fe6431d3a6412e/introducing-chatgpt-for-sales-connected-tools.png",
+      "asset": "https://images.ctfassets.net/kftzwdyauwt9/48BvXASnmKpi0EzXrUaWyG/5dc54e82256fe60ad4fe6431d3a6412e/introducing-chatgpt-for-sales-connected-tools.png",
+      "credit": "OpenAI",
+      "review": "accepted",
+      "zh": {
+        "heading": "ChatGPT for Sales：把客户背景带到会前准备和跟进",
+        "alt": "ChatGPT for Sales 按六类销售工作列出的工具",
+        "caption": "左下是会议记录，上方中间是客户管理，右下是报价与合同。跟进一个客户可能要跨三组工具，清单本身并不代表已经获得每个系统的写入权限。"
+      },
+      "ja": {
+        "heading": "ChatGPT for Sales：商談準備やフォローに顧客情報を活用",
+        "alt": "ChatGPT for Sales が営業の業務別に示す6群のツール",
+        "caption": "左下は商談の記録、上段中央は顧客管理、右下は見積もりや契約だ。一社のフォローでも三つの領域をまたぐが、掲載されているだけで各システムの更新権限があるわけではない。"
+      }
+    },
+    {
+      "id": "datasette-worker",
+      "sourceUrl": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
+      "originalImageUrl": "https://static.simonwillison.net/static/2026/datasette-lite-diag.webp",
+      "asset": "https://static.simonwillison.net/static/2026/datasette-lite-diag.webp",
+      "credit": "Simon Willison",
+      "review": "accepted",
+      "zh": {
+        "heading": "Datasette Lite：在浏览器运行 Python，并给演示固定版本",
+        "alt": "Datasette Lite 在浏览器内转发请求并返回查询结果的路径",
+        "caption": "沿实线看，请求经 Service Worker 和页面脚本转送到右侧绿色区域，Python 在那里查询 SQLite。虚线是结果回到页面的路线，整个往返都发生在浏览器里。"
+      },
+      "ja": {
+        "heading": "Datasette Lite：ブラウザーで Python を動かし、デモのバージョンを固定",
+        "alt": "Datasette Lite のブラウザー内のリクエストと応答の経路",
+        "caption": "実線を追うと、リクエストは Service Worker とページのスクリプトを経て右の緑の領域に届き、Python が SQLite に問い合わせる。破線はページへ応答を返す経路で、この往復はブラウザー内で完結する。"
+      }
+    }
+  ]
+}

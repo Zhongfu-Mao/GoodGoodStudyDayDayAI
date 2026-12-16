@@ -5,26 +5,36 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
+tags: []
 coverImage: /images/radar/daily-ai-radar-2026-10-25-infographic-imagegen-20261030.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-10-25-e80c4032a02b16a53cdc43caf669f4939580ba093a194ea441759a5074824230.mp3
 audioDuration: 953
 audioSize: 7622719
-audioNotice: 音频由AI生成，欢迎反馈内容问题。
+audioNotice: "封面与 AI 播客保留首发版的 5 条选题。正文另补 5 条，共 10 条。"
 draft: false
-tags: []
-plainSummary: "从评估到强化学习与蒸馏，推理课程提供可运行的学习路线。CUDA Graph、RAG 控制环与公司级 Harness 则分别处理计算效率、证据和权限。"
+plainSummary: "推理选项、接口和提问方式怎样改变测量结果？从强制选择实验到结构化回答，回看工具如何影响读数。"
 ---
 
-*图注：身份与权限按具体工具和场景决定，个人邮件限私聊。验证结果可作 RL 奖励；蒸馏使用教师答案做监督训练。*
+推理选项、接口和提问方式怎样改变测量结果？从强制选择实验到结构化回答，回看工具如何影响读数。
 
-今天把“让模型多想”“让 GPU 少等”和“让系统知道该做什么”分开看。推理课程提供可运行的学习路线；CUDA Graph 优化的是计算启动，RAG 控制环和公司级 Harness 则决定系统怎样取证、以谁的身份行动。
+## 本期重点
 
-## 三条关键变化
+- [强制模型选一位候选人的 API 实验，测不到普通用户收到推荐的概率](#radar-convovo-interface-evidence)
+- [Pydantic AI 的关闭选项在一些模型上意味着最低档](#radar-pydantic-minimum-thinking)
+- [推理课程用同一验证器比较训练前后的变化](#radar-reasoning-course)
 
-- [先用同一验证器建立基线，再区分推理时计算、RL 与蒸馏，才知道提升来自哪里。](#radar-reasoning-course)
-- [CUDA Graph 复用启动计划，新输入仍重新计算；收益取决于形状、地址与控制流兼容。](#radar-cuda-graph-replay)
-- [延伸：公司 Agent 按工具选择身份，个人邮件只限私聊，接通工具不等于获准使用。](#radar-company-harness-reading)
+## 产业与治理
 
+### 一项强制模型选边的实验，能代表聊天产品的默认行为吗
+
+<a id="radar-convovo-interface-evidence"></a>
+
+- 来源：TechCrunch / Rebecca Bellan
+- 来源渠道：新闻报道
+- 证据性质：记者调查
+- 原始日期：2026-10-24
+- 链接：https://techcrunch.com/2026/10/24/forced-to-pick-groks-ai-model-chooses-republicans-openais-picks-democrats/
+- 摘要：TechCrunch 就 Convovo 的美国选举问答实验采访了研究者。按[研究团队公开的方法](https://convovo.ai/ballot/)，实验者开启搜索，通过 API 向 GPT-6.1 Sol 和 Grok 4.7 提问，要求每场竞选只能选出一位候选人。报道指出，在这种条件下两个模型的回答明显偏向不同方向；面向个人的聊天应用面对原始问题则会拒绝推荐。实验暴露了特定接口和提问约束下的差异，但不能推算普通用户收到同类答复的概率。若想判断倾向来自哪里，至少要把接口、是否搜索、能否拒答分开改变。
 
 ## 能力与证据
 
@@ -55,6 +65,30 @@ plainSummary: "从评估到强化学习与蒸馏，推理课程提供可运行�
 
 *从已预训练的模型出发，依次讨论评估、推理技术和强化学习或蒸馏。图中四个模块是内容结构，不代表只发布四节课，也不表示课程重新完成了模型预训练。 图片来源：[Sebastian Raschka / Ahead of AI](https://magazine.sebastianraschka.com/p/building-reasoning-models)。点击图片查看原尺寸。*
 <!-- /radar-visual:reasoning-course -->
+
+### Pydantic AI 里关闭思考，某些模型收到的其实是最低档
+
+<a id="radar-pydantic-minimum-thinking"></a>
+
+- 来源：Pydantic AI
+- 来源渠道：GitHub
+- 证据性质：项目说明
+- 原始日期：2026-10-24
+- 链接：https://github.com/pydantic/pydantic-ai/releases/tag/v2.61.0
+- 摘要：相同的“关闭思考”设置，在不同模型上并不一定代表同样的计算预算。Pydantic AI 2.61.0 会在模型无法完全关闭思考时，把 thinking=False 映射到它能接受的最低档。如果上层的服务商专用配置覆盖了通用的思考选项，也会发出警告。做推理成本实验时，只把前端开关记成开或关会漏掉这层差异。实验记录应同时保留模型版本、实际生效档位、输入输出消耗和响应时间，再与同一个任务的正确率对照。
+
+## 产品与真实采用
+
+### Qwen Code 允许手动压缩工作区会话，保留原审计记录
+
+<a id="radar-qwen-managed-compression"></a>
+
+- 来源：Qwen Code
+- 来源渠道：GitHub
+- 证据性质：项目说明
+- 原始日期：2026-10-24
+- 链接：https://github.com/QwenLM/qwen-code/releases/tag/v0.26.1
+- 摘要：长任务做了一半，上下文快满了。Qwen Code 0.26.1 允许用户通过 Web Shell 或公开接口，对绑定工作区的受管理会话手动压缩上下文。只有会话空闲时才能执行，原来的审计记录继续保留。工作区恢复时，系统还会等待状态写入稳定，并提示可以执行哪些操作。这里有两份用途不同的历史：模型下一轮读到的工作摘要，以及人用来复查决策的操作记录。即便后者完整，摘要仍可能漏掉前面定过的限制条件，恢复任务时值得先核对。
 
 ## 构建与运行
 
@@ -110,6 +144,28 @@ CUDA Graph 分三步：预热完成初始化、选择内核并准备稳定缓冲
 - 原始日期：2026-10-24
 - 链接：https://simonwillison.net/2026/Oct/24/battledrones/
 - 摘要：此前双人地图之外，作者用 Claude Opus 5.5 增加四向对称的 Compass Rose，并修改 WebSocket 联机代码，支持最多四名玩家；空位由 AI 补齐。这个版本走非音频联网路径，不能和早先的声学多人实验混成同一机制。本刊未独立试玩，它是一次有具体改动的项目记录，不是通用编码能力评测。
+
+### 同一轮出现两份 JSON，AI SDK 改用最后一份正式答复
+
+<a id="radar-ai-sdk-last-answer"></a>
+
+- 来源：Vercel AI SDK
+- 来源渠道：GitHub
+- 证据性质：项目说明
+- 原始日期：2026-10-24
+- 链接：https://github.com/vercel/ai/releases/tag/ai%407.0.153
+- 摘要：一个模型先返回草案，再返回修订后的结果。如果两条消息都含有 JSON，把文本简单拼接起来，解析器可能连第一步都过不了。Vercel AI SDK 7.0.153 修正了非流式 Responses API 的这种情况。对 OpenAI 和 Azure 的相关模型，供结构化解析的文本可以单独取最后一条 final_answer，而会话历史、生成内容、注释和用量记录仍然保留。这样既能得到单独的结果，也方便回查中间过程。解析通过只说明格式能读，不意味着最后一份的数字就一定正确。
+
+### LiteLLM 更换镜像签名密钥，旧版维护分支也受影响
+
+<a id="radar-litellm-signing-key"></a>
+
+- 来源：BerriAI / LiteLLM
+- 来源渠道：GitHub
+- 证据性质：项目说明
+- 原始日期：2026-10-24
+- 链接：https://github.com/BerriAI/litellm/releases/tag/v1.106.3
+- 摘要：LiteLLM 在 1.106.3 的发布说明中提醒，Docker 镜像和 Helm 安装包开始使用新的签名密钥。同一调整也进入了 1.103.8、1.104.6 和 1.105.4。固定信任旧公钥的团队可能遇到这样的反差：开发环境能拉到镜像，生产环境却在校验时拒绝部署。升级计划除了改版本，还应核对项目公布的公钥指纹、构建检查和集群准入规则是否一致。旧钥校验失败不能单独证明文件被篡改，也不应成为关闭完整性校验的理由。
 
 ## 延伸阅读
 

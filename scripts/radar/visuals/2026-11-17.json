@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "date": "2026-11-17",
+  "visuals": [
+    {
+      "id": "flux-horse",
+      "sourceUrl": "https://latent.space/p/bfl",
+      "originalImageUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/349354cd-819f-4893-a1cf-c7bae8662f05/flux3-strip.jpg",
+      "asset": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/349354cd-819f-4893-a1cf-c7bae8662f05/flux3-strip.jpg",
+      "credit": "Latent.Space / Black Forest Labs",
+      "review": "accepted",
+      "zh": {
+        "heading": "暂停一段视频会错过什么？从 FLUX 3 看声音的作用",
+        "alt": "灰马在草地上奔跑的三格连续画面",
+        "caption": "从左到右看马腿的伸展和收拢。静帧能展示动作变化，却没法告诉你蹄声是否恰好落在触地那一刻。"
+      },
+      "ja": {
+        "heading": "動画を一時停止すると見失うもの：FLUX 3と音の役割",
+        "alt": "草原を駆ける灰色の馬を捉えた連続する3コマ",
+        "caption": "左から右へ、馬が脚を伸ばしては引きつける様子を追える。ただし静止画だけでは、ひづめの音が着地の瞬間と重なるかどうかは分からない。"
+      }
+    },
+    {
+      "id": "instacart-tagging",
+      "sourceUrl": "https://blog.bytebytego.com/p/how-instacart-uses-llms-to-make-people",
+      "originalImageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/a9de85e3-e787-4ccd-91ea-21c55cf6c9be_3100x2022.png",
+      "asset": "https://substack-post-media.s3.amazonaws.com/public/images/a9de85e3-e787-4ccd-91ea-21c55cf6c9be_3100x2022.png",
+      "credit": "ByteByteGo",
+      "review": "accepted",
+      "zh": {
+        "heading": "重读 Instacart 搜索：同一批标签为什么既进缓存又进训练集",
+        "alt": "离线生成的搜索标签分流到缓存和实时模型训练的流程图",
+        "caption": "从左侧蓝色标签库出发，一条线通向黄色缓存，另一条通向下方的模型训练。新查询只有没命中缓存，才会沿红色箭头交给实时模型。"
+      },
+      "ja": {
+        "heading": "Instacartの検索を再読する：同じタグをキャッシュと学習に使う理由",
+        "alt": "オフラインで生成した検索タグをキャッシュとリアルタイムモデルの学習に振り分ける図",
+        "caption": "左の青いタグ群から、黄色のキャッシュと下のモデル学習へ線が分かれる。検索時に赤い矢印をたどってモデルを呼ぶのは、キャッシュにヒットしなかった場合だけだ。"
+      }
+    }
+  ],
+  "exception": "Ask Maps 的操作过程只有视频演示，封面是装饰插画；数据中心航拍也无助于理解耗电估算。本期保留能直接解释动作变化和搜索标签流向的两张原图。"
+}

@@ -5,23 +5,73 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: ja
+tags: []
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-11-02.ja.mp3
 audioDuration: 776
 audioSize: 6208763
-audioNotice: AI生成の音声です。内容へのフィードバックをお寄せください。
 coverImage: /images/radar/daily-ai-radar-2026-11-02.ja-infographic.webp
+audioNotice: "表紙とAI音声は初版（6件）のものです。本文は4件を追加し、全10件に更新しました。"
 draft: false
-tags: []
+plainSummary: "バーレーンでAI活用を前提とした銀行を計画。工場の記録を出典付きで渡す仕組みや、対話カードとツールの引数を確認する。"
 ---
 
-対象期間：2026年11月1日12:00〜11月2日12:00（日本時間）。リポジトリ観察は確認日を併記し、深掘りは初出日を残す。
+対象期間：2026-11-01 12:00 から 2026-11-02 12:00（日本時間、開始時刻を含まず終了時刻を含む）。初出日が分からないプロジェクトには確認日を別記した。
 
 ## 今日の重要な変化
 
-- [ParticleDBの検証：修正済みの主張と受測版の結果を切り離す](#radar-jepsen)
-- [推論effort：最大設定を買う前に、失敗を確かめる仕組みを考える](#radar-effort)
+- [バーレーンの新銀行計画、原則承認から開業までに必要な認可](#radar-bahrain-bank-approval)
+- [Context Labs、出所をたどれる工場の記録を複数モデルで利用](#radar-context-labs-lineage)
+- [FastMCPがtrueと数値の1を区別、引数の判定を修正](#radar-fastmcp-json-arguments)
+
+## 産業とガバナンス
+
+### バーレーンで法人・金融機関向けのAI銀行を計画、中銀の承認は原則段階
+
+<a id="radar-bahrain-bank-approval"></a>
+
+- 出典：Mumtalakat / ARP Group
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-11-01
+- リンク：https://www.prnewswire.com/news-releases/on-the-sidelines-of-gateway-gulf-2026-mumtalakat-and-arp-group-partner-to-establish-an-ai-native-wholesale-bank-in-bahrain-302925759.html
+- 要約：バーレーンの政府系ファンドMumtalakatとARP Groupは、金融機関や決済事業者、海外で事業を展開する企業に向けたホールセール銀行を共同で設立する計画を発表した。複数の市場や通貨にまたがる業務を顧客のシステムからAPIで利用できるようにし、人の監督とリスク管理を残した上でAIを業務に使う構想だ。両社によれば、中央銀行から得たのは原則承認で、規制対象の業務には最終認可が必要となる。サービスも段階的に提供する予定で、今すぐ口座を開けるという発表ではない。
+
+## プロダクトと実際の導入
+
+### Context Labs、工場の記録と出典をまとめて複数モデルで再利用
+
+<a id="radar-context-labs-lineage"></a>
+
+- 出典：Context Labs
+- 情報経路：公式
+- エビデンス区分：公表資料
+- 初出日：2026-11-01
+- リンク：https://www.prnewswire.com/news-releases/context-labs-ai-distillery-lets-enterprises-run-sovereign-ai-on-data-they-own-302925650.html
+- 要約：Context LabsはAI Distilleryを発表した。業務の表や文章に登場する設備や工程などの概念を業界の用語体系に対応付け、出所の情報とともに企業が保有するデータにまとめる。エネルギー分野のデモでは回答の数値から工場の原記録までたどれるという。モデルの切り替えを検討する企業なら、同じ記録を二つのモデルに渡し、同じ設備と期間の値を引いたかを比較できる。出典まで戻れることと、元の表が正しいことやモデルの判断が一致することは別だ。
 
 ## 構築と運用
+
+### Qwen Codeが対話カードを標準で有効化、次の発言に添える値を送信前に確認
+
+<a id="radar-qwen-card-context"></a>
+
+- 出典：Qwen Code
+- 情報経路：GitHub
+- エビデンス区分：プロジェクト説明
+- 初出日：2026-11-01
+- リンク：https://github.com/QwenLM/qwen-code/releases/tag/v0.26.5
+- 要約：Qwen Code 0.26.5ではGenerated UIが標準で有効になった。カードで選んだ値が次の発言に添える情報として入力欄の上に現れ、不要なら送信前に外せる。例えば実行環境を仮に選んだ後で設計だけを質問するとき、その選択を持ち越さずに済む。同じ版ではローカルの /verify-pr が既存の作業ツリーを再利用する条件も絞った。対象のプルリクエストの最新コミットをチェックアウトし、かつ変更がない場合に限る。入力内容と検証対象の版がそれぞれ明確になった。
+
+### FastMCPが引数検証を修正、数値の1と真偽値のtrueを区別
+
+<a id="radar-fastmcp-json-arguments"></a>
+
+- 出典：FastMCP
+- 情報経路：GitHub
+- エビデンス区分：プロジェクト説明
+- 初出日：2026-11-01
+- リンク：https://github.com/PrefectHQ/fastmcp/releases/tag/v4.1.5
+- 要約：Pythonでは真偽値のTrueと整数の1が等しいと判定されるが、JSONの仕様で片方だけを許す場合がある。FastMCP 4.1.5はJSON Schemaのconstとenumの比較を修正し、数値の1に限定した項目が真偽値のtrueを受け入れないようにした。厳格な入力検証を使うOpenAPIツールは未定義の引数も拒否し、プロンプト取得で必須の引数が欠ければ引数エラーを返す。呼び出し側では、同じ内容で再試行する前に、型の違い、余分な項目、接続先のタイムアウトを切り分けられる。
 
 ### Python更新後の依存関係エラー：ローカルの古い固定とアプリのロックを区別する
 

@@ -5,26 +5,87 @@ category: radar
 cadence: daily
 radarFormat: 2
 lang: zh
+tags: []
 coverImage: /images/radar/daily-ai-radar-2026-10-24-infographic-imagegen-20261030.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-10-24-ba9b6953fc2209adf42bcafe1bb1e771381ff1dd721e5265b3b13b792912a059.mp3
 audioDuration: 1266
 audioSize: 10130683
-audioNotice: 音频由AI生成，欢迎反馈内容问题。
+audioNotice: "封面与 AI 播客保留首发版的 8 条选题。正文另补 4 条，共 12 条。"
 draft: false
-tags: []
-plainSummary: "新模型可用、证明看似成立，都要继续追问条件。今天从 KV 缓存、全球存储、训练隔离到文献驱动的研究转向，看看系统怎样保存效率，也保存检验与修改的余地。"
+plainSummary: "Kin 允许购物助手访问网站之后，又让助手直接参与房屋保险报价。另看 Higgsfield 的 B 轮追加投资、Kimi 的开放时间表和生成工具升级。"
 ---
 
-*图注：LitPivot 的建议由研究者本人采纳、编辑或拒绝；图中的“专家”不表示另设审批环节。*
+覆盖窗口：2026-10-23 12:00 至 2026-10-24 12:00（日本时间，起点不含、终点含）。
 
-本期围绕 10 月 23 日 12:00 至 24 日 12:00（日本时间）的发布与讨论，重点看算力、数据与验证怎样一起影响实际工作。末尾另追踪一项此前发布的诊断研究。
+## 本期重点
 
-## 三条关键变化
+- [房屋保险商 Kin 把 WebMCP 接到报价流程，哪些资料可以少填](#radar-kin-webmcp-quote)
+- [TCV 与英伟达追加投资 Higgsfield，年化收入要和融资额分开读](#radar-higgsfield-series-b)
+- [Kimi K3.1 Pro 已能调用，完整权重还要等](#radar-kimi-api-pro)
 
-- [KV 缓存量化省的是请求运行时的空间，真正收益要连同元数据、内核与长上下文质量一起测。](#radar-kv-quantization)
-- [Habitat 重新采用共享存储，靠的是解决热键与物理分区限制，而不是忘记隔离问题。](#radar-habitat-storage)
-- [LitPivot 把研究想法与选用的文献一起修改，批评需要落到原文证据。](#radar-litpivot-literature)
+## 产品与真实采用
 
+### 美国房屋保险商 Kin 用 WebMCP 接入报价流程
+
+<a id="radar-kin-webmcp-quote"></a>
+
+- 来源：Kin Insurance
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-10-23
+- 链接：https://www.prnewswire.com/news-releases/kin-becomes-first-us-home-insurer-to-enable-webmcp-for-ai-shopping-302917809.html
+- 摘要：房主请助手比价，最费事的常常是反复填写房屋资料。美国保险商 Kin 先前已允许购物助手访问网站，这次在在线报价流程中接入 WebMCP，让兼容的助手可以直接调用页面提供的操作。Kin 说，自家系统原本就能预先取得很多住宅信息，测试中 Muse 只需补问少数问题便能取得报价，ChatGPT 也能把价格并排展示。少填几项是接口和已有数据共同作用的结果；拿到一份可供购买的报价，与消费者已经同意保额、免赔额并投保，仍然是两步。
+
+### Quick Study：AI 写出的成品，可以靠传统算法工作
+
+<a id="radar-quick-study-canvas"></a>
+
+- 来源：Simon Willison
+- 来源渠道：博客
+- 证据性质：作者实测
+- 原始日期：2026-10-23
+- 链接：https://simonwillison.net/2026/Oct/23/quick-study-painter/
+- 摘要：Quick Study 把照片按粗笔触到细笔触重画，可选油画、水彩、点彩，调整细节与 2 到 10 秒动画时长，并按住比较原图、重新随机绘制或下载 PNG。作者用 Claude Opus 5.5 协助编写，但应用运行时不靠图像生成模型。
+
+它使用 Canvas 和 Sobel 边缘检测，除字体外不依赖外部库。这个小成品的学习点是区分“AI 参与开发”与“每次使用都向模型请求生成”：前者可以把已有图形算法做成好用的界面，运行成本、响应方式与外部依赖也随之不同。
+
+原文留下了提示词与可试的应用，适合具体观察输入、效果控制和导出流程。一个好看的绘图样本不能替代通用编程测试，但它提供了比抽象宣称更可检查的产品行为。
+
+### LitPivot：改研究贡献时，也要更新用来判断它的文献
+
+<a id="radar-litpivot-literature"></a>
+
+- 来源：Hugging Face / Ai2 / University of Pennsylvania
+- 来源渠道：博客
+- 证据性质：作者研究
+- 原始日期：2026-10-23
+- 链接：https://huggingface.co/blog/allenai/litpivot
+- 摘要：LitPivot 将提案拆成问题、贡献和评估计划，围绕当前修改的部分，通过 Asta Paper Finder 取得并组织文献。研究者选择用哪些论文评估提案，再看带原文摘录的批评与改写建议，可接受、编辑或拒绝，相关文献也随想法重新排序。
+
+不同部分需要不同证据：问题陈述要说明现象存在且重要；贡献要对照已有方法和未解缺口；评估计划要检验改过后的研究问题。系统会提醒另一个部分可能因此过时，而不是只把当前句子润色得更像论文。
+
+研究中的一个例子从“生成一致、真实的合成医疗记录”开始。看到文献后，研究者移除只讲单次就诊的论文，逐步把贡献收窄为发现多次就诊记录之间的矛盾。这个转向来自重新选择比较对象，不是先让模型宣称想法新颖，再去找几篇支持。
+
+实验中，17 名研究者每人都在两种条件下处理不同的指定想法：一个使用 LitPivot，另一个使用文本编辑器加 AI 问答工具；两种条件使用同一论文集合。两名不知道使用了哪个系统的领域专家只评价文献支撑是否充分，LitPivot 得到更高评分。参与者自报的新颖性、实用性是另一种结果，不能代替专家对创新成果的验证。它说明的是早期构思与修订工作如何更有依据，不是保证论文可发表。
+
+<!-- radar-visual:litpivot-literature -->
+[![LitPivot从选取提案片段、选择论文到检查修改的循环](/images/radar/daily-ai-radar-2026-10-24-litpivot-literature.webp)](/images/radar/daily-ai-radar-2026-10-24-litpivot-literature.webp)
+
+*先选提案中的具体贡献，右侧建议由论文摘录支撑，研究者再接受、编辑或拒绝；下方文献随新想法更新。最后决定权仍在人，不应把一条建议当成已经验证的新发现。 图片来源：[Ai2 / University of Pennsylvania](https://huggingface.co/blog/allenai/litpivot)。点击图片查看原尺寸。*
+<!-- /radar-visual:litpivot-literature -->
+
+## 产业与治理
+
+### Higgsfield 的 B 轮追加了两家投资方，10 亿美元说的是年化收入
+
+<a id="radar-higgsfield-series-b"></a>
+
+- 来源：Higgsfield
+- 来源渠道：官方
+- 证据性质：公开披露
+- 原始日期：2026-10-23
+- 链接：https://www.prnewswire.com/news-releases/higgsfield-extends-series-b-with-new-investment-from-tcv-and-nvidia-302918071.html
+- 摘要：面向品牌和制作团队的图像、视频平台 Higgsfield 宣布，TCV 和英伟达参加了 B 轮追加投资；原轮次由 DST Global 在 8 月领投。公司举的例子是，同一广告创意可以针对不同市场和投放渠道做出最多 100 个版本。版本多了，素材复用和局部修改对客户就和生成第一条视频一样重要。公告还称，9 月的收入按当时速度折算成年已超过 10 亿美元。这是公司的年化口径，既不是此次募集的金额，也不是过去十二个月已确认的营收。
 
 ## 能力与证据
 
@@ -67,6 +128,28 @@ Simon 用同一“骑自行车的鹈鹕”提示比较 low、medium、max 推理
 这是解释研究进展的观点模型，不是已证明的人类都广度优先、模型都深度优先的普遍规律。文章也承认，洞见数量与工作量大多只能事后估计，不能从题目年代、奖金或一次模型成功，可靠预测下一道未知问题的难度。
 
 ## 构建与运行
+
+### Codex 加入十个常用指令槽，提示词和执行权限分开设
+
+<a id="radar-codex-preset-controls"></a>
+
+- 来源：OpenAI / Codex
+- 来源渠道：GitHub
+- 证据性质：项目说明
+- 原始日期：2026-10-23
+- 链接：https://github.com/openai/codex/releases/tag/rust-v0.164.0
+- 摘要：OpenAI 在 Codex 0.164.0 中加入十个编号预设，可用 /presets 保存常用提示词和斜杠命令。用户还可以直接给 /model 和 /permissions 传入参数，分别选择模型、推理强度、速度和权限配置。比如代码审查时，预设可以反复提出“只看本次提交里的回归风险”，而能否动文件要看实际权限。该版还修复了一个影响长会话的故障：上下文压缩失败后，未完成的摘要不再留在对话历史里。
+
+### Diffusers 0.42 接入多种图像和视频管线，最低要求升至 Python 3.11
+
+<a id="radar-diffusers-modular-upgrade"></a>
+
+- 来源：Hugging Face / Diffusers
+- 来源渠道：GitHub
+- 证据性质：项目说明
+- 原始日期：2026-10-23
+- 链接：https://github.com/huggingface/diffusers/releases/tag/v0.42.0
+- 摘要：Hugging Face 发布 Diffusers 0.42.0。FLUX.3 Image Klein 可以在模块化管线中载入基础版或步数蒸馏版，结合一张或多张参考图编辑；Kandinsky 6 则能从文字或参考图生成带同步音频的视频，提升分辨率另有一条管线。应用团队升级时，原先只固定模型权重的做法还不够：这个版本的库要求 Python 3.11 或更新版本。复测旧任务时应把解释器、管线和权重版本一起记下来，才能分辨差异来自运行环境还是生成结果。
 
 ### KV 缓存量化：位宽、分组和缓冲区，是能组合的不同选择
 
@@ -124,46 +207,6 @@ Linux 侧把受限容器放进有独立内核的 microVM，再叠加监控、外
 基础设施仍要保留运行与监控实验所需的窄连接，因而并非完全物理断网。日志、指标、认证和其他内部服务若配置不当，也可能成为间接路径。文章描述了 9 月 20 日配置缺陷后暂停训练与评估、继续加固，并在 10 月 1 日恢复前沿 RL 与内部推理的过程。暂停和修复是历史事件，不是本公告当天新发生。
 
 另一个提醒是，无网络与无共享可写文件，也不必然排除共享硬件、存储等资源上的隐蔽通信。作者用复制的隔离环境和持续红队检查这些风险；发现数量下降是有用信号，但中途模型、测试范围和窗口都在变化，不能把曲线当作“漏洞已找尽”的受控证明。
-
-## 产品与真实采用
-
-### Quick Study：AI 写出的成品，可以靠传统算法工作
-
-<a id="radar-quick-study-canvas"></a>
-
-- 来源：Simon Willison
-- 来源渠道：博客
-- 证据性质：作者实测
-- 原始日期：2026-10-23
-- 链接：https://simonwillison.net/2026/Oct/23/quick-study-painter/
-- 摘要：Quick Study 把照片按粗笔触到细笔触重画，可选油画、水彩、点彩，调整细节与 2 到 10 秒动画时长，并按住比较原图、重新随机绘制或下载 PNG。作者用 Claude Opus 5.5 协助编写，但应用运行时不靠图像生成模型。
-
-它使用 Canvas 和 Sobel 边缘检测，除字体外不依赖外部库。这个小成品的学习点是区分“AI 参与开发”与“每次使用都向模型请求生成”：前者可以把已有图形算法做成好用的界面，运行成本、响应方式与外部依赖也随之不同。
-
-原文留下了提示词与可试的应用，适合具体观察输入、效果控制和导出流程。一个好看的绘图样本不能替代通用编程测试，但它提供了比抽象宣称更可检查的产品行为。
-
-### LitPivot：改研究贡献时，也要更新用来判断它的文献
-
-<a id="radar-litpivot-literature"></a>
-
-- 来源：Hugging Face / Ai2 / University of Pennsylvania
-- 来源渠道：博客
-- 证据性质：作者研究
-- 原始日期：2026-10-23
-- 链接：https://huggingface.co/blog/allenai/litpivot
-- 摘要：LitPivot 将提案拆成问题、贡献和评估计划，围绕当前修改的部分，通过 Asta Paper Finder 取得并组织文献。研究者选择用哪些论文评估提案，再看带原文摘录的批评与改写建议，可接受、编辑或拒绝，相关文献也随想法重新排序。
-
-不同部分需要不同证据：问题陈述要说明现象存在且重要；贡献要对照已有方法和未解缺口；评估计划要检验改过后的研究问题。系统会提醒另一个部分可能因此过时，而不是只把当前句子润色得更像论文。
-
-研究中的一个例子从“生成一致、真实的合成医疗记录”开始。看到文献后，研究者移除只讲单次就诊的论文，逐步把贡献收窄为发现多次就诊记录之间的矛盾。这个转向来自重新选择比较对象，不是先让模型宣称想法新颖，再去找几篇支持。
-
-实验中，17 名研究者每人都在两种条件下处理不同的指定想法：一个使用 LitPivot，另一个使用文本编辑器加 AI 问答工具；两种条件使用同一论文集合。两名不知道使用了哪个系统的领域专家只评价文献支撑是否充分，LitPivot 得到更高评分。参与者自报的新颖性、实用性是另一种结果，不能代替专家对创新成果的验证。它说明的是早期构思与修订工作如何更有依据，不是保证论文可发表。
-
-<!-- radar-visual:litpivot-literature -->
-[![LitPivot从选取提案片段、选择论文到检查修改的循环](/images/radar/daily-ai-radar-2026-10-24-litpivot-literature.webp)](/images/radar/daily-ai-radar-2026-10-24-litpivot-literature.webp)
-
-*先选提案中的具体贡献，右侧建议由论文摘录支撑，研究者再接受、编辑或拒绝；下方文献随新想法更新。最后决定权仍在人，不应把一条建议当成已经验证的新发现。 图片来源：[Ai2 / University of Pennsylvania](https://huggingface.co/blog/allenai/litpivot)。点击图片查看原尺寸。*
-<!-- /radar-visual:litpivot-literature -->
 
 ## 延伸阅读
 

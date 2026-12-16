@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "date": "2026-11-29",
+  "exception": "保留可编辑海报与稀疏模型结构两种读者能逐项核对的原图；模型计划和版本修订没有可替代其原文条件的界面证据。",
+  "visuals": [
+    {
+      "id": "editable-svg-poster",
+      "sourceUrl": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "originalImageUrl": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+      "asset": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+      "credit": "Simon Willison / Gemini SVG poster example",
+      "review": "accepted",
+      "zh": {
+        "heading": "Simon Willison：代码生成视觉的核心优势是可编辑，而非取代所有图像模型",
+        "alt": "作者反复修改后完成的鸮鹦鹉SVG海报的位图预览",
+        "caption": "这是 SVG 成品的预览：标题、鸟形、边框和说明文字仍可回到代码或矢量工具中分别修改。作者曾用截图纠正文字溢出，并不是一次生成便无需检查；画面中的保育数字是演示作品文案，不是本期另行发布的种群统计。"
+      },
+      "ja": {
+        "heading": "Simon Willison：コード生成ビジュアルの強みは編集可能性であり、画像モデルの全面代替ではない",
+        "alt": "作者が反復修正したカカポSVGポスターのビットマップ表示",
+        "caption": "SVG作品のプレビューです。見出し、鳥、枠、説明文はコードやベクターツールで個別に直せます。作者は文字のはみ出しをスクリーンショットで指摘しており、一度の生成で点検不要という例ではありません。保護活動の数字は作品の文面で、本号が新たに報告する個体数統計ではありません。"
+      }
+    },
+    {
+      "id": "gigachat-sparse-selection",
+      "sourceUrl": "https://giga.chat/blog/en/posts/gigachat-4",
+      "originalImageUrl": "https://cdn-app.sberdevices.ru/misc/0.0.0/assets/common/60c46272_gigachat4-habr-6.png",
+      "asset": "https://cdn-app.sberdevices.ru/misc/0.0.0/assets/common/60c46272_gigachat4-habr-6.png",
+      "credit": "GigaChat team / original release article",
+      "review": "accepted",
+      "zh": {
+        "heading": "深读GigaChat 4：用3∶1的GDN与稀疏注意力组合百万上下文",
+        "alt": "全注意力与DSA对照：索引器先选上下文位置，再计算主要注意力",
+        "caption": "左侧连接全部可见位置；右侧由索引器挑出部分位置，再做主要注意力计算，原图注明每个 token 最多选择 2,048 个位置。它解释的是 DSA 支路，不是把整段上下文或所有 GDN 层裁成 2,048 token，也不是跨硬件速度基准。"
+      },
+      "ja": {
+        "heading": "GigaChat 4深掘り：GDNと疎注意を3対1で組み合わせる100万トークン設計",
+        "alt": "全注意とDSAの比較：先に文脈位置を選び、主要な注意計算を行う",
+        "caption": "左は全位置への接続、右はindexerが一部位置を選んでから主要な注意計算を行う経路です。原図はtoken当たり最大2,048位置と記します。DSAの枝の説明であり、文脈全体や全GDN層を2,048 tokenに切り詰める図でも、機器間の速度比較でもありません。"
+      }
+    }
+  ]
+}
