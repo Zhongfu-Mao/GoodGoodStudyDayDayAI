@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "date": "2026-12-16",
+  "visuals": [
+    {
+      "id": "nemotron-ticket-options",
+      "sourceUrl": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "originalImageUrl": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/fig1-what-is-decision.gif",
+      "asset": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/fig1-what-is-decision.gif",
+      "credit": "NVIDIA Developer Blog",
+      "review": "accepted",
+      "zh": {
+        "heading": "Nemotron 3.5 Decision：让智能体从给定选项里做决定",
+        "alt": "结账故障工单、紧急性问题和两个备选答案输入模型，右侧显示概率条",
+        "caption": "先看左侧，应用已经给出「是」和「否」两个选项。右侧的 98% 是模型对这张工单选「是」的概率，不是它处理所有工单的准确率。"
+      },
+      "ja": {
+        "heading": "Nemotron 3.5 Decision、エージェントの判断を選択肢の確率で返す",
+        "alt": "決済エラーの報告と緊急性を問う質問、二つの選択肢を入力し、右側に確率を棒で示すアニメーション",
+        "caption": "左側でアプリが「はい」と「いいえ」を用意する。右側の98%は、この問い合わせでモデルが「はい」に割り当てた確率で、全件の正解率ではない。"
+      }
+    },
+    {
+      "id": "ash-sim-training",
+      "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "originalImageUrl": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/_csNR6STuTKJBgEQGMBbQ.png",
+      "asset": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/_csNR6STuTKJBgEQGMBbQ.png",
+      "credit": "Multiverse Computing",
+      "review": "accepted",
+      "zh": {
+        "heading": "Ash 在 8 GB Jetson 上控制实体机械臂，演示两项从仿真学来的任务",
+        "alt": "上半部标出 Ash-Droid 的通用微调与任务微调，下半部展示如何生成仿真训练数据",
+        "caption": "上排橙色框用到了公开数据，紧接着的绿色框才是纯仿真训练。下排把这一步展开：脚本在虚拟桌面上操控机械臂，部分画面再由 Cosmos 重绘。"
+      },
+      "ja": {
+        "heading": "Ash、8 GB Jetsonから実機のロボットアームを制御し、シミュレーションで学んだ2作業を披露",
+        "alt": "上段にAsh-Droidの汎用・作業別の微調整、下段にシミュレーションデータの作成手順",
+        "caption": "上段の橙色の工程では公開データも使う。シミュレーションだけで学ぶのは次の緑色の工程だ。下段では仮想の机でスクリプトがアームを動かし、映像の一部をCosmosで描き直している。"
+      }
+    },
+    {
+      "id": "dia-notes-split",
+      "sourceUrl": "https://every.to/vibe-check/vibe-check-dia-update",
+      "originalImageUrl": "https://cdn.every.to/uploads/editor/post/4697/optimized_a95bf0dd-6adf-4e2e-b2fd-d810f4269dd7.jpg",
+      "asset": "https://cdn.every.to/uploads/editor/post/4697/optimized_a95bf0dd-6adf-4e2e-b2fd-d810f4269dd7.jpg",
+      "credit": "Every",
+      "review": "accepted",
+      "zh": {
+        "heading": "Dia 的分屏很适合边看边记，但可靠的助理还需要什么？",
+        "alt": "Dia 浏览器并排展示课程网页、反馈笔记和带 Slack 操作记录的聊天栏",
+        "caption": "从左往右看，编辑可以对照课程内容写笔记，再在右侧指定要发到 Slack 的反馈段落。中间的笔记仍然可见，发送前可以对照原文。"
+      },
+      "ja": {
+        "heading": "Diaの分割画面はメモに便利、では任せられるAIアシスタントに必要なのは？",
+        "alt": "Diaに講座のページ、フィードバックのメモ、Slackの操作履歴を含むチャットが横に並ぶ",
+        "caption": "左の教材を見ながら中央にメモを取り、右のチャットでSlackに送る箇所を指定する。中央のメモが画面に残るので、送信前に原文と照らし合わせられる。"
+      }
+    }
+  ]
+}
