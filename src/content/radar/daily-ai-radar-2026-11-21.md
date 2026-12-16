@@ -8,6 +8,7 @@ lang: zh
 draft: false
 tags: []
 description: "Anthropic 公开发行与私募的实际交割金额，日本零售试验，以及文档抽取的人工核查线索。"
+coverImage: /images/radar/daily-ai-radar-2026-11-21-infographic.webp
 ---
 
 回溯补编｜本期覆盖 2026 年 11 月 20 日 12:00 至 21 日 12:00（日本时间）。延伸阅读单列，不计入当日新事件。

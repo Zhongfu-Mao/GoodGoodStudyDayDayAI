@@ -8,6 +8,7 @@ lang: ja
 draft: false
 tags: []
 description: "NVIDIAのデータセンター売上高、Microsoftの重みのライセンス、GPT‑6.2の役割分担。"
+coverImage: /images/radar/daily-ai-radar-2026-11-18.ja-infographic.webp
 ---
 
 補遺｜対象期間は日本時間の2026年11月17日12時から18日12時まで。深掘りは当日の新規ニュースと区別した。

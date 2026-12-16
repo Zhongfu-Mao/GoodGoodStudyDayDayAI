@@ -10,7 +10,7 @@ coverImage: /images/radar/daily-ai-radar-2026-11-08-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-11-08.mp3
 audioDuration: 930
 audioSize: 7438608
-audioNotice: "封面与 AI 播客保留首发版的 2 条选题。正文另补 7 条，共 9 条。"
+audioNotice: "AI 播客保留首发版的 2 条选题。正文另补 7 条，共 9 条。"
 draft: false
 plainSummary: "上海在港航物流里试验智能体，DeepSeek 公布部分中断记录。工具返回前后，系统怎样保留上下文、问题和结果？"
 ---

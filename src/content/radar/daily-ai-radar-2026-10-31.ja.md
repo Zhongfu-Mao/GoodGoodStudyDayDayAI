@@ -10,7 +10,7 @@ audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-
 audioDuration: 1177
 audioSize: 9413883
 coverImage: /images/radar/daily-ai-radar-2026-10-31.ja-infographic.webp
-audioNotice: "表紙とAI音声は初版（7件）のものです。本文は4件を追加し、全11件に更新しました。"
+audioNotice: "AI音声は初版（7件）のものです。本文は4件を追加し、全11件に更新しました。"
 draft: false
 plainSummary: "トヨタとWaymoは国内での初期運行計画を示し、Ollieは終了日を公表。xAIの電源訴訟とCognizantの顧客支援体制を追う。"
 ---

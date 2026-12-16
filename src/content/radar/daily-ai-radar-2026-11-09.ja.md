@@ -10,7 +10,7 @@ coverImage: /images/radar/daily-ai-radar-2026-11-09.ja-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-11-09.ja.mp3
 audioDuration: 768
 audioSize: 6144606
-audioNotice: "表紙とAI音声は初版（3件）のものです。本文は7件を追加し、全10件に更新しました。"
+audioNotice: "AI音声は初版（3件）のものです。本文は7件を追加し、全10件に更新しました。"
 draft: false
 plainSummary: "NVIDIAの取締役会が独立調査に着手。Open WebUIが端末のエージェントに対応し、VistaPrintは広告の成果を公表。CrewAIは評価の異常終了を区別する。"
 ---

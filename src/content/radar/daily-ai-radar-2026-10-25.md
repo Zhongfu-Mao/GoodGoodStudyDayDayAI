@@ -6,11 +6,11 @@ cadence: daily
 radarFormat: 2
 lang: zh
 tags: []
-coverImage: /images/radar/daily-ai-radar-2026-10-25-infographic-imagegen-20261030.webp
+coverImage: /images/radar/daily-ai-radar-2026-10-25-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-10-25-e80c4032a02b16a53cdc43caf669f4939580ba093a194ea441759a5074824230.mp3
 audioDuration: 953
 audioSize: 7622719
-audioNotice: "封面与 AI 播客保留首发版的 5 条选题。正文另补 5 条，共 10 条。"
+audioNotice: "AI 播客保留首发版的 5 条选题。正文另补 5 条，共 10 条。"
 draft: false
 plainSummary: "推理选项、接口和提问方式怎样改变测量结果？从强制选择实验到结构化回答，回看工具如何影响读数。"
 ---

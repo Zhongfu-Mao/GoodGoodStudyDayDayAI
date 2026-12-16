@@ -8,6 +8,7 @@ plainSummary: "権限の付与、振り分け、実行、検収という依頼�
 difficulty: intermediate
 tags: [AI Engineering, Agents, Evaluation]
 lang: ja
+coverImage: /images/radar/monthly-ai-radar-2026-10.ja-infographic.webp
 ---
 
 ## 対象範囲

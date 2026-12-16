@@ -8,6 +8,7 @@ plainSummary: "从行为评测、验证闭环和推理经济性，到企业权�
 difficulty: intermediate
 tags: [AI Engineering, Agents, Evaluation]
 lang: zh
+coverImage: /images/radar/monthly-ai-radar-2026-11-infographic.webp
 ---
 
 ## 本期范围

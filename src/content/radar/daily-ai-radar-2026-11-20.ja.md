@@ -8,6 +8,7 @@ lang: ja
 draft: false
 tags: []
 description: "Anthropicの取引開始、AWSでのエージェントによる従量購入、LegalBrainのCopilot対応。"
+coverImage: /images/radar/daily-ai-radar-2026-11-20.ja-infographic.webp
 ---
 
 補遺｜対象期間は日本時間の2026年11月19日12時から20日12時まで。深掘りは当日の新規ニュースと区別した。

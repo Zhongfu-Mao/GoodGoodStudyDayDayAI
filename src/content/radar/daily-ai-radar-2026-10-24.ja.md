@@ -6,11 +6,11 @@ cadence: daily
 radarFormat: 2
 lang: ja
 tags: []
-coverImage: /images/radar/daily-ai-radar-2026-10-24.ja-infographic-imagegen-20261030.webp
+coverImage: /images/radar/daily-ai-radar-2026-10-24.ja-infographic.webp
 audioUrl: https://pub-6a0341e7aa914973bd3bf62652a20025.r2.dev/audio/radar/daily-ai-radar-2026-10-24.ja-abd945cb62a748ecb7f01dfacbbef86ce453d688e7ebbed18074cc57b20ad5e0.mp3
 audioDuration: 1339
 audioSize: 10714363
-audioNotice: "表紙とAI音声は初版（8件）のものです。本文は4件を追加し、全12件に更新しました。"
+audioNotice: "AI音声は初版（8件）のものです。本文は4件を追加し、全12件に更新しました。"
 draft: false
 plainSummary: "Kinが買い物支援エージェントに住宅保険の見積もりを開放。Higgsfieldへの追加出資、Kimiの公開日程、生成ツールの更新を追う。"
 ---

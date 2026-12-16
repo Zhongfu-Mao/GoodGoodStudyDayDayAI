@@ -8,6 +8,7 @@ lang: zh
 draft: false
 tags: []
 description: "Anthropic 开始交易，AWS 让代理按次购买服务，日本 LegalBrain 进入 Copilot。"
+coverImage: /images/radar/daily-ai-radar-2026-11-20-infographic.webp
 ---
 
 回溯补编｜本期覆盖 2026 年 11 月 19 日 12:00 至 20 日 12:00（日本时间）。延伸阅读单列，不计入当日新事件。

@@ -8,6 +8,7 @@ plainSummary: "沿着一次委托从授权、路由、执行到验收，回看�
 difficulty: intermediate
 tags: [AI Engineering, Agents, Evaluation]
 lang: zh
+coverImage: /images/radar/monthly-ai-radar-2026-10-infographic.webp
 ---
 
 ## 本期范围
