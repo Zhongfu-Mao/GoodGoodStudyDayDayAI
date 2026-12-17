@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "date": "2026-12-17",
+  "visuals": [
+    {
+      "id": "photoshop-generative-ai-switch",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "originalImageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Adobe-Gen-AI-Preference-inside-setting.jpeg?w=680",
+      "asset": "https://techcrunch.com/wp-content/uploads/2026/12/Adobe-Gen-AI-Preference-inside-setting.jpeg?w=680",
+      "credit": "Adobe / TechCrunch",
+      "review": "accepted",
+      "zh": {
+        "heading": "Adobe 为 Photoshop 和 Lightroom 增设关闭生成式 AI 的选项",
+        "alt": "Photoshop 偏好设置中已勾选的「启用生成式 AI 功能」复选框",
+        "caption": "图中的复选框打着勾，生成式功能仍开着。取消勾选后，生成式填充等选项会变灰，仍可使用主体选择和遮罩。"
+      },
+      "ja": {
+        "heading": "Adobe、PhotoshopとLightroomに生成AIを無効にする設定",
+        "alt": "Photoshopの環境設定で「生成AI機能を有効にする」にチェックが入った画面",
+        "caption": "図ではチェックが入っており、生成AIが使える状態だ。外すと生成塗りつぶしなどの項目はグレーになるが、被写体の選択やマスクは引き続き使える。"
+      }
+    },
+    {
+      "id": "uber-pr-grading",
+      "sourceUrl": "https://www.uber.com/in/en/blog/uber-swe-benchmark/",
+      "originalImageUrl": "https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=2144/height=0/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy80N2YxNGYzZC1hMWJkLTQxYjYtYmM1My1hM2MzOTAyMjQ5ODgucG5n",
+      "asset": "https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=2144/height=0/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy80N2YxNGYzZC1hMWJkLTQxYjYtYmM1My1hM2MzOTAyMjQ5ODgucG5n",
+      "credit": "Uber Engineering",
+      "review": "accepted",
+      "zh": {
+        "heading": "Uber 用自己的合并记录给编程模型算每题成本",
+        "alt": "Uber 将已合并的拉取请求变成评测题的六个步骤及评分公式",
+        "caption": "先看第五步：测试要在修复前失败、应用原补丁后通过，这道题才算有效。第六步才给模型提交的补丁打分，图中的 0.75 是示例。"
+      },
+      "ja": {
+        "heading": "Uber、社内でマージした変更を再現し、コーディングモデルの1件あたり費用を比較",
+        "alt": "マージ済みの変更から評価課題を作る6段階と、Uberの採点式",
+        "caption": "まず手順5で、修正前には失敗し、元のパッチを当てると通るテストかを確かめる。モデルが提出したパッチを採点するのは手順6で、図の0.75は一例だ。"
+      }
+    },
+    {
+      "id": "training-step-team-size",
+      "sourceUrl": "https://www.anthropic.com/institute/scaling-agents",
+      "originalImageUrl": "https://www.anthropic.com/institute/scaling-agents#how-agent-teams-scale-in-controlled-settings-of-ai-rd-and-science",
+      "asset": "/images/radar/daily-ai-radar-2026-12-17-training-step.png",
+      "sha256": "c82d3f978221b0856855e2e11bf9bdc3a78068fdba934bc5cdb067c3b159500f",
+      "credit": "Anthropic Institute, Figure 9",
+      "review": "accepted",
+      "zh": {
+        "heading": "Anthropic 的内部研究：多几个智能体，快的是哪一段？",
+        "alt": "1、5、10、20 和 30 个智能体在三小时内优化同一训练步骤的提速曲线",
+        "caption": "从灰色的 5 个智能体曲线终点向左看，浅橙色的 20 个智能体曲线约在一半时间就到达这一高度。横轴是探索时间，纵轴是这个训练步骤的提速倍数。"
+      },
+      "ja": {
+        "heading": "Anthropicの社内研究：エージェントを増やすと、どこが速くなるのか",
+        "alt": "同じ訓練ステップを1、5、10、20、30のエージェントで3時間にわたって最適化した結果",
+        "caption": "灰色の5体の線の終点から左にたどると、薄いオレンジの20体の線は約半分の時間でその高さに達している。横軸は探索時間、縦軸はこの訓練ステップの高速化倍率だ。"
+      }
+    }
+  ]
+}
